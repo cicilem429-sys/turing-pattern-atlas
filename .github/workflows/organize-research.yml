@@ -1,0 +1,80 @@
+name: Organize research repository
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/organize-research.yml']
+permissions:
+  contents: write
+jobs:
+  organize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Classify files and verify preservation
+        run: |
+          python3 - <<'PY'
+          from hashlib import sha256
+          from pathlib import Path
+          import subprocess
+
+          groups = {
+              'code': ('patternagent', 'scripts', 'tests', '.env.example', 'pyproject.toml', 'requirements.in', 'requirements.txt', '启动工作台.command', 'README.md'),
+              'results': ('acceptance_v1', 'acceptance_v2', 'phase3', 'phase4', 'phase5', 'phase6', 'phase7A_codex'),
+              'docs': ('phase7B_GPTWork', 'Dot_交付', 'ACCEPTANCE_REPORT_V1.md', 'ACCEPTANCE_REPORT_V2.md', 'AGENT_DESIGN.md', 'DEVELOPMENT_LOG.md', 'EXPERIMENT_LOG.md', 'MATH_MODEL.md', 'PHASE3_RESEARCH_REPORT.md', 'PHASE4_RESEARCH_REPORT.md', 'PROJECT_PLAN.md', 'TEST_REPORT.md'),
+          }
+          destinations = {name: folder for folder, names in groups.items() for name in names}
+          original = [Path(p.decode()) for p in subprocess.check_output(['git', 'ls-files', '-z']).split(b'\0') if p]
+          manifest = {}
+          for source in original:
+              destination = Path(destinations[source.parts[0]]) / source if source.parts[0] in destinations else source
+              manifest[destination] = sha256(source.read_bytes()).digest()
+          assert len(manifest) == len(original)
+          for name, group in destinations.items():
+              source = Path(name)
+              target = Path(group, name)
+              assert source.exists() and not target.exists(), source
+              target.parent.mkdir(exist_ok=True)
+              source.rename(target)
+          for path, digest in manifest.items():
+              assert sha256(path.read_bytes()).digest() == digest, path
+          print(f'Checked {len(manifest)} existing files byte for byte')
+          Path('README.md').write_text('''# 图灵图谱 · PatternAgent
+
+基于智能体的反应扩散斑图逆向设计。项目研究给定目标斑图时，如何用数学先验、数值求解和智能体决策反演 Schnakenberg 方程参数。
+
+## 课程材料
+
+- [课程实验报告（PDF）](基于智能体的反应扩散斑图逆向设计研究.pdf)
+- [论文源文件与学术核验](docs/phase7B_GPTWork/)
+
+## 仓库目录
+
+| 目录 | 内容 |
+| --- | --- |
+| [code/](code/) | PatternAgent 源码、运行入口、依赖和测试 |
+| [results/](results/) | 分阶段实验结果、参数、图表、运行记录与数值复核 |
+| [docs/](docs/) | 数学推导、研究报告、开发记录和 LaTeX 源文件 |
+
+## 运行代码
+
+在仓库根目录执行以下命令查看 CLI。使用已有 Python 环境或按 [原项目说明](code/README.md) 从 code 目录安装依赖。
+
+```bash
+cd code
+python -m patternagent --help
+```
+
+## 实验与复核
+
+- [早期验收](results/acceptance_v1/) · [第二轮验收](results/acceptance_v2/)
+- [第三轮](results/phase3/) · [第四轮](results/phase4/) · [第五轮](results/phase5/) · [第六轮](results/phase6/)
+- [第七阶段技术复核](results/phase7A_codex/) · [独立学术审查](docs/phase7B_GPTWork/)
+- [数学模型与指标](docs/MATH_MODEL.md) · [智能体设计](docs/AGENT_DESIGN.md)
+''', encoding='utf-8')
+          PY
+          git add -A -f
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm '按源码、实验结果和研究文档整理仓库'
+          git push origin HEAD:main
