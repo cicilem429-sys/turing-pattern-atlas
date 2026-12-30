@@ -5,6 +5,7 @@
 ## 课程材料
 
 - [课程实验报告（PDF）](基于智能体的反应扩散斑图逆向设计研究.pdf)
+- [终版答辩 PPT](终版答辩ppt.pptx)
 - [论文源文件与学术核验](docs/phase7B_GPTWork/)
 
 ## 仓库目录
@@ -30,3 +31,7 @@ python -m patternagent --help
 - [第三轮](results/phase3/) · [第四轮](results/phase4/) · [第五轮](results/phase5/) · [第六轮](results/phase6/)
 - [第七阶段技术复核](results/phase7A_codex/) · [独立学术审查](docs/phase7B_GPTWork/)
 - [数学模型与指标](docs/MATH_MODEL.md) · [智能体设计](docs/AGENT_DESIGN.md)
+
+## 数据范围
+
+仓库包含已归档的阶段证据、结果表和复核材料。本地工作台未纳入版本控制的逐次原始输出仍保存在原项目的 results 目录。
