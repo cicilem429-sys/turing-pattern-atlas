@@ -1,0 +1,12 @@
+ids 76 [['78b54af4747c49dc', '67a44a01de534ba1'], ['78b54af4747c49dc', '67a44b01de534ba1']] blind [{'name': 'k7', 'hash': 'c9e5fb450fd4c28443c99ecb444321759b2c13d922148378f76c8039bbf94f2b', 'opaque_image': 'e08b7faed24e4e3e.png', 'sid': 'b3d1101e361d4c66'}, {'name': 'm2', 'hash': '065ec6b71b208204c8d9b01243fb180b5ffc0e8868b3d6247e1cfea655fed5dd', 'opaque_image': '182c4fd95a654a96.png', 'sid': '985cd0b83ed843ac'}, {'name': 'f8', 'hash': 'c936cf474bc0ef7d81985f51c4f1e5bba1ee984290b9ef8cd788c31158bb4b85', 'opaque_image': '4ed114f60a3f4ec8.png', 'sid': '75bead5bbb3a4fbc'}]
+threshold 285 31
+A 10 10 10 6
+B 15 15 15 6
+C 18 18 18 9
+D 18 18 18 9
+E 17 17 17 8
+k7 10 10 10 5
+m2 14 14 14 8
+f8 14 14 14 7
+refinements 58 14 2
+real events Counter({'attempt': 413, 'sealed': 413, 'decision': 176, 'feedback': 176, 'request': 144, 'response': 144, 'refinement': 58, 'verification_rejected': 20, 'verified': 18, 'holdout_lock': 7})

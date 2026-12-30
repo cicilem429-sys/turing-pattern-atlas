@@ -1,0 +1,427 @@
+source,job,state,calls,tokens,cny,responses,reject,tools
+results,6e7fbb6fd24d4079,done,4,23035,0.02484776,4,0,check_turing_conditions check_turing_conditions solve_pde solve_pde solve_pde solve_pde
+results,851ae66d3bf849a6,done,2,11761,0.01744192,2,0,check_turing_conditions predict_wavelength solve_pde
+results,71170ce1c1b649c3,done,21,243465,0.1076744,21,0,check_turing_conditions predict_wavelength check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions predict_wavelength check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions compute_dispersion_relation check_turing_conditions compute_dispersion_relation solve_pde solve_pde check_turing_conditions check_turing_conditions solve_pde solve_pde check_turing_conditions check_turing_conditions solve_pde solve_pde check_turing_conditions check_turing_conditions solve_pde solve_pde solve_pde solve_pde test_robustness
+results,f05e6463116149da,done,2,14940,0.021863360000000002,2,0,solve_pde solve_pde
+results,4658f02dfd764119,done,3,17962,0.0122208,3,0,check_turing_conditions predict_wavelength run_parameter_search
+results,ff9183976ae14d58,done,2,12367,0.00874288,2,0,query_experiment_history extract_pattern_features
+results,c3c4daaf94444e95,done,9,64521,0.04042104,9,0,analyze_target_image predict_wavelength check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions run_parameter_search compare_patterns
+results,14b429864d6f4251,done,5,40100,0.03034184,5,0,query_experiment_history compare_patterns solve_pde test_robustness
+results,ae8b333e09544e86,done,2,15006,0.021267519999999998,2,0,query_experiment_history
+results,85a1581fa67d4c5e,done,1,5679,0.017576239999999996,1,0,
+results,8d9f29aa32c94a17,done,3,21065,0.01732792,3,0,compute_equilibrium compute_jacobian check_turing_conditions predict_wavelength compute_dispersion_relation
+results,7ad6fb9cf1764af6,done,3,27523,0.02780328,3,0,check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions solve_pde solve_pde solve_pde
+results,a5f6fb9e01b644f0,done,5,75607,0.06432752,5,0,solve_pde solve_pde test_robustness run_parameter_search run_parameter_search test_robustness
+results,1cb927bb5d10430e,done,4,63439,0.05502792,4,0,run_parameter_search run_parameter_search test_robustness
+results,36165519c7434686,done,1,12249,0.01502176,1,0,
+results,615d50c448514c0a,done,1,12837,0.027111200000000002,1,0,
+results,cd8eb18425754002,done,3,15924,0.0139736,3,0,analyze_target_image solve_pde
+results,e60d7b1d634a4f37,stopped,1,4790,0.00222008,1,0,solve_pde solve_pde
+results,7ba79b9557bc47c4,done,3,15563,0.01549224,3,1,query_experiment_history
+results,957527543b814569,verified,6,37724,0.022695200000000002,6,0,compute_equilibrium compute_jacobian check_turing_conditions predict_wavelength compute_dispersion_relation solve_pde extract_pattern_features
+results,603c80a3e71d443b,verified,8,98556,0.0635584,8,0,query_experiment_history check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde test_robustness test_robustness compare_candidates
+results,036598e35b434ca1,verified,6,100372,0.05906304,6,0,query_experiment_history check_turing_conditions check_turing_conditions run_parameter_search solve_pde solve_pde compare_candidates
+results,7221c9be4bc34fda,verified,9,202318,0.08441992,9,0,query_experiment_history predict_wavelength predict_wavelength run_parameter_search run_parameter_search solve_pde run_parameter_search solve_pde test_robustness
+results,8309aba864464bfb,verified,2,20627,0.025351040000000002,2,0,test_robustness
+results,4789772f69c74884,verified,2,28619,0.040808159999999996,2,0,query_experiment_history
+results,7bfb3afbef564e1f,verified,2,24233,0.03299504,2,0,run_parameter_search
+results,e592a2739a0a4920,verified,5,71193,0.0486832,5,1,test_robustness query_experiment_history test_robustness
+results,9c7c2cef2e4247de,verified,7,206000,0.10997856,7,0,query_experiment_history run_parameter_search run_parameter_search run_parameter_search run_parameter_search review_candidate review_candidate compare_candidates
+results,b50f16b78b664155,verified,2,33604,0.0515728,2,0,query_experiment_history
+results,c2a990bc88664787,verified,3,37981,0.037554080000000004,3,0,query_experiment_history test_robustness
+results,d7c92c55afb942fe,verified,4,24533,0.02166368,4,1,compute_equilibrium compute_jacobian check_turing_conditions predict_wavelength compute_dispersion_relation query_experiment_history
+phase3/data,0a5af2944e994fe3,verified,17,206858,0.0714128,17,2,check_turing_conditions predict_wavelength solve_pde predict_wavelength predict_wavelength predict_wavelength solve_pde solve_pde solve_pde predict_wavelength predict_wavelength predict_wavelength solve_pde solve_pde solve_pde predict_wavelength solve_pde predict_wavelength solve_pde predict_wavelength extract_pattern_features extract_pattern_features predict_wavelength solve_pde compute_dispersion_relation visualize_results export_report
+phase3/data,44d393a1e86a4a56,verified,5,72615,0.04918184,5,1,run_parameter_search run_parameter_search run_parameter_search
+phase3/data,308e9e4eef5142ba,verified,9,114502,0.06094304,9,1,query_experiment_history predict_wavelength predict_wavelength predict_wavelength run_parameter_search run_parameter_search run_parameter_search run_parameter_search run_parameter_search
+phase3/data,6e2a031012e3455c,verified,9,139320,0.05762728,9,2,run_parameter_search run_parameter_search run_parameter_search predict_wavelength predict_wavelength run_parameter_search
+phase3/data,11f6debda2c2487d,verified,5,67354,0.0440776,5,1,run_parameter_search run_parameter_search run_parameter_search
+phase3/data,2b70baeeac724481,verified,9,153363,0.0680552,9,1,run_parameter_search run_parameter_search predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength run_parameter_search run_parameter_search
+phase3/data,7ac53c4ec241437b,verified,13,238438,0.08094376,13,1,query_experiment_history check_turing_conditions predict_wavelength check_turing_conditions check_turing_conditions check_turing_conditions check_turing_conditions solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde predict_wavelength predict_wavelength export_report
+phase3/data,2579c8b4538b4f1e,verified,8,119885,0.05869448,8,1,analyze_target_image run_parameter_search run_parameter_search run_parameter_search run_parameter_search extract_pattern_features compare_patterns
+phase3/data,ede5beff79854105,partial,11,179715,0.07716792,11,3,analyze_target_image query_experiment_history compute_equilibrium check_turing_conditions predict_wavelength run_parameter_search run_parameter_search run_parameter_search run_parameter_search evaluate_loss compare_patterns
+phase3/data,4141a0ff0190484d,verified,10,155409,0.06587344,10,1,analyze_target_image check_turing_conditions predict_wavelength run_parameter_search run_parameter_search run_parameter_search run_parameter_search query_experiment_history evaluate_loss compare_patterns
+phase3/data,b4ec532eeb3e4d07,verified,3,30974,0.02814176,3,1,test_robustness
+phase3/data,bc242b2603214f0e,verified,2,18161,0.023764479999999998,2,0,test_robustness
+phase3/data,178200d55eb54e8e,verified,2,18232,0.023942480000000002,2,0,test_robustness
+phase3/data,a11ef92f8e4143fd,verified,2,18183,0.02377248,2,0,test_robustness
+phase3/data,d1858d45aced485a,verified,9,174091,0.08138328,9,1,query_experiment_history predict_wavelength check_turing_conditions predict_wavelength predict_wavelength predict_wavelength predict_wavelength solve_pde solve_pde solve_pde solve_pde solve_pde solve_pde predict_wavelength predict_wavelength predict_wavelength solve_pde solve_pde solve_pde query_experiment_history
+phase3/data,cd5cf778af594067,verified,2,19794,0.0254472,2,0,test_robustness
+phase3/data,0bf4a449e1c74ee3,verified,4,47866,0.03493528,4,2,test_robustness
+phase3/data,c648c3e73356451c,verified,3,30710,0.02731376,3,1,test_robustness
+phase3/data,78b54af4747c49dc,verified,21,331270,0.09697672,21,1,check_turing_conditions predict_wavelength compute_dispersion_relation predict_wavelength predict_wavelength predict_wavelength predict_wavelength predict_wavelength solve_pde solve_pde solve_pde solve_pde predict_wavelength predict_wavelength predict_wavelength predict_wavelength solve_pde predict_wavelength solve_pde extract_pattern_features visualize_results solve_pde predict_wavelength predict_wavelength run_parameter_search predict_wavelength predict_wavelength predict_wavelength predict_wavelength solve_pde solve_pde predict_wavelength predict_wavelength solve_pde run_parameter_search
+phase4/db,bc6edff3078c4ec0,verified,16,164851,0.07497456,16,2,image theory experiment theory theory experiment theory experiment experiment experiment theory theory experiment
+phase4/db,952c56f7d9124a34,verified,6,31982,0.03982368,6,1,image theory experiment experiment
+phase4/db,7cdf5826edfe4343,verified,7,41737,0.03887184,7,0,image theory experiment theory experiment experiment experiment
+phase4/db,7befeb375f9a40d5,verified,8,38658,0.03897864,8,1,image theory experiment experiment experiment experiment
+phase4/db,39d001ed6bd74c50,verified,8,50585,0.0442836,8,0,image theory theory experiment theory experiment experiment experiment
+phase4/db,09b9516720c141d2,verified,10,66175,0.0446436,10,1,image theory experiment experiment experiment experiment experiment experiment
+phase4/db,7d5f8207d4b04125,verified,10,55160,0.04436552,10,0,theory fit fit fit fit fit fit fit theory fit fit fit fit fit fit fit fit
+phase4/db,f7609add08d54d06,verified,3,35517,0.018352,3,0,theory fit fit
+phase4/db,1c5a4c85493c424b,verified,5,14776,0.016024240000000002,5,0,image theory experiment experiment
+phase4/db,4c97df03637d43b9,verified,4,11738,0.0147596,4,0,image theory experiment experiment
+phase4/db,9abdbc6a7c644f2e,verified,5,15271,0.016824480000000003,5,0,image theory experiment experiment
+phase4/db,c88d3e8b4afa43cd,verified,5,16217,0.01553232,5,0,image theory experiment theory experiment
+phase4/db,7062998e280d4631,verified,5,14385,0.01499288,5,0,image theory experiment experiment
+phase4/db,2d659b9865e74dfa,verified,5,19155,0.01906936,5,0,image theory experiment experiment
+phase4/db,96faa7c4d1f941fa,verified,5,14255,0.01733088,5,0,theory experiment experiment experiment experiment
+phase4/db,51909c5bbde14350,verified,7,22377,0.020909360000000002,7,1,screen theory screen experiment experiment
+phase4/db,9e308cd647814228,verified,5,16721,0.0175948,5,0,theory experiment experiment experiment
+phase4/db,fe81351e1dc849cd,verified,4,12246,0.01882288,4,0,screen theory experiment
+phase4/db,b521fbab4ced4647,verified,6,17924,0.01635272,6,1,screen experiment screen experiment
+phase4/db,7114901a30394421,verified,4,8456,0.01008792,4,0,screen experiment experiment
+phase4/db,ed4285b15cb24819,verified,8,41348,0.0315796,8,0,theory theory theory theory experiment theory experiment experiment
+phase4/db,6b18da8c409a4905,verified,4,8782,0.01351192,4,0,screen experiment experiment
+phase4/db,867f461ce87a40c3,verified,3,6003,0.00850712,3,0,screen experiment
+phase4/db,04ae321b2d9e490e,verified,5,17979,0.020962,5,1,theory experiment experiment experiment
+phase4/db,61116ad37abd40a3,verified,7,19264,0.014649279999999999,7,0,screen theory experiment experiment experiment experiment
+phase4/db,ad845c3a086e46c5,verified,4,9534,0.01138288,4,0,screen experiment experiment
+phase4/db,d87ad74c680c4f58,verified,4,11446,0.0128432,4,0,theory experiment experiment experiment
+phase4/db,c35f3587939d4260,verified,4,8722,0.0100004,4,0,screen experiment experiment
+phase4/db,af72b62f60504eb6,verified,3,6002,0.008577119999999999,3,0,screen experiment
+phase4/db,c0ea45bc0f0948e8,verified,4,10409,0.01310624,4,0,theory experiment experiment
+phase4/db,38ba954297d8432b,verified,5,12648,0.01373928,5,0,screen experiment experiment theory
+phase4/db,5f50031715284b79,verified,5,17263,0.01954016,5,0,screen theory experiment experiment
+phase4/db,2f256dc0cf2f40fb,verified,12,104721,0.0578224,12,0,scan theory theory theory theory theory experiment theory experiment theory experiment
+phase4/db,90a5168564054aed,verified,7,34446,0.026895520000000003,7,0,scan theory experiment experiment theory experiment
+phase4/db,99bdba703a5d47b0,verified,1,20003,0.05292024,1,0,
+phase4/db,c35e22952a0d451d,verified,1,5631,0.01584824,1,0,
+phase4/db,eafbeb4a02d845df,verified,1,11145,0.02950424,1,0,
+phase4/db,bf3fcfa493524b6d,verified,1,6483,0.00660616,1,0,
+phase4/db,ce282051e6e741b9,verified,1,12876,0.01332784,1,0,
+phase4/db,2ee0e3d235374489,verified,3,68833,0.032616320000000004,3,0,theory theory
+phase5/db,9194b4c19a28493d,verified,4,6458,0.00744872,4,0,history search search
+phase5/db,d494a4ad5ec74a95,verified,3,10288,0.01236104,3,0,history prior search
+phase5/db,fca880a34a014d4d,verified,5,10878,0.01071008,5,0,prior search search search
+phase5/db,1b5b8b9940ad4011,verified,6,19097,0.01479232,6,0,search search search search search search
+phase5/db,4ea2b73857494fe7,verified,8,44868,0.028365519999999998,8,0,history search prior search search search search search history
+phase5/db,45c1794da4e842ce,verified,10,39234,0.029053839999999997,10,1,history prior search search search search search search history
+phase5/db,ddbf21c289ba460f,verified,7,20419,0.01653816,7,0,history search search search search search search
+phase5/db,f5bd936e6e4e4b5a,verified,6,17260,0.01592776,6,0,search search search search search
+phase5/db,a713c8f2fbc441bb,verified,7,19093,0.01814696,7,0,history search search search search search
+phase5/db,f43ec52161484d9d,verified,5,14462,0.01240448,5,0,search search search search
+phase5/db,cf159d6e101e45d0,verified,6,19103,0.01508744,6,0,search search search search search
+phase5/db,37df974622db470c,verified,8,27768,0.01908512,8,0,history prior search search search search search search
+phase5/db,355d846f1e314f73,verified,10,67947,0.0381972,10,1,history prior search search prior search search search history
+phase5/db,47bb63d2fbc8408d,verified,6,18623,0.01616072,6,0,search search search search search
+phase5/db,69b94d3b5e2d4c8b,verified,9,59267,0.02969008,9,0,prior search prior search prior search search search search search
+phase5/db,49ae4f8a5e6748b6,verified,6,19712,0.01442928,6,0,search search search search search
+phase5/db,e9ba1fdbe0f14a78,verified,13,37846,0.02211264,13,1,history search search search search search search search search search search
+phase5/db,741a885e8fbd412d,verified,7,40380,0.02282648,7,0,prior search search search search search search
+phase5/db,3a23d63c00c141af,verified,8,50626,0.03082056,8,0,history prior search search search prior search search
+phase5/db,71878aaf4d794525,verified,8,38517,0.02294688,8,0,prior prior search search search search search
+phase5/db,92bac6bc017b4da4,verified,6,14997,0.01532472,6,0,history search search search search
+phase5/db,f4d437d60ae44581,verified,6,21978,0.02146256,6,0,search search search search search search history
+phase5/db,e43166338eaa4577,verified,8,25987,0.018592960000000002,8,0,history search search search search search search
+phase5/db,fc2c948cc0184714,verified,11,92558,0.0448056,11,0,history search prior prior search prior prior search prior search
+phase5/db,0133db8f1ec74179,verified,4,11171,0.00991496,4,1,prior search
+phase5/db,58f37ad43bc1451f,verified,8,27436,0.017652,8,0,search search search search search search search
+phase5/db,0d8ed3f2b6b24894,verified,11,70519,0.03102752,11,0,prior prior search prior search search search search search search
+phase5/db,2e6856fa0f544d89,verified,6,20140,0.0154248,6,1,search search search search
+phase5/db,8297bc959da940bf,verified,7,22417,0.01524432,7,0,search search search search search search
+phase5/db,9bc03e58648c490d,verified,7,25397,0.01864488,7,0,search search prior search prior search
+phase5/db,9f7b579a24f84f0e,verified,6,33636,0.02408416,6,0,prior search search search history
+phase5/db,d78a4b161d414e98,verified,8,39919,0.02447328,8,0,history search prior search search prior search search
+phase5/db,ac4a41ff01504b30,verified,6,28091,0.02102568,6,0,history prior search search search search history
+phase5/db,e5b054d20c244d36,verified,7,23384,0.01714292,7,0,history search search search search search search
+phase5/db,fac40db4486b465a,verified,8,23074,0.01594592,8,0,history search search search search search search
+phase5/db,c46aa67c15cb4f83,verified,7,32670,0.0217164,7,0,history prior search search search search
+phase5/db,656485228d204f7c,verified,6,17511,0.01609376,6,0,search search search search search
+phase5/db,5757469db2ee4c7b,verified,7,19250,0.017023200000000002,7,0,search search search search search search
+phase5/db,b2981dd7977e49f3,verified,8,42990,0.022212080000000002,8,0,history prior search search search search search search
+phase5/db,3a0098daf74344a0,verified,9,54713,0.03172536,9,0,prior history search prior search prior search search search
+phase5/db,6a79053e2b554d19,verified,8,43291,0.02463612,8,0,prior history search search search search search search
+phase5/db,45a4412813d34871,verified,7,21109,0.01816488,7,0,search search search search search search
+phase5/db,809e494875be477f,verified,7,20267,0.014689520000000001,7,0,history search search search search search
+phase5/db,980ca48bdf594f95,verified,6,17425,0.01567688,6,0,history search search search search search
+phase5/db,6c3bec0129404522,verified,6,16729,0.014405280000000001,6,0,search search search search search
+phase5/db,a2d8bfac35c24e17,verified,13,120752,0.04745768,13,0,prior prior search history search search search search history search prior search
+phase5/db,c5d6da13bb01481e,verified,5,15955,0.01552656,5,0,history search search search search
+phase5/db,22d7953d52b449ed,verified,5,13469,0.01317552,5,0,search search search search
+phase5/db,7553b4753d8f4abd,verified,7,18027,0.01517536,7,0,history search search search search search
+phase5/db,401179fd8e3b48e7,verified,6,19136,0.017894320000000002,6,0,search search search search search
+phase5/db,116759fa032c4ba3,verified,8,24526,0.016952000000000002,8,0,history prior search search search search search search
+phase5/db,aa90e5d2c7bc42c7,verified,10,29012,0.0224296,10,2,search search search search search search search
+phase5/db,aa2fd0c507e04d7f,verified,9,51690,0.02508992,9,0,history prior search search search search search search search
+phase5/db,f02219daec1f4ba6,verified,7,58086,0.0346156,7,0,prior search prior history prior search search search search
+phase5/db,f07f93cd2036442a,verified,8,47978,0.02531568,8,0,prior search search history search search search
+phase5/db,70c6a1dc53994c64,verified,8,48562,0.02736272,8,0,prior search search history search search search
+phase5/db,8fad564f79114e19,verified,8,39372,0.022846,8,0,prior search search search search search search
+phase5/db,f0bbb4e7cc354120,verified,4,10358,0.00974848,4,0,prior search history
+phase5/db,d25b6e6f7afa40ca,verified,6,30403,0.01940768,6,0,prior search search search search
+phase5/db,1394522ad2524164,verified,8,26171,0.01579368,8,0,prior search search prior search search search
+phase5/db,c18905660fbf49d3,verified,7,21591,0.01929312,7,0,search search search search search search
+phase5/db,cc0067c886e64342,verified,7,38136,0.02429128,7,0,history prior search search search search search
+phase5/db,6eb316218264463e,verified,6,30074,0.020305479999999997,6,0,prior search search search search
+phase5/db,dc2da91173834c0b,verified,7,19956,0.01506016,7,0,search search search search search search
+phase5/db,c08c1f3d15844793,verified,7,44851,0.02792464,7,0,prior history search prior search search search
+phase5/db,797bd89507ae4244,verified,8,44757,0.02334344,8,0,prior search search search search search search
+phase5/db,87c2dc5f18814d89,verified,5,30860,0.02529116,5,0,search prior search search prior search
+phase5/db,1e1ceafe8b71452c,verified,8,23845,0.0162804,8,0,prior search search search search search search
+phase5/db,38492fb424054cbb,verified,9,42352,0.02323448,9,0,history prior search search search search search search
+phase5/db,3a6bed21b4d143da,verified,6,18649,0.014243200000000001,6,0,search search search search search
+phase5/db,d1ef0cde0f044902,verified,9,30021,0.01992056,9,1,prior search search search search search search
+phase5/db,105aebeead3e4d32,verified,7,21906,0.017317600000000002,7,0,history search search search search search
+phase5/db,8ca6c58a123c4148,verified,5,15832,0.01505744,5,0,search search search search
+phase5/db,2809bd3a5b3c4829,verified,7,22832,0.01439992,7,0,search search search search search search
+phase5/db,045a84fc53024635,verified,7,46085,0.03040872,7,0,prior search search prior search search search search search
+phase5/db,7e095fde707c403a,verified,6,19240,0.01596744,6,0,search search search search search
+phase5/db,23c998bd096348fc,verified,9,52544,0.02577192,9,0,prior prior search search history search search search
+phase6/db,cfeb8b8290a741f5,verified,4,6677,0.00822272,4,0,history search search
+phase6/db,da00874b27fa45f3,verified,5,10875,0.01065496,5,0,history prior search search search
+phase6/db,94da505f96c34547,verified,5,18642,0.01595088,5,0,history prior prior search search
+phase6/db,56f0f91c63ee42eb,insufficient,3,5744,0.00855312,3,3,
+phase6/db,0c0a82c1cc3d4fa4,verified,5,10434,0.01246624,5,0,act act act act
+phase6/db,46433bf575164a0a,verified,10,58636,0.0299296,10,1,history prior prior search search search search search
+phase6/db,7026ba73a2ac44af,verified,9,49226,0.03213104,9,0,history search search search search prior prior search search
+phase6/db,0181da02c9f8439e,verified,8,30321,0.0211408,8,0,history prior search search search search search search
+phase6/db,f790af270e344ac6,verified,11,74247,0.0334824,11,0,history prior search history prior history prior search search search search search search
+phase6/db,71791fbe685c4436,verified,9,23114,0.02096136,9,0,act act act act act act act act
+phase6/db,4a418c53c9cb413a,verified,9,49598,0.02535128,9,0,history prior prior search search search search search search
+phase6/db,160722bed32e4827,verified,9,23583,0.02214048,9,0,act act act act act act act act
+phase6/db,755a14f1b80648c6,verified,7,19879,0.016048800000000002,7,0,history search search search search search
+phase6/db,0f3358dc44b84d61,verified,6,17873,0.01721976,6,0,history prior search search search search
+phase6/db,7afa1e2dd5124ff8,verified,8,25198,0.01991,8,1,history search search search search search
+phase6/db,3d2e102fd76c45cc,verified,9,23688,0.02272248,9,0,act act act act act act act act
+phase6/db,5c2c49a5fcb64a75,verified,6,14379,0.014406,6,0,history search search search search
+phase6/db,9dd40966b58149a5,verified,9,23292,0.02129448,9,0,act act act act act act act act
+phase6/db,6644b92fdd9f4733,verified,9,23390,0.02119648,9,0,act act act act act act act act
+phase6/db,f2aab293c3394beb,verified,9,39228,0.022426,9,0,history prior search search prior search search search search
+phase6/db,a90e2fd09f884f35,verified,10,58775,0.02697016,10,1,history prior prior search search search search search search
+phase6/db,e1cfb07dcaed433a,verified,7,24601,0.01763976,7,0,history prior search search search search search
+phase6/db,8e54e816bfd84cd8,verified,6,15986,0.01398656,6,0,history search search search search
+phase6/db,efe1e486eba849c9,verified,9,23872,0.02451248,9,0,act act act act act act act act
+phase6/db,a503815339fe42dd,verified,9,24014,0.0227572,9,0,act act act act act act act act
+phase6/db,2376318e83224953,verified,6,16715,0.01460528,6,0,history search search search search search
+phase6/db,e7fb0b5963294600,verified,9,34492,0.018278,9,2,history prior search search search search search
+phase6/db,916e4e0d1b4a4066,verified,6,16115,0.01327968,6,0,history search search search search
+phase6/db,6ef9123f87584397,verified,8,25427,0.0177096,8,0,history search search search search search search
+phase6/db,b20c8c0bbc2e4892,verified,9,56514,0.02996784,9,0,history prior prior search search prior search search search
+phase6/db,8b01efd8ba5c4b9d,verified,11,65740,0.031660719999999996,11,0,history prior prior search search search search search search prior search
+phase6/db,d82a3807d2384062,verified,9,23585,0.021335200000000002,9,0,act act act act act act act act
+phase6/db,b1296585c04d4f7f,verified,9,23060,0.02125312,9,0,act act act act act act act act
+phase6/db,86411392fa684fac,verified,8,34967,0.02003504,8,0,history prior search search prior search search search
+phase6/db,7369bfb7ceb34def,verified,7,18009,0.01526536,7,0,history search search search search search
+phase6/db,203d9140d0cf430e,verified,9,49138,0.028963600000000003,9,0,history prior search prior search prior search search search
+phase6/db,afa38522e7b04c37,verified,8,42201,0.02352392,8,0,history prior prior search search search search search
+phase6/db,c1cf6eb41ec441e2,verified,9,23838,0.02341248,9,0,act act act act act act act act
+phase6/db,f3e2983adc474edd,verified,9,27975,0.01998176,9,0,history search search search search search search search
+phase6/db,86d9134147824f3c,verified,10,76109,0.03581664,10,2,history prior prior search search search prior search
+phase6/db,a9bf407e6c254b55,verified,8,34999,0.02162456,8,0,history prior prior search search search search search
+phase6/db,0b83855c891b4f74,insufficient,16,116466,0.04155048,16,3,prior history search search prior search search prior prior prior search search search
+phase6/db,15ed2b9ded124cf3,verified,11,39575,0.0219792,11,1,history search search search search search search search search
+phase6/db,18f0be74b41f4065,verified,9,23572,0.02252048,9,0,act act act act act act act act
+phase6/db,665a3efa9bcb402b,verified,9,23312,0.020105200000000004,9,0,act act act act act act act act
+phase6/db,c94892890020402f,verified,11,48778,0.0273256,11,0,history prior search search prior search search search prior search
+phase6/db,682799cb70a2479f,verified,9,23583,0.0210312,9,0,act act act act act act act act
+phase6/db,24d2eed7738b4aa4,verified,7,24506,0.016594,7,0,history prior search search search search search
+phase6/db,a59bd7f276a74abb,verified,9,23538,0.020551200000000002,9,0,act act act act act act act act
+phase6/db,23f3dd9059a84242,verified,7,18298,0.01460472,7,0,history search search search search search
+phase6/db,5172cbdd811d4e46,verified,8,29035,0.01717008,8,0,history prior search search search search search search
+phase6/db,83a44bb1785447f5,verified,9,23354,0.0197932,9,0,act act act act act act act act
+phase6/db,52fc5b3c01454a7b,verified,9,23965,0.0227016,9,0,act act act act act act act act
+phase6/db,965c3a3e9a1544fe,verified,9,31437,0.01908312,9,1,history prior search search search search search search
+phase6/db,ba93fa6ab37a459c,verified,8,22289,0.01673096,8,0,history search search search search search search
+phase6/db,b272bdb612454592,verified,9,32607,0.01994896,9,0,history prior search search search search search search search
+phase6/db,60705f22376b4e19,verified,9,43451,0.026921280000000002,9,0,history prior search search search search prior prior search
+phase6/db,e61f30546e184f58,verified,8,25879,0.01800008,8,0,prior history search search search search search
+phase6/db,b33de81fff6a47ec,verified,7,23886,0.01696016,7,0,history prior search search search search search
+phase6/db,c28ecb5a58864fd3,verified,8,24171,0.01617488,8,0,history search search search search search search
+phase6/db,e777ec3cf4764a18,verified,9,30859,0.02191904,9,1,history search search search search search search
+phase6/db,ffdbb3224a10490f,verified,8,28939,0.01721432,8,2,search search search search search
+phase6/db,7758ff1eaf414f8d,verified,8,42347,0.02445528,8,0,history prior prior search search search search search
+phase6/db,9ad8170a66aa4a1c,verified,12,91583,0.04386856,12,0,history prior search prior search search prior search prior search prior search
+phase6/db,5ea35480f88a4f38,verified,10,64915,0.03715568,10,0,history prior prior search search search search search search search search search history
+phase6/db,ffdd3e1f4fd543d5,verified,7,21088,0.016048,7,0,history search search search search search
+phase6/db,4fe2ab73420e4629,verified,9,59134,0.03245976,9,0,history prior search search search prior prior search search search
+phase6/db,3f491edbf3e84529,verified,9,32695,0.01954032,9,0,prior search search search search search search search
+phase6/db,dddd7f6c790546d4,verified,7,22326,0.01566608,7,0,prior history search search search search search
+phase6/db,b674b7f0e0ed4331,verified,10,26824,0.0192308,10,0,history search search search search search search search search
+phase6/db,8a1926507dc048c9,verified,12,137573,0.05406688,12,0,history prior prior search prior search prior search search search prior search search
+phase6/db,84d80786e9854b7d,verified,9,23622,0.0215532,9,0,act act act act act act act act
+phase6/db,b2c4f4ddf5484533,verified,8,24556,0.01757112,8,0,history search search search search search search
+phase6/db,8a1abed820be44ac,verified,7,38381,0.02376056,7,0,history prior prior search search search search search
+phase6/db,826993bfc77541c7,verified,9,24181,0.02335032,9,0,act act act act act act act act
+phase6/db,30ba5d22d1924304,verified,8,34625,0.02401536,8,0,history prior search prior search prior search search
+phase6/db,93bd01955f6741d0,verified,11,65770,0.02938104,11,0,history prior prior search search search search search search search search
+phase6/db,c90303db1e394427,verified,9,23371,0.0196292,9,0,act act act act act act act act
+phase6/db,3e520ea5663d4fe9,verified,9,31497,0.01996624,9,1,history search search search search search search
+phase6/db,edea3f66b90540f4,verified,9,46807,0.02625952,9,0,history prior search search prior search search search search search
+phase6/db,6385892afca24e42,verified,9,23564,0.02199448,9,0,act act act act act act act act
+phase6/db,3fa2395e35fa46ac,verified,7,34725,0.0216668,7,0,history prior prior search search search search
+phase6/db,4e054a6b23294bd0,verified,8,35221,0.02136992,8,0,history prior search search search history search search
+phase6/db,2e2bad2b021f4298,verified,12,99991,0.04263016,12,0,history prior prior history search search prior search search search prior search search
+phase6/db,aa640137ae924172,verified,2,6031,0.01360696,2,0,inspect
+phase6/db,1a744864fdfe4870,verified,8,39728,0.021824,8,0,history prior search history prior search search search search
+phase6/db,51c51e22086443ea,verified,9,57360,0.03030792,9,0,history prior prior search search prior search search search
+phase6/db,c9874d1d97814925,verified,8,38812,0.026850080000000002,8,0,history prior search search prior search search prior search
+phase6/db,30f7af723d1249a5,verified,9,23249,0.02054848,9,0,act act act act act act act act
+phase6/db,1acf5b1ef0034fd4,verified,9,45048,0.02325792,9,0,history prior search prior prior search search search search
+phase6/db,1357acaa657c4c00,verified,9,24086,0.02230832,9,0,act act act act act act act act
+phase6/db,3bba4b13deb842b5,verified,8,29888,0.02007272,8,0,history prior search search prior search search search
+phase6/db,225a6e809e7642e3,verified,9,27219,0.01828904,9,0,history prior search search search search search search
+phase6/db,bf5f6f898ef649bf,verified,9,61293,0.02941376,9,0,history prior prior search search prior search search search search
+phase6/db,9e073598f3ae4dc8,verified,10,67789,0.03089,10,1,history prior prior search prior search search search search
+phase6/db,7d3c8b46933a43f3,verified,9,39516,0.023279519999999998,9,0,history prior search search search prior search search search
+phase6/db,0ffe0d108e39476e,verified,8,22143,0.01645096,8,0,history search search search search search search
+phase6/db,1cdf4c0b57e04567,verified,7,32564,0.02045888,7,0,history prior search search search search search
+phase6/db,17b43e49fc5f4f1f,verified,10,43901,0.0251216,10,0,history prior search search search search prior search search search
+phase6/db,8c1ab57bbb26492c,verified,8,27587,0.01756776,8,0,history prior search search search search search search
+phase6/db,43111e339ea44742,verified,7,37421,0.022552720000000002,7,0,history prior search prior search search search search
+phase6/db,ae5490dc8b6e4c92,verified,7,20683,0.01589952,7,0,history search search search search search
+phase6/db,dc8d459914744507,verified,9,35763,0.02036208,9,0,history prior search search search search search search search
+phase6/db,57c0bd84839e4a7d,verified,7,20639,0.01659376,7,0,history search search search search search
+phase6/db,54ba0ac074234b25,verified,6,16487,0.01440392,6,0,history search search search search
+phase6/db,6fd3baa421394989,verified,7,31526,0.02228256,7,0,history search prior search search search search
+phase6/db,1716e377786a4727,verified,7,16756,0.014980160000000001,7,0,history search search search search search
+phase6/db,abc7e892aa504fb9,verified,10,72443,0.03973488,10,0,history prior prior search search search prior search prior search
+phase6/db,f7b2a645857b4bb7,verified,7,23546,0.01674592,7,0,history prior search search search search search
+phase6/db,35b8253f4d4d44c3,verified,9,23802,0.02576448,9,0,act act act act act act act act
+phase6/db,4207a2ae3edb4e93,verified,8,33668,0.02233536,8,0,history prior search search search search prior search
+phase6/db,74548901bef34e61,verified,9,43947,0.02479848,9,0,prior history prior search search search search search search
+phase6/db,62ff1095f7744422,verified,8,44378,0.02572048,8,0,history prior search prior prior search search search search
+phase6/db,d0b1f78976524a9a,verified,8,50878,0.02885968,8,0,history prior search prior search search prior search search prior search
+phase6/db,6f11da6cce844976,verified,8,43627,0.024532,8,0,history prior prior search search search search search
+phase6/db,fd66bd6b2191468b,verified,9,23893,0.0225932,9,0,act act act act act act act act
+phase6/db,2f4256db80e74a34,verified,10,41789,0.02322792,10,0,history prior search prior search search search search search
+phase6/db,e03d4bb5427441ea,verified,9,23631,0.0210492,9,0,act act act act act act act act
+phase6/db,08e1f9d7ad614e27,verified,12,89846,0.0416452,12,0,history prior search search prior prior search search prior search search search
+phase6/db,620cfe0487b349c7,verified,7,41753,0.02672488,7,0,history prior prior search search prior search search
+phase6/db,172f9073ef0343bd,verified,8,21757,0.01790048,8,0,history search search search search search search
+phase6/db,461b441f259d4121,verified,7,20965,0.01505424,7,0,history search search search search search
+phase6/db,d41ff3fb0eda4b12,verified,8,53179,0.03464432,8,0,search prior search prior search prior search search search search search search search search search search search search
+phase6/db,09f719e350784de1,verified,8,57351,0.03316736,8,0,history prior prior search prior search search prior search search
+phase6/db,ec3a524478074bef,verified,7,24983,0.018568,7,0,history prior search search search search search
+phase6/db,da63e5a8e7264d01,verified,7,20439,0.01530464,7,0,history search search search search search
+phase6/db,058c138671b94716,verified,8,46205,0.03135,8,0,history search prior prior search search search prior search search
+phase6/db,891c5e51bdf2458c,verified,7,17857,0.01507312,7,0,history search search search search search
+phase6/db,389619ab1a364ef8,verified,10,53913,0.03185376,10,0,history prior search prior search search search search search search search
+phase6/db,c6604716a60d40a1,verified,9,49240,0.02429552,9,0,history prior prior search search search search search search
+phase6/db,ac07939bc6de4146,verified,8,23846,0.01785328,8,0,history search search search search search search
+phase6/db,4ab2fe93648b436a,verified,9,35070,0.02564672,9,1,history prior search search search search search history
+phase6/db,c4065176e2cc4d9f,verified,9,23402,0.0199732,9,0,act act act act act act act act
+phase6/db,1ed45dfe0bba4f2f,verified,9,65708,0.03591528,9,0,history prior prior search prior search search search search
+phase6/db,a87339beb2f84227,verified,10,65122,0.02961248,10,0,history search prior search prior search search search search search
+phase6/db,19f9920f983a48d6,verified,8,30132,0.01739416,8,0,history prior search search search search search search
+phase6/db,1f314094b9294146,verified,8,27656,0.01760488,8,0,history prior search search search search search search
+phase6/db,0176297a1ea843e1,verified,7,20528,0.01598664,7,0,history search search search search search
+phase6/db,c97d8f922aaa42e9,verified,8,32998,0.022092960000000002,8,1,history prior search search search search search
+phase6/db,4ac458c8f2404c85,verified,7,20929,0.015652,7,0,history search search search search search
+phase6/db,e6da910b02c64e71,verified,9,23857,0.02299448,9,0,act act act act act act act act
+phase6/db,3de93f8a44e8433d,verified,9,46423,0.02548552,9,0,history prior search prior prior search search search search
+phase6/db,655aa84631e34f7f,verified,9,28504,0.01880136,9,0,history prior search search search search search search search
+phase6/db,8e94a4cfbce045fe,verified,9,23588,0.020843200000000003,9,0,act act act act act act act act
+phase6/db,9db7664149764167,verified,10,46444,0.02331272,10,0,history prior search prior search search search search search search
+phase6/db,ac85b4ed63f348e7,verified,9,27320,0.0183984,9,0,history search search search search search search search
+phase6/db,c01b1da21393468d,verified,11,92077,0.04346864,11,0,history search prior prior search search prior prior search search
+phase6/db,c491b93265734229,verified,9,23407,0.0195272,9,0,act act act act act act act act
+phase6/db,030dd4d72f3b4249,failed,7,33477,0.02121648,7,0,history prior prior search search search search search
+phase6/db,c3ef5064835a4d1f,verified,7,20059,0.01710256,7,0,history search search search search search
+phase6/db,0e50c100fcd64001,verified,8,47436,0.02757904,8,0,history prior search prior search prior search search
+phase6/db,c26ca5c6700d4bea,verified,8,38296,0.02218392,8,0,prior history prior search search search search search
+phase6/db,dfacaa0f53ef4379,verified,9,40614,0.024184,9,0,history search prior prior search search search prior search
+phase6/db,77d2cbccfcb947db,verified,9,40469,0.02097984,9,0,history prior search prior search search search search
+phase6/db,2a45e13325e14801,verified,9,23971,0.02486048,9,0,act act act act act act act act
+phase6/db,43144bc5ac654194,verified,8,23660,0.01675976,8,0,history search search search search search search
+phase6/db,e85b699e98384a7f,verified,10,55796,0.0262844,10,0,history prior prior search search search search search search search
+phase6/db,b7b089dba7d4451f,verified,7,24335,0.017116,7,0,history prior search search search search search
+phase6/db,67d05057263d4869,verified,10,47174,0.02554224,10,0,history prior search search prior search search search search search
+phase6/db,1448a1c41c3e4a96,verified,7,19995,0.01546816,7,0,history search search search search search
+phase6/db,23bbc8c31b18473a,verified,9,23440,0.0212252,9,0,act act act act act act act act
+phase6/db,22347ece2f674ff7,verified,10,26802,0.02325448,10,0,act act act act act act act act act
+phase6/db,e51a93579e9f403b,verified,7,23231,0.01563104,7,0,prior history search search search search search
+phase6/db,b10fc583ae504f48,verified,10,48316,0.02786264,10,0,history search prior search search prior prior search search
+phase6/db,654d34088e8b4f4a,verified,6,19230,0.015209440000000001,6,0,history search search search search search
+phase6/db,df678b38def84473,failed,10,57047,0.02981168,10,0,history prior prior search search search search prior
+phase6/db,f0e8ddce9e464d01,verified,9,24003,0.0219912,9,0,act act act act act act act act
+phase6/db,907ee278ad814822,verified,6,16379,0.01343416,6,0,history search search search search
+phase6/db,84499ffc488b46dd,verified,7,19531,0.01632856,7,0,history search search search search search
+phase6/db,657f6627e1194154,verified,8,30309,0.02092896,8,0,history prior search search search prior search search
+phase6/db,9a9c9e6a88f540f0,verified,9,45197,0.02380944,9,0,prior search prior search search history search search
+phase6/db,40762f8d920c481b,verified,8,37294,0.02275696,8,0,history prior prior search search search search search
+phase6/db,79e65f14c12a4b0c,verified,7,27087,0.0233584,7,0,history prior search search search search prior search
+phase6/db,26f52a6136974354,verified,9,41941,0.02179976,9,0,history prior search search prior search search search search search
+phase6/db,baf3fde02ce242d5,verified,9,50109,0.02381312,9,0,history prior prior prior search search search search search
+phase6/db,121b3a151afd4460,verified,10,74151,0.03575496,10,0,history prior prior search prior search prior search search search
+phase6/db,4c26d7608a4a4d02,verified,7,21019,0.01542512,7,0,history search search search search search
+phase6/db,4ff1c9162d344430,verified,8,26591,0.02021456,8,1,history prior search search search search search
+phase6/db,9a0a8cdfc19f40ab,verified,8,26151,0.019295200000000002,8,1,history search search search search search
+phase6/db,a01d55379dd6477b,verified,10,30029,0.02002768,10,0,history search search search search search search search search
+phase6/db,9d90c919b3fe4368,verified,6,16276,0.01322104,6,0,history search search search search
+phase6/db,4abc2d287adf43e2,verified,7,20176,0.01516416,7,0,history search search search search search
+phase6/db,d5c54c9ec0f54bce,verified,8,26750,0.01762104,8,0,history prior search search search search search search
+phase6/db,1bc3bde84d6d46e3,verified,8,23811,0.01680528,8,0,history prior search search search search search
+phase6/db,5080d84db51e48df,verified,9,24644,0.02566944,9,0,act act act act act act act act
+phase6/db,f351649284e64944,verified,6,20515,0.01610352,6,0,history prior search search search search search search
+phase6/db,d1d359bdcbaf4950,verified,8,38253,0.02467984,8,0,history search prior search prior search search prior search search
+phase6/db,2f180d4f595f4cd4,verified,10,46202,0.023272,10,1,history prior search prior search search search search search
+phase6/db,574336e9207b4b7f,verified,6,18968,0.01505632,6,0,search search search search search search
+phase6/db,776482e301d7408f,verified,9,23295,0.0193212,9,0,act act act act act act act act
+phase6/db,ac45cd89f81b49a6,verified,9,46254,0.02524728,9,0,history prior prior search search search search search
+phase6/db,1d19fd87782548ed,verified,9,58026,0.028821760000000002,9,0,history prior prior search history prior search prior search search search
+phase6/db,5bdac8da7e1845f5,verified,10,35667,0.01997736,10,0,history prior search prior search search search search search
+phase6/db,c6d2df108329405c,verified,9,23711,0.021803200000000002,9,0,act act act act act act act act
+phase6/db,d2ee17f96bf64389,verified,9,23825,0.02168208,9,0,act act act act act act act act
+phase6/db,75723222c24b4add,verified,12,102971,0.043475440000000004,12,0,history prior search prior search prior search prior search prior search search
+phase6/db,39840ba6e5234dbe,verified,7,23102,0.01584592,7,0,history prior search search search search search
+phase6/db,5290b475a47c4a0d,verified,9,23741,0.0209452,9,0,act act act act act act act act
+phase6/db,2af1341b265e483f,verified,9,23578,0.01859904,9,0,history search search search search search search search
+phase6/db,b6982741688844ac,verified,9,24241,0.024825200000000002,9,0,act act act act act act act act
+phase6/db,106b4ce02d9c4cea,verified,12,65155,0.02999272,12,0,history prior search search prior search prior search search search search search
+phase6/db,82bc1b27265c4607,verified,7,18711,0.01553496,7,0,history search search search search search
+phase6/db,50f5725d2f0d417e,verified,9,23854,0.022053200000000002,9,0,act act act act act act act act
+phase6/db,045e8093a2544d75,verified,7,21121,0.01554624,7,0,history search search search search search
+phase6/db,9d0f6773e3b04d09,verified,6,19274,0.01488944,6,0,history prior search search search search
+phase6/db,b7c82ab71445409e,verified,9,40295,0.024073999999999998,9,0,history prior search search search prior search search search
+phase6/db,8eb29cd6f891403a,verified,7,20472,0.014675760000000001,7,0,history search search search search search
+phase6/db,b0ab834ff2f447f0,verified,9,57957,0.03184392,9,0,history prior prior search search search search prior search search
+phase6/db,f434a56a9463481e,verified,9,23452,0.019983200000000003,9,0,act act act act act act act act
+phase6/db,c3b6af8d42934247,verified,10,65286,0.03073136,10,0,history prior search prior search prior search search search search
+phase6/db,879ea4d57b754b17,verified,6,23739,0.01654992,6,0,history prior prior search search search
+phase6/db,20a3edea79a1477c,verified,8,24622,0.01678024,8,0,history search search search search search search
+phase6/db,4f1d4577dc374703,verified,9,45667,0.02290176,9,1,history prior prior search search search search search
+phase6/db,70c8f21bedef42af,verified,11,77759,0.03254688,11,1,history prior prior search prior search search search search search
+phase6/db,c92200f07b7144d7,verified,14,137048,0.04618576,14,0,history prior prior search prior search prior prior search search search search search search
+phase6/db,5e10c0f8a4f64690,verified,9,23542,0.0201152,9,0,act act act act act act act act
+phase6/db,0dcfc72064c448cd,verified,9,24454,0.02213568,9,0,act act act act act act act act
+phase6/db,73928cd4ce1d4f82,verified,8,23954,0.01695552,8,0,history search search search search search search
+phase6/db,d89a3f47cd744553,verified,13,86428,0.0369812,13,0,history prior search prior search search search search prior search search search search
+phase6/db,3905990c1c8346d3,verified,6,15839,0.01403456,6,0,history search search search search
+phase6/db,8f52dbdfae4944ec,verified,8,42349,0.0249644,8,0,history prior search search prior search search search search
+phase6/db,29947a9872014f6e,verified,8,28064,0.018668,8,0,history prior search search search search search search
+phase6/db,f7a3cea370c04569,verified,8,45267,0.026928880000000002,8,0,history prior search prior search search prior search
+phase6/db,218e3cae15954053,verified,7,23253,0.0173828,7,0,prior search search search search search
+phase6/db,553fa1ff27c04ebf,verified,9,30646,0.01894152,9,1,history search search search search search search
+phase6/db,a0946f179def4648,verified,7,19995,0.01587504,7,0,history search search search search search
+phase6/db,208f7d3c32c04c8a,failed,6,12328,0.011151920000000001,6,0,history search search search search
+phase6/db,8a3d3e56f8804b84,verified,9,23703,0.0226692,9,0,act act act act act act act act
+phase6/db,7d741d081dcb40c6,verified,9,47502,0.02483696,9,0,history prior prior search search search search search search
+phase6/db,aa53a2e1e39d435f,verified,7,24783,0.01636048,7,0,history prior search search search search search
+phase6/db,465b808b007d42f2,verified,8,32582,0.021320640000000002,8,0,history prior search search prior search search search
+phase6/db,bbcecedff40c42e5,verified,13,63041,0.029579280000000003,13,0,history prior search search search search search prior search search search search
+phase6/db,106b2e80343c44eb,verified,8,37892,0.02140144,8,0,history prior search prior search search search search
+phase6/db,c135bea429bb47e6,verified,11,85639,0.037371680000000004,11,0,history prior prior search prior search prior search prior search search
+phase6/db,ccf7616ce1e54d1b,verified,6,17225,0.0160284,6,0,history search search search search search search search
+phase6/db,5e01c635ae254f9d,verified,5,9955,0.00719232,5,2,history prior history search
+phase6/db,b5a0afdffef7405b,verified,10,67213,0.03673752,10,0,history prior prior search search search prior search prior search
+phase6/db,9c788dcfed4b40da,verified,7,29897,0.02110736,7,0,history prior search search prior search search search
+phase6/db,b3a300cfc8c74c43,verified,10,68549,0.03375328,10,0,history prior search prior search search prior search search search
+phase6/db,fe9bc95670634c21,verified,7,21444,0.01593424,7,0,history prior search search search search search
+phase6/db,26a1ee36c1e148c7,verified,12,41584,0.02666128,12,1,history prior search search search search search search search search search
+phase6/db,cb84e552c97647e7,insufficient,12,61670,0.03778064,12,3,history prior search search search search search search search history prior
+phase6/db,0396eb785a534756,verified,9,23115,0.0185892,9,0,act act act act act act act act
+phase6/db,dc1ce4c26f48429b,verified,8,40613,0.02277984,8,0,history prior prior search search search search search
+phase6/db,528972c521d34d0e,verified,10,61312,0.03177904,10,0,history prior search search search prior search prior search search
+phase6/db,bae7d23de006495d,verified,8,22797,0.01715256,8,0,history search search search search search search
+phase6/db,8c6d07914d444c15,verified,10,54325,0.02581184,10,0,history prior search prior search search search search search search
+phase6/db,3d2c7b5047074690,verified,10,31366,0.01885112,10,0,history prior search search search search search search search
+phase6/db,e917fd48030a45ca,verified,7,28285,0.01923416,7,0,history prior search search prior search search search
+phase6/db,aef1b5c1a1784133,verified,12,64061,0.03240976,12,0,history prior search search search search prior search search search search search
+phase6/db,61bb7c70d87b44d2,verified,12,83128,0.036132,12,0,history prior prior search prior search search search search prior search
+phase6/db,d99d3622da534da9,verified,9,49385,0.02511952,9,0,history prior search prior search search search search search
+phase6/db,be680725f8c940da,verified,7,25744,0.01744808,7,0,search history search search search search search
+phase6/db,cdb278f68df84ddf,verified,7,20842,0.01600976,7,0,history prior search search search search search
+phase6/db,54e47913dac74ff5,verified,8,49113,0.03151128,8,0,history prior search prior search prior search search search
+phase6/db,8a43068648c9494c,verified,10,65484,0.031596479999999996,10,0,history prior search prior search prior search search search search
+phase6/db,e138ff95d8e347da,verified,9,28330,0.01717048,9,0,history prior search search search search search search
+phase6/db,4c8775edb4e84960,verified,8,32245,0.01971064,8,0,history prior search prior search search search
+phase6/db,18cbefec97784172,verified,8,30098,0.01733216,8,0,history prior search search search search search search

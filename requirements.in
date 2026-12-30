@@ -1,0 +1,10 @@
+numpy
+scipy
+scikit-image
+pillow
+fastapi
+uvicorn
+httpx
+python-dotenv
+python-multipart
+pytest

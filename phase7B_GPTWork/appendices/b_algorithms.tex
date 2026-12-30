@@ -1,0 +1,102 @@
+\chapter{核心算法与复核伪代码}\label{app:algorithms}
+
+\section{严格调度 S3 的执行协议}
+
+\begin{algorithm}[htbp]
+\caption{严格调度 S3：共享起点、共同动作集合、同一终选（第六阶段）}
+\begin{algorithmic}[1]
+\Require 目标 \(z\)、公共 P2 候选资源、4 个公共起点、动作集合
+  \(\{\texttt{pred},\texttt{space},\texttt{local},\texttt{bayes},\texttt{random}\}\)、预算 12
+\Ensure 12 步历史、终选点、留出记录
+\State 在冻结文件中读入目标、公共起点、随机流和预算
+\For{\(t=1,2,3,4\)}
+  \State 计算公共起点 \(\thetavec_t\)，求解并记录回执 \(y_t\)
+\EndFor
+\For{\(t=5,\dots,12\)}
+  \State 模型读本场历史，选择方法 \(m_t\) 并给出公开理由
+  \State 程序按 \(m_t\) 和当前候选池生成 \(\thetavec_t\)（不通知模型未来点）
+  \State 求解，记录特征、损失、告警、残差和留出；更新历史
+\EndFor
+\State 在所有无告警点中按“联合通过优先、损失最低、平局最早”选终选
+\State 用 5 个留出种子评价终选，写入结果；不替换失败的场
+\end{algorithmic}
+\end{algorithm}
+
+S1 与 S2 的差别只在第 5--12 步的动作选择规则：S1 使用固定序列，S2 使用预先写死的反馈规则；它们都不调用语言模型。因而 S3 的任何差异应归因于模型选择，而不应归因于候选集、预算或终选规则。
+
+\section{PatternAgent 的通用循环}
+
+\begin{algorithm}[htbp]
+\caption{PatternAgent 的工具循环（简化）}
+\begin{algorithmic}[1]
+\Require 任务合同 \(C\)、目标观测 \(z\)、允许工具集、参数范围、预算 \(B\)
+\Ensure 结构化回答、工具回执、终选或失败
+\State 组装系统消息（方程、参数范围、工具 schema、任务、预算）和当前状态
+\While{未结束且未超过预算}
+  \State 请求语言模型；得到文本、工具调用或最终答案
+  \If{有工具调用}
+    \For{每个未回应的工具调用}
+      \State 解析参数，按 schema 和范围校验
+      \If{校验失败}
+        \State 返回错误文本（不执行求解）
+      \Else
+        \State 执行函数，写入带调用 ID 的回执
+      \EndIf
+    \EndFor
+    \State 检查重复调用、连续失败、会话长度、剩余预算
+  \EndIf
+  \If{模型提交最终答案}
+    \State 按合同验证答案引用的实验 ID、字段、参数与摘要
+    \If{通过}
+      \State 保存回答并结束
+    \Else
+      \State 返回核验失败原因，要求补充实验或修正 JSON
+    \EndIf
+  \EndIf
+\EndWhile
+\State 若预算耗尽则按协议记录失败，保留所有轨迹
+\end{algorithmic}
+\end{algorithm}
+
+这里的“模型提交最终答案”可能是 JSON 形式的推荐序号，也可能是带字段的结构化说明；不同阶段的 schema 不同。模型不能直接写数据库，也不能在程序核验失败后替换已有回执。
+
+\section{544 份推荐的独立线性分类}
+
+\begin{algorithm}[htbp]
+\caption{由参数重算雅可比与允许谱并分类}
+\begin{algorithmic}[1]
+\Require 544 个有推荐的 \(\thetavec=(a,b,d)\)
+\Ensure 每场的 \(\tr J_*\)、\(g\)、classic 标签与交叉表
+\For{每个 \(\thetavec\)}
+  \State \(s\gets a+b\)，\(q\gets(b-a)/s\)
+  \State \(J_*\gets\begin{pmatrix}q&s^2\\-(1+q)&-s^2\end{pmatrix}\)
+  \State 对 \(i,j=0,\ldots,15\) 计算 \(\mu_{ij}\gets\pi^2(i^2+j^2)/1600\)
+  \State 对每个 \(\mu_{ij}\) 求 \(J_*-\mu_{ij}\diag(1,d)\) 的特征值最大实部
+  \State \(g\gets\max_{i,j}\max\Re\lambda(J_*-\mu_{ij}D)\)
+  \State \(\mathrm{classic}\gets(q<s^2)\land(g>0)\)
+  \State 分类 \((\mathrm{hit},q>s^2)\) 并存入表
+\EndFor
+\State 报告 \(502/23/19\) 的交叉表和 19 例的 \(\tr J_*\)、\(\mu_*\)、\(\lambda_*\)、\(g\)
+\end{algorithmic}
+\end{algorithm}
+
+本算法只使用推荐的参数，不使用模型的自然语言解释；若其结果与 \texttt{classification.csv} 不一致，则以原始参数的重算为准。本次重算 544 行全部一致，没有出现第四格（联合达标且 \(q<s^2\) 但 \(g\le0\)）。
+
+\section{统计复核}
+
+\begin{algorithm}[htbp]
+\caption{B2\(-\)B1 三口径的配对差、区间与符号翻转}
+\begin{algorithmic}[1]
+\Require 45 个主图场（15 图 \(\times\) 3 重复）的损失、联合、失败、终选索引
+\For{每个口径}
+  \State 形成每图-重复的合法配对（penalty 用全部，paired 去掉任一失败；common 用统一终选损失）
+  \State 对每图先平均有效重复，得到 15 个目标级差 \(d_1,\dots,d_{15}\)
+  \State 报告 \(\bar d\)、\(s_d\)
+  \State 用种子 6810213 有放回重抽 20000 次，给出 \(2.5\%\) 与 \(97.5\%\) 分位数
+  \State 枚举 \(2^{15}\) 个符号向量 \(s\)，算 \(p=\Pr(|s\cdot d|\ge|1\cdot d|)\)
+  \State 仅对预先注册的两项主检验按 Holm 校正；其余标为探索性
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+第四阶段测试的来源也用程序核对：读 \texttt{test120.csv} 的 \texttt{theta}、\texttt{seed}、\texttt{include} 三列；确认 120 行只有 60 个不同参数、2 个种子；56 行 applicable 对应 28 个参数组。该检查在第~\ref{sec:test120}节和第~\ref{ch:experiments}章分别报告一次，原因不是重复计样本，而是防止把历史测试误写成第六阶段的新实验。

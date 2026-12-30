@@ -1,0 +1,11 @@
+{"turn": 1, "job": "7ba79b9557bc47c4", "state": "done", "elapsed": 4.065919833024964, "usage": {"calls": 3, "tokens": 15563, "cny": 0.01549224, "pending": 0}}
+{"turn": 2, "job": "957527543b814569", "state": "verified", "elapsed": 9.289682833012193, "usage": {"calls": 6, "tokens": 37724, "cny": 0.022695200000000002, "pending": 0}}
+{"turn": 3, "job": "603c80a3e71d443b", "state": "verified", "elapsed": 78.41604408400599, "usage": {"calls": 8, "tokens": 98556, "cny": 0.0635584, "pending": 0}}
+{"turn": 4, "job": "036598e35b434ca1", "state": "verified", "elapsed": 55.64354424999328, "usage": {"calls": 6, "tokens": 100372, "cny": 0.05906304, "pending": 0}}
+{"turn": 5, "job": "7221c9be4bc34fda", "state": "verified", "elapsed": 129.85177062498406, "usage": {"calls": 9, "tokens": 202318, "cny": 0.08441992, "pending": 0}}
+{"turn": 6, "job": "8309aba864464bfb", "state": "verified", "elapsed": 20.86997783300467, "usage": {"calls": 2, "tokens": 20627, "cny": 0.025351040000000002, "pending": 0}}
+{"turn": 7, "job": "4789772f69c74884", "state": "verified", "elapsed": 2.1266358330030926, "usage": {"calls": 2, "tokens": 28619, "cny": 0.040808159999999996, "pending": 0}}
+{"turn": 8, "job": "7bfb3afbef564e1f", "state": "verified", "elapsed": 55.136542583990376, "usage": {"calls": 2, "tokens": 24233, "cny": 0.03299504, "pending": 0}}
+{"turn": 9, "job": "e592a2739a0a4920", "state": "verified", "elapsed": 28.467881667020265, "usage": {"calls": 5, "tokens": 71193, "cny": 0.0486832, "pending": 0}}
+{"turn": 10, "job": "9c7c2cef2e4247de", "state": "verified", "elapsed": 232.86583204200724, "usage": {"calls": 7, "tokens": 206000, "cny": 0.10997856, "pending": 0}}
+{"turn": 11, "job": "b50f16b78b664155", "state": "verified", "elapsed": 2.645437375002075, "usage": {"calls": 2, "tokens": 33604, "cny": 0.0515728, "pending": 0}}

@@ -1,0 +1,113 @@
+\chapter{数值求解方法}\label{ch:numerics}
+
+\section{空间离散}
+
+把 \(\Omega=(0,L)^2\) 划分成 \(n\times n\) 个等矩单元，单元中心为
+\((x_\ell,y_m)=((\ell+\tfrac12)h,(m+\tfrac12)h)\)，\(h=L/n\)，\(0\le\ell,m<n\)。在每个方向上使用二阶中心差分，并在区域外取镜像点以实施零通量边界。离散负拉普拉斯算子有第二类离散余弦变换（DCT-II）特征向量；其特征值为式~\eqref{eq:discrete-mu}的
+\[
+  \mu^h_{ij}=\frac4{h^2}\left[\sin^2\frac{i\pi}{2n}
+  +\sin^2\frac{j\pi}{2n}\right],\qquad
+  0\le i,j\le n-1.
+\]
+因此扩散项在 DCT 空间是对角的：对每个模态 \((i,j)\)，乘以
+\(-\mu^h_{ij}D\)。这避免了在每个时间步解二维线性系统；实际实现只做 DCT、逐点代数运算和逆 DCT。
+
+正式主实验取 \(n=96\)、\(L=40\)，故 \(h=0.4167\)。高密度复核另外使用 \(n=144,192,256\) 等网格；精度图反演用 \(n=96,\Delta t=0.05\)，复核用 \(n=144,\Delta t=0.025\)。不同 \(n\) 的允许谱不同，所以“同初值、同参数”并不等于“同离散系统”。
+
+\section{时间离散：半隐式 SBDF2}\label{sec:sbdf2}
+
+记 \(\delta=\Delta t\)，\(\widehat Y^{k}\) 为第 \(k\) 步的 DCT 系数。对扩散项用隐式、对反应项用显式，首步为
+\begin{equation}
+  (I+\delta\,\mu D)\widehat Y^{1}
+  =\widehat Y^{0}+\delta\,\widehat{F(Y^{0})},
+  \label{eq:sbdf2-first}
+\end{equation}
+此后使用二阶后向差分加二阶外推（SBDF2\cite{ascher1995}）
+\begin{equation}
+  (3I+2\delta\,\mu D)\widehat Y^{k+1}
+  =4\widehat Y^{k}-\widehat Y^{k-1}
+   +2\delta\left(2\widehat F(Y^k)-\widehat F(Y^{k-1})\right).
+  \label{eq:sbdf2}
+\end{equation}
+这里 \(\widehat F\) 先在物理网格上计算反应项再做 DCT；\(\mu\) 是每个模态的 \(\mu^h_{ij}\)，\(D=\diag(1,d)\)。由于 \(D\) 对角，两个分量独立求解；每一对 \((i,j)\) 只需除一个标量 \(3+2\delta\mu d_\ell\)。这是第~\ref{ch:numerics}章所说“扩散隐式、反应显式”的半隐式格式。
+
+一阶隐式—显式 Euler 仅用于第一步；后续的 BDF2 和外推反应分别对时间导数与反应项产生 \(O(\delta^2)\) 的局部截断误差。这个阶数结论依赖解足够光滑、格式线性稳定且非线性误差受控，不能自动传给阈值分割后的计数指标。
+
+\section{线性稳定性检查}
+
+设 \(J_*\) 是式~\eqref{eq:jac}的平衡雅可比矩阵，\(A=(3I+2\delta\mu D)^{-1}\)。把 \((Y^k,Y^{k-1})\) 作为状态，SBDF2 的线性更新矩阵为
+\begin{equation}
+  G(\mu)=
+  \begin{pmatrix}
+    A(4I+4\delta J_*) & A(-I-2\delta J_*)\\
+    I & 0
+  \end{pmatrix}.
+  \label{eq:G}
+\end{equation}
+项目在每个正式推荐处把连续谱的最大实部 \(\sigma(\mu)\) 与 \(G(\mu)\) 的谱半径比较：若存在 \(\mu\)（用离散允许值）使 \(\sigma(\mu)>10^{-10}\) 而 \(\rho(G)\le1+10^{-10}\)，或反之，记为时间离散改变失稳集合。对空间离散，则比较连续允许谱和离散允许谱中正增长模态的集合；对时间离散，则比较连续时间生长率和全离散放大因子。若时间离散改变失稳集合，程序直接拒算并要求减小 \(\Delta t\)；若只有空间离散与连续谱不同，则记录离散告警，该场不得作为正式推荐。
+
+在项目中，\(J_*-\mu D\) 的行列式与迹由解析式直接给出，而 \(G\) 的特征值由程序枚举；检查只枚举上三角（节省重复），理论 \(M\) 按所有有序指标计数。检查对象是线性化系统，因此它能发现“空间离散本不应当有某个不稳定模态”这类错误，却不能发现非线性、粗阈值或长时间亚稳态造成的终场误差。
+
+\section{初值构造与可比性}
+
+对固定 \(L\)，令 \(b_w=\operatorname{round}(16L/40)\)。初值由 DCT 系数左上 \(b_w\times b_w\) 个位置取独立标准高斯随机数 \(Z_{ij}\)，其余为零：
+\begin{equation}
+  \widehat\xi_\ell(i,j)=
+  \begin{cases}
+    n Z_{ij}/b_w, & 0\le i,j<b_w,\\
+    0,&\text{否则},
+  \end{cases}
+  \qquad
+  \xi_\ell(x)=\operatorname{IDCT}(\widehat\xi_\ell)(x).
+  \label{eq:init}
+\end{equation}
+然后加 \(\eps=0.01\) 到平衡态：
+\[
+  Y(x,0)=Y_*+\eps(\xi_1(x),\xi_2(x)).
+\]
+常数模也包含在随机系数里（\(i=j=0\)），所以初值一般不是精确平衡。Parseval 恒等式给期望空间均方
+\(\mathbb E\|\xi\|^2_{L^2}/|\Omega|=\eps^2\)。同一 \(L\) 和种子在不同网格上采样同一个带限函数；改变 \(L\) 时带宽取整 \(b_w\) 会改变，因此不同 \(L\) 的初场只作统计比较，不能称为逐点相同。初值必须保持两个分量严格为正，否则程序在求解前报错。
+
+\section{离散误差与常用检查}
+
+线性化误差有四个来源，应与非线性/统计误差分开：
+
+\begin{enumerate}[label=(\arabic*),leftmargin=1.8em]
+  \item 空间截断：二阶中心差分给式~\eqref{eq:discrete-mu}的谱；其 \(\mu^h_{ij}\le\mu_{ij}\)，固定指标差 \(O(h^2)\)。
+  \item 时间截断：SBDF2 的局部误差为 \(O(\delta^2)\)；首步隐式 Euler 只影响启动误差。
+  \item 模态枚举与线性稳定性：离散允许谱可能把低端模态移出带、把高端模态移入带；采用 \(i,j\le15\) 的正式枚举范围是冻结协议的一部分。
+  \item 观测离散：阈值、插值、连通域与 Rounding 使计数、面积、圆度发生变化；它们不属于 PDE 解的误差，但属于评价误差。
+\end{enumerate}
+
+项目在若干独立场做过网格/步长核查。高密度 H3 的原始 \(96^2\)、\(\Delta t=0.05\) 场为 22 斑；在联合加密到 \(144^2\)、\(\Delta t=0.025\) 后为 20 斑，延长时间也变为 20 斑（第~\ref{sec:highdensity}节）。第四阶段的 3 对精度图中，粗网格反演得到的推荐在 \(144^2\)、\(\Delta t=0.025\) 复验后 36/36 仍联合通过，但两侧各有计数变化；这只说明非常有限的精度范围内稳定，不说明任意网格下收敛。第三阶段 58 个原始场出现离散模态增减告警，双倍网格核查后 14 个仍有告警、2 个计数变化；告警场不参加无异常排名。所有验证都是经验性的，不是对非线性离散收敛的统一证明。数值实现基于 NumPy、SciPy、scikit-image 与 Matplotlib\cite{harris2020,virtanen2020,vanderwalt2014,hunter2007}。
+
+\section{有限时间与近稳态判据}
+
+对一个数值解 \(Y^n\)，定义半离散右端残差
+\begin{equation}
+  r_{\mathrm{res}}(Y)=
+  \left(\frac1{|\Omega|}\int_\Omega
+  \left|D\Delta_hY+F(Y)\right|^2\dd x\right)^{1/2},
+  \label{eq:residual}
+\end{equation}
+其中 \(\Delta_h\) 是离散拉普拉斯。再以每约 1 个时间单位取一次的单步变化量
+\[
+  r_{\mathrm{step}}^k=\left(\frac1{|\Omega|}\int_\Omega
+  \left|\frac{Y^k-Y^{k-1}}{\Delta t}\right|^2\dd x\right)^{1/2}
+\]
+的最后五次最大值衡量末段变化。项目定义“近稳态”为：在终时 \(T=300\) 处，\(r_{\mathrm{res}}<10^{-5}\) 且末五次 \(r_{\mathrm{step}}<10^{-5}\)。这是一个数值判据，不是数学上证明解已经收敛到固定点或稳态分支。
+
+所有 544 份正式推荐在 \(T=300\) 均不满足该双阈值；高密度补充的 100 个新种子场也未满足。因此本文能报告的是“有限时间生成”或“在该数值精度下接近稳态”，不能报告“已形成稳定 Turing 斑图”。同时，残差小也不意味着计数稳定：图~\ref{fig:sensitivity}中的高密度例子在近稳态时计数仍可随网格和初值变化。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{fig_formation.pdf}
+\caption{有限时间演化示例（H3，原始 \(96^2\)、\(\Delta t=0.05\) 条件，六个时刻）。演化来自实际保存的浓度场，不是示意图。该样例在联合加密和延时后变为 20 斑，说明有限时间图像本身不能当成稳态或初值鲁棒性证据。}
+\label{fig:formation}
+\end{figure}
+
+\section{数值求解器与观测的接口}
+
+每次求解的返回值包括：参数、种子、网格和步长；终场的特征、损失与告警；终场残差、末段变化率和是否近稳态；连续和离散线性检查摘要；以及写入磁盘的终场数组和可复现摘要。目标图像、随机种子、离散设置和评价函数在查询前固定。程序的输出是后续 PatternAgent 推理的输入；模型不能读取目标真参数（生成目标图的参数）、未参与的留出种子或未完成的真实场。
+
+项目把数值失败分为四类并在记录中保留：参数/初值越界导致求解前拒绝；求解中非有限、负值或峰值过大；离散告警；正常终止但跨过计数/杂质门槛的数值不达标。前三类可以用程序防止进入推荐，第四类是研究问题本身的结果，不能用程序“改成通过”。

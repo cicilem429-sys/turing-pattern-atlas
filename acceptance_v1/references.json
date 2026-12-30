@@ -1,0 +1,72 @@
+[
+  {
+    "turn": 1,
+    "job": "85a1581fa67d4c5e",
+    "ids_in_answer": {}
+  },
+  {
+    "turn": 2,
+    "job": "8d9f29aa32c94a17",
+    "ids_in_answer": {}
+  },
+  {
+    "turn": 3,
+    "job": "7ad6fb9cf1764af6",
+    "ids_in_answer": {
+      "8c5af0fc6d0f4ff6": 1,
+      "21a5fdcb284c4f81": 1,
+      "4405331edf19498c": 1
+    }
+  },
+  {
+    "turn": 4,
+    "job": "a5f6fb9e01b644f0",
+    "ids_in_answer": {
+      "0ca2809f57ac425a": 1,
+      "7cd63d23ef364586": 1,
+      "5fedddc79f0041e3": 1,
+      "9681dbdeccc344d7": 1,
+      "1658d57046424409": 1
+    }
+  },
+  {
+    "turn": 5,
+    "job": "1cb927bb5d10430e",
+    "ids_in_answer": {
+      "568752ff93984035": 1,
+      "784274fcdd584a24": 1,
+      "ffcc105641c849aa": 1,
+      "2d90c00be9e1491b": 1,
+      "c69dc0708e1a44b9": 1
+    }
+  },
+  {
+    "turn": 6,
+    "job": "36165519c7434686",
+    "ids_in_answer": {
+      "568752ff93984035": 1,
+      "784274fcdd584a24": 1,
+      "2d90c00be9e1491b": 1,
+      "047df6f2b0ab4df1": 0,
+      "ffcc105641c849aa": 1,
+      "96282644101a4934": 0,
+      "6a366e28e1a4497a": 0,
+      "c69dc0708e1a44b9": 1
+    }
+  },
+  {
+    "turn": 7,
+    "job": "615d50c448514c0a",
+    "ids_in_answer": {}
+  },
+  {
+    "turn": 8,
+    "job": "cd8eb18425754002",
+    "ids_in_answer": {}
+  },
+  {
+    "turn": 9,
+    "job": "e60d7b1d634a4f37",
+    "ids_in_answer": {}
+  }
+]

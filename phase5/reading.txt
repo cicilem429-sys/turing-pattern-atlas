@@ -1,0 +1,54 @@
+PHASE3_RESEARCH_REPORT.md 17156 c5de354bce3d891f17bafffd1a6a80a766dc51e2d23b862270549626766b4bd7
+PHASE4_RESEARCH_REPORT.md 17268 ec657a045ba57f2d7aef3a994e86c615c912c3d5134789f35c6167cf5e0138a2
+MATH_MODEL.md 4225 607f4d955bb0ab5bb9781464d5d9809a5a5ddc2c45c89874b5f7b957593b13c8
+phase3/PROTOCOL.md 1324 212447c2d2c62701d7b3bf166098fc0c0a6dc32bbc64968fc69a7b87bd684165
+phase4/PROTOCOL.md 1433 8468b3904d3d583882b60ab6c3f0a14241644e9081006c3e36f33d003969c5f6
+phase3/TRANSCRIPT.md 117619 696e20265846101f48eb6df45001194961878888e6e005460c1f2a0e685f8e98
+phase4/DIALOGUE.md 70275 74cefbc66c8be9326d50860f84043ea8ea8bc8c7a5e27aad8397951dce02eaa4
+phase4/model.json 648 112ab548b91894f93016f80ac3e0a7be6d40ae7bf9429a034c105fee42b27803
+patternagent/formulas.py 2831 af42039fab9d23da5d917f5d1a99c55781a8c949149ee80bcc551183330d4e20
+patternagent/media.py 1419 cfd1fdca3f1e8dfc1d281d91289f358a7a200dea3b39b08ac2583e2ff682f47f
+patternagent/solver.py 4839 0e70e58cec073339afb5b51e8b135a4c5d8fe868818034a2063060b786ee4820
+patternagent/provider.py 2374 b97c3dd0a4372eab7308f83c7d864793a234cf2d1c4c2aece9f53410598d1265
+patternagent/goals.py 10160 699cc1cd4c7429644efa1e1b4ec461c50de00501cc4d2538c148634ee1acc03b
+patternagent/tools.py 17758 8851dd966eb38bfabda9ea0b9830b107c72c9b976f4804fcbea0106de18568cc
+patternagent/__init__.py 84 ad2cf94127491c9a26e28442c41a5457433c210778f0dd87e1291409343bf252
+patternagent/features.py 5124 e17500e2734747506c48aca008b4b54ad21d2018ef0ebf115dcc9a325b96102d
+patternagent/api.py 4038 82de3cb8a83bc8d76d221bc06b2c591fe4ec7ac42b0ce56c6e82a2987b853c52
+patternagent/theory.py 3233 db1610eb0023130d28260aef53b5846781c25dbacf7f7bc72a968db35767f219
+patternagent/storage.py 6225 75c0bb603a854f58238bec50689b732e8a8581d6412fcfe9607b3eddd7a40b7b
+patternagent/agent.py 16362 47755650b4859362668c4bbc3480f57f890f2b1d97f2862eb2a723653021189b
+patternagent/search.py 2214 55999794ef3bd181efcd1e0b7ee519a0495e962c55dae1eaa69ab1bcd41b1c3f
+patternagent/spot_protocol.py 5503 a6b9038aeb31ecb836030dc35574b49aa0802d08511b88a10aee7c17765db08a
+patternagent/evidence.py 9266 6969dd19914b85bcc48e6783639cbf56e011ae0fa1a34334d40036b7630a49c0
+patternagent/__main__.py 3137 de61c78325637272f86a8dbca70f561b6d83ce46a0f0f497936c58dbcc4b6a62
+patternagent/report.py 2476 6b7ea6e09d22da581a3e05139d00f312773a4bbf854466b0990cb861aceb3273
+patternagent/verdict.py 15397 5b2d9214a141974cf0985efb2aff34b9f3024f6f175c1855f89ec3898ddc9284
+phase4/hold.py 2194 f3e4321645f455d1e112c5630b2bd4623b131298e3290f6eb7c4a225356b32d1
+phase4/audit.py 5740 4dba949b25dbd0471ec34b0bf5452be07e878c4e490cf3bf6e808840f282ad24
+phase4/correct.py 541 ae516a7228a6767572cb77f865daee8cb7659c6e8b5ceffbd2b36ae8c8809540
+phase4/domain.py 2451 359ce8550ee3c403211a62aff08b456d7f283544b1dce68e42a1cbba9f249807
+phase4/dense.py 3402 84487f6999d337ef018c7620c5c24a411c415f26a466a0517c8017fe577d3f9f
+phase4/testmodel.py 1982 84c93fa3ad3cb6c17a51f8b540cdd92985b3726e58947381ff20e050322769ee
+phase4/timecheck.py 434 7a1599671a657748616abc5e3b46bff7d89025398a3523f7df81235d14f7174a
+phase4/fig.py 8005 52fed070ae1df5f322042acdd1b3237e30c6a02b70f770a406dab05f1b7be67e
+phase4/predict.py 4024 6b0d8516bd84e8b83af065962bbccb1f55ff0c9a4a60b5f2156f988759b1ae2b
+phase4/core.py 4596 2d334110025ca33a0eba117fea7388848fb8b64f537ebd6f9ad4148e660ee2fe
+phase4/modes.py 1361 c1eb05e32651cbee106463ddae11d6fe7da19b6dd6f7ed7f4819cd5333aeabe4
+phase4/diagnose.py 1170 002eb8d4ce4b05356c9999b0f8e817099dcd1bb1e2121a1636a95d4845ccf07f
+phase4/replay.py 802 9c4f7a3cba427c6ecc9d1af5c894d0a4182fa2a59110c14f36a111554a2a9eba
+phase4/live.py 10386 5a179749c035e4012c5ae4a2a8d4eaf13ea8a5629422cf2809dee45ee1ce7bdf
+phase4/target.py 876 d8832277bddbcf32d7e2ffa00440fb6d70eabcbb68e646825da8e45850587c8f
+phase4/tables.py 7218 74e5e101d387367fc93e6d247bb1529dc70d5703428c43cdb672f5fa083f4acf
+phase4/robust.py 2174 7919d980ce1340d2a6254553fdef180c07386068960ac74e13e5010521e73ebb
+phase4/discuss.py 895 0f3a811b2f731bcaa66c6898e61685309e9c61278244d443cbc1fa292d2f801d
+phase4/paired.py 1681 1c08a528f8bb5086b83f6c78218c39732fa2c1a36e3b4cd86d0b32d9e24ddcb3
+phase4/confirm.py 1297 0c88bceb684564e913ae9887af49ed0d95851b83c1703330132c8fd7acaa0b34
+phase3/all.csv 413 ['name', 'job', 'id', 'role', 'source', 'parent', 'idx', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'metric', 'theory', 'growth', 'dct', 'fft', 'cells', 'flat', 'count', 'components', 'boundary', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'loss', 'qualified', 'steady', 'residual', 'flagged', 'seconds', 'path', 'best_clean', 'exclude']
+phase3/jobs.csv 19 ['name', 'job', 'sid', 'state', 'mode', 'elapsed', 'calls', 'tokens', 'cny', 'pending', 'attempts', 'failures', 'decisions', 'rejections']
+phase3/decisions.csv 176 ['name', 'job', 'tool', 'reason', 'args']
+phase3/calls.csv 144 ['name', 'job', 'request', 'response', 'model', 'finish', 'prompt_tokens', 'completion_tokens', 'total_tokens', 'prompt_cache_hit_tokens', 'prompt_cache_miss_tokens']
+phase4/all.csv 1077 ['path', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'L', 'image', 'K', 'loss', 'hit', 'flag', 'steady', 'res', 'sec', 'ssim', 'count', 'area', 'nn', 'area_cv', 'nn_cv', 'fraction', 'impurity', 'circularity', 'boundary', 'spectrumTV', 'digest']
+phase4/jobs.csv 40 ['name', 'id', 'session', 'state', 'elapsed', 'calls', 'tokens', 'cny', 'pending']
+phase4/decisions.csv 180 ['name', 'job', 'tool', 'args']
+phase4/calls.csv 211 ['name', 'job', 'request', 'id', 'model', 'prompt_tokens', 'completion_tokens', 'total_tokens', 'prompt_tokens_details', 'prompt_cache_hit_tokens', 'prompt_cache_miss_tokens']

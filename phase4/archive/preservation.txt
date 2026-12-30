@@ -1,0 +1,7 @@
+acceptance_v2/extra_files.sha256 36 OK
+acceptance_v2/audit.sha256 13 OK
+acceptance_v2/v1.sha256 67 OK
+acceptance_v2/field_files.sha256 944 OK
+acceptance_v1/field_files.sha256 132 OK
+phase3/checks/files.sha256 2134 OK
+phase4/archive/protocol.sha256 1 OK

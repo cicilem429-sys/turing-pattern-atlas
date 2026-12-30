@@ -1,0 +1,550 @@
+strict_13_1_S1 completed 12 21.5 {}
+strict_14_3_S2 completed 12 33.07 {}
+strict_08_1_S2 completed 12 33.19 {}
+strict_03_2_S3 completed 12 42.71 {'calls': 9, 'tokens': 23114, 'cny': 0.02096136, 'pending': 0}
+count_20_1_B2 completed 24 49.47 {'calls': 9, 'tokens': 49226, 'cny': 0.03213104, 'pending': 0}
+primary_08_1_B2 completed 24 52.05 {'calls': 8, 'tokens': 30321, 'cny': 0.0211408, 'pending': 0}
+fine_16_1_B2 completed 24 52.8 {'calls': 11, 'tokens': 74247, 'cny': 0.0334824, 'pending': 0}
+primary_09_2_A0 completed 24 39.96 {}
+primary_01_3_A0 completed 24 63.79 {}
+unknown_01_1_A2 completed 24 64.48 {}
+primary_09_1_A1 completed 24 65.33 {}
+unknown_06_1_A2 completed 24 65.76 {}
+strict_12_1_S3 completed 12 37.26 {'calls': 9, 'tokens': 23583, 'cny': 0.02214048, 'pending': 0}
+strict_07_3_S2 completed 12 20.63 {}
+strict_14_2_S2 completed 12 20.95 {}
+primary_07_3_B0 completed 24 47.26 {'calls': 7, 'tokens': 19879, 'cny': 0.016048800000000002, 'pending': 0}
+count_21_2_B1 completed 24 48.36 {'calls': 6, 'tokens': 17873, 'cny': 0.01721976, 'pending': 0}
+unknown_11_2_A2 completed 24 41.37 {}
+strict_05_2_S2 completed 12 37.59 {}
+fine_16_1_A2 completed 24 41.15 {}
+primary_06_1_B1 completed 24 79.19 {'calls': 9, 'tokens': 49598, 'cny': 0.02535128, 'pending': 0}
+primary_04_3_A0 completed 24 41.45 {}
+primary_10_3_A2 completed 24 73.67 {}
+strict_05_3_S1 completed 12 21.36 {}
+strict_06_2_S1 completed 12 21.16 {}
+strict_09_1_S3 completed 12 30.86 {'calls': 9, 'tokens': 23688, 'cny': 0.02272248, 'pending': 0}
+strict_02_3_S2 completed 12 20.77 {}
+primary_03_1_B0 completed 24 50.45 {'calls': 8, 'tokens': 25198, 'cny': 0.01991, 'pending': 0}
+strict_01_1_S3 completed 12 30.15 {'calls': 9, 'tokens': 23292, 'cny': 0.02129448, 'pending': 0}
+count_18_3_A0 completed 24 76.57 {}
+twin_16_2_A2 completed 24 77.78 {}
+strict_06_3_S2 completed 12 40.05 {}
+primary_08_2_A0 completed 24 42.6 {}
+strict_07_3_S3 completed 12 31.26 {'calls': 9, 'tokens': 23390, 'cny': 0.02119648, 'pending': 0}
+strict_01_2_S1 completed 12 22.1 {}
+count_18_1_B0 completed 24 52.03 {'calls': 6, 'tokens': 14379, 'cny': 0.014406, 'pending': 0}
+primary_07_1_A1 completed 24 49.12 {}
+unknown_00_3_A2 completed 24 69.91 {}
+strict_14_3_S3 completed 12 38.76 {'calls': 9, 'tokens': 23872, 'cny': 0.02451248, 'pending': 0}
+primary_06_3_A2 completed 24 52.81 {}
+primary_08_1_B1 completed 24 60.98 {'calls': 9, 'tokens': 39228, 'cny': 0.022426, 'pending': 0}
+strict_03_2_S2 completed 12 25.92 {}
+primary_07_2_B2 completed 24 66.32 {'calls': 10, 'tokens': 58775, 'cny': 0.02697016, 'pending': 0}
+strict_01_1_S2 completed 12 25.58 {}
+primary_06_3_B0 completed 24 59.2 {'calls': 6, 'tokens': 15986, 'cny': 0.01398656, 'pending': 0}
+primary_14_1_B2 completed 24 61.54 {'calls': 7, 'tokens': 24601, 'cny': 0.01763976, 'pending': 0}
+count_20_3_A0 completed 24 50.68 {}
+twin_15_3_A2 completed 24 82.68 {}
+unknown_05_1_A2 completed 24 84.32 {}
+strict_09_2_S3 completed 12 34.12 {'calls': 9, 'tokens': 24014, 'cny': 0.0227572, 'pending': 0}
+strict_11_3_S2 completed 12 24.88 {}
+unknown_10_1_A2 completed 24 48.8 {}
+primary_04_1_A0 completed 24 48.78 {}
+unknown_01_3_A2 completed 24 49.41 {}
+primary_05_2_A1 completed 24 49.65 {}
+primary_12_2_A1 completed 24 50.26 {}
+primary_08_3_A2 completed 24 53.58 {}
+primary_00_2_A2 completed 24 53.31 {}
+primary_07_1_B0 completed 24 62.53 {'calls': 6, 'tokens': 16715, 'cny': 0.01460528, 'pending': 0}
+count_20_2_A1 completed 24 62.76 {}
+unknown_10_2_A2 completed 24 65.16 {}
+primary_02_2_B0 completed 24 67.22 {'calls': 6, 'tokens': 16115, 'cny': 0.01327968, 'pending': 0}
+unknown_11_3_B2 completed 24 67.93 {'calls': 9, 'tokens': 34492, 'cny': 0.018278, 'pending': 0}
+primary_10_2_A0 completed 24 66.0 {}
+primary_12_1_A0 completed 24 93.31 {}
+primary_14_3_A0 completed 24 67.14 {}
+primary_09_2_B0 completed 24 75.59 {'calls': 8, 'tokens': 25427, 'cny': 0.0177096, 'pending': 0}
+primary_02_1_A2 completed 24 68.12 {}
+strict_12_3_S2 completed 12 33.44 {}
+primary_13_1_A1 completed 24 68.66 {}
+primary_08_2_A1 completed 24 59.04 {}
+strict_01_3_S3 completed 12 44.8 {'calls': 9, 'tokens': 23585, 'cny': 0.021335200000000002, 'pending': 0}
+strict_05_1_S3 completed 12 44.14 {'calls': 9, 'tokens': 23060, 'cny': 0.02125312, 'pending': 0}
+strict_10_2_S1 completed 12 33.29 {}
+primary_13_1_A2 completed 24 61.56 {}
+count_18_1_A0 completed 24 71.95 {}
+primary_03_2_B2 completed 24 74.86 {'calls': 11, 'tokens': 65740, 'cny': 0.031660719999999996, 'pending': 0}
+primary_03_1_B2 completed 24 76.44 {'calls': 9, 'tokens': 56514, 'cny': 0.02996784, 'pending': 0}
+strict_02_1_S3 completed 12 40.01 {'calls': 9, 'tokens': 23838, 'cny': 0.02341248, 'pending': 0}
+strict_06_2_S2 completed 12 35.39 {}
+count_20_2_B0 completed 24 75.83 {'calls': 7, 'tokens': 18009, 'cny': 0.01526536, 'pending': 0}
+primary_14_2_B1 completed 24 77.66 {'calls': 8, 'tokens': 34967, 'cny': 0.02003504, 'pending': 0}
+strict_09_3_S2 completed 12 33.18 {}
+unknown_00_1_B2 completed 24 81.28 {'calls': 9, 'tokens': 49138, 'cny': 0.028963600000000003, 'pending': 0}
+primary_08_3_B1 completed 24 81.11 {'calls': 8, 'tokens': 42201, 'cny': 0.02352392, 'pending': 0}
+primary_08_3_A0 completed 24 68.74 {}
+primary_14_2_A1 completed 24 59.89 {}
+count_19_2_A2 completed 24 61.33 {}
+primary_14_2_A2 completed 24 59.74 {}
+strict_10_1_S1 completed 12 31.06 {}
+primary_00_3_B0 completed 24 83.51 {'calls': 9, 'tokens': 27975, 'cny': 0.01998176, 'pending': 0}
+primary_04_1_A1 completed 24 68.71 {}
+strict_12_2_S2 completed 12 29.82 {}
+strict_06_1_S3 completed 12 40.85 {'calls': 9, 'tokens': 23572, 'cny': 0.02252048, 'pending': 0}
+primary_03_3_A2 completed 24 67.74 {}
+strict_03_3_S3 completed 12 41.54 {'calls': 9, 'tokens': 23312, 'cny': 0.020105200000000004, 'pending': 0}
+fine_17_1_B2 completed 24 80.91 {'calls': 10, 'tokens': 76109, 'cny': 0.03581664, 'pending': 0}
+unknown_01_2_A2 completed 24 70.36 {}
+count_20_3_B1 completed 24 93.0 {'calls': 8, 'tokens': 34999, 'cny': 0.02162456, 'pending': 0}
+primary_05_2_B0 completed 24 73.24 {'calls': 11, 'tokens': 39575, 'cny': 0.0219792, 'pending': 0}
+strict_07_2_S3 completed 12 41.9 {'calls': 9, 'tokens': 23583, 'cny': 0.0210312, 'pending': 0}
+primary_00_2_B1 failed 24 84.05 {'calls': 16, 'tokens': 116466, 'cny': 0.04155048, 'pending': 0}
+strict_02_3_S3 completed 12 43.28 {'calls': 9, 'tokens': 23538, 'cny': 0.020551200000000002, 'pending': 0}
+strict_00_1_S1 completed 12 33.76 {}
+primary_03_1_A2 completed 24 68.5 {}
+count_19_1_A2 completed 24 60.51 {}
+primary_14_2_B2 completed 24 82.33 {'calls': 11, 'tokens': 48778, 'cny': 0.0273256, 'pending': 0}
+strict_01_2_S3 completed 12 40.33 {'calls': 9, 'tokens': 23354, 'cny': 0.0197932, 'pending': 0}
+strict_10_3_S2 completed 12 33.51 {}
+primary_08_3_B2 completed 24 70.57 {'calls': 7, 'tokens': 24506, 'cny': 0.016594, 'pending': 0}
+primary_03_2_A0 completed 24 67.31 {}
+strict_08_3_S3 completed 12 43.76 {'calls': 9, 'tokens': 23965, 'cny': 0.0227016, 'pending': 0}
+count_21_3_B0 completed 24 63.63 {'calls': 7, 'tokens': 18298, 'cny': 0.01460472, 'pending': 0}
+fine_17_3_A2 completed 24 66.9 {}
+primary_11_1_B2 completed 24 73.38 {'calls': 8, 'tokens': 29035, 'cny': 0.01717008, 'pending': 0}
+strict_08_1_S1 completed 12 33.92 {}
+primary_02_1_B0 completed 24 65.64 {'calls': 8, 'tokens': 22289, 'cny': 0.01673096, 'pending': 0}
+primary_00_3_B1 completed 24 74.11 {'calls': 9, 'tokens': 31437, 'cny': 0.01908312, 'pending': 0}
+primary_00_3_B2 completed 24 69.18 {'calls': 9, 'tokens': 43451, 'cny': 0.026921280000000002, 'pending': 0}
+unknown_01_1_B2 completed 24 79.69 {'calls': 9, 'tokens': 32607, 'cny': 0.01994896, 'pending': 0}
+primary_04_1_B1 completed 24 70.99 {'calls': 7, 'tokens': 23886, 'cny': 0.01696016, 'pending': 0}
+primary_09_2_B2 completed 24 74.67 {'calls': 8, 'tokens': 25879, 'cny': 0.01800008, 'pending': 0}
+twin_15_2_A2 completed 24 56.91 {}
+primary_11_3_A0 completed 24 68.09 {}
+strict_04_2_S2 completed 12 32.6 {}
+primary_14_1_B0 completed 24 79.17 {'calls': 8, 'tokens': 24171, 'cny': 0.01617488, 'pending': 0}
+strict_01_2_S2 completed 12 34.48 {}
+strict_10_3_S1 completed 12 37.31 {}
+primary_01_1_B0 completed 24 79.91 {'calls': 9, 'tokens': 30859, 'cny': 0.02191904, 'pending': 0}
+unknown_00_2_B2 completed 24 69.25 {'calls': 8, 'tokens': 42347, 'cny': 0.02445528, 'pending': 0}
+primary_01_3_B0 completed 24 82.57 {'calls': 8, 'tokens': 28939, 'cny': 0.01721432, 'pending': 0}
+primary_09_2_B1 completed 24 84.36 {'calls': 12, 'tokens': 91583, 'cny': 0.04386856, 'pending': 0}
+primary_03_1_A0 completed 24 63.05 {}
+primary_10_2_A2 completed 24 72.12 {}
+primary_02_2_B2 completed 24 89.85 {'calls': 10, 'tokens': 64915, 'cny': 0.03715568, 'pending': 0}
+count_20_3_A2 completed 24 65.16 {}
+primary_14_3_B0 completed 24 71.77 {'calls': 7, 'tokens': 21088, 'cny': 0.016048, 'pending': 0}
+strict_13_2_S1 completed 12 31.69 {}
+strict_00_2_S1 completed 12 34.3 {}
+primary_10_1_A0 completed 24 68.26 {}
+primary_11_2_B2 completed 24 83.18 {'calls': 9, 'tokens': 59134, 'cny': 0.03245976, 'pending': 0}
+primary_06_2_B1 completed 24 70.96 {'calls': 7, 'tokens': 22326, 'cny': 0.01566608, 'pending': 0}
+primary_07_1_B2 completed 24 79.44 {'calls': 9, 'tokens': 32695, 'cny': 0.01954032, 'pending': 0}
+primary_04_2_A2 completed 24 70.83 {}
+strict_12_2_S3 completed 12 41.15 {'calls': 9, 'tokens': 23622, 'cny': 0.0215532, 'pending': 0}
+primary_01_2_A0 completed 24 71.84 {}
+primary_12_1_A1 completed 24 60.63 {}
+primary_10_3_B0 completed 24 80.97 {'calls': 10, 'tokens': 26824, 'cny': 0.0192308, 'pending': 0}
+primary_12_2_A0 completed 24 63.06 {}
+strict_08_2_S3 completed 12 45.63 {'calls': 9, 'tokens': 24181, 'cny': 0.02335032, 'pending': 0}
+count_18_1_A2 completed 24 65.75 {}
+primary_05_2_A0 completed 24 67.55 {}
+primary_14_2_B0 completed 24 66.12 {'calls': 8, 'tokens': 24556, 'cny': 0.01757112, 'pending': 0}
+primary_08_2_B2 completed 24 80.77 {'calls': 12, 'tokens': 137573, 'cny': 0.05406688, 'pending': 0}
+strict_10_2_S2 completed 12 31.97 {}
+primary_04_3_B2 completed 24 77.93 {'calls': 7, 'tokens': 38381, 'cny': 0.02376056, 'pending': 0}
+count_19_3_B1 completed 24 67.74 {'calls': 8, 'tokens': 34625, 'cny': 0.02401536, 'pending': 0}
+strict_06_2_S3 completed 12 44.92 {'calls': 9, 'tokens': 23371, 'cny': 0.0196292, 'pending': 0}
+primary_11_3_A1 completed 24 62.02 {}
+count_20_1_A0 completed 24 67.76 {}
+primary_03_2_A1 completed 24 71.38 {}
+primary_12_1_B2 completed 24 83.35 {'calls': 11, 'tokens': 65770, 'cny': 0.02938104, 'pending': 0}
+primary_06_3_A1 completed 24 68.98 {}
+strict_11_1_S3 completed 12 45.51 {'calls': 9, 'tokens': 23564, 'cny': 0.02199448, 'pending': 0}
+primary_03_2_B0 completed 24 69.71 {'calls': 9, 'tokens': 31497, 'cny': 0.01996624, 'pending': 0}
+primary_09_3_A0 completed 24 66.62 {}
+count_19_2_A1 completed 24 55.61 {}
+primary_10_1_B2 completed 24 74.12 {'calls': 9, 'tokens': 46807, 'cny': 0.02625952, 'pending': 0}
+unknown_11_2_B2 completed 19 54.51 {'calls': 7, 'tokens': 34725, 'cny': 0.0216668, 'pending': 0}
+primary_02_3_A0 completed 24 65.94 {}
+strict_13_2_S3 completed 12 40.57 {'calls': 9, 'tokens': 23249, 'cny': 0.02054848, 'pending': 0}
+primary_00_1_B1 completed 24 72.21 {'calls': 8, 'tokens': 35221, 'cny': 0.02136992, 'pending': 0}
+unknown_11_1_A2 completed 24 63.78 {}
+unknown_10_1_B2 completed 24 85.67 {'calls': 12, 'tokens': 99991, 'cny': 0.04263016, 'pending': 0}
+strict_13_1_S3 completed 12 37.91 {'calls': 9, 'tokens': 24086, 'cny': 0.02230832, 'pending': 0}
+primary_02_2_A0 completed 24 50.48 {}
+fine_15_2_B2 completed 24 66.22 {'calls': 8, 'tokens': 38812, 'cny': 0.026850080000000002, 'pending': 0}
+primary_01_3_B2 completed 24 70.35 {'calls': 8, 'tokens': 39728, 'cny': 0.021824, 'pending': 0}
+primary_03_2_B1 completed 24 73.06 {'calls': 9, 'tokens': 57360, 'cny': 0.03030792, 'pending': 0}
+count_19_2_A0 completed 24 56.24 {}
+strict_08_3_S2 completed 12 26.41 {}
+primary_03_3_B2 completed 24 72.29 {'calls': 9, 'tokens': 45048, 'cny': 0.02325792, 'pending': 0}
+primary_05_2_B1 completed 19 60.72 {'calls': 8, 'tokens': 29888, 'cny': 0.02007272, 'pending': 0}
+primary_05_2_A2 completed 24 63.29 {}
+primary_09_1_A2 completed 24 58.87 {}
+primary_00_1_A0 completed 24 68.78 {}
+fine_15_3_B2 completed 24 68.21 {'calls': 9, 'tokens': 61293, 'cny': 0.02941376, 'pending': 0}
+primary_08_3_A1 completed 24 64.07 {}
+primary_11_1_B1 completed 24 82.13 {'calls': 9, 'tokens': 27219, 'cny': 0.01828904, 'pending': 0}
+strict_02_3_S1 completed 12 35.68 {}
+unknown_00_3_B2 completed 24 81.53 {'calls': 10, 'tokens': 67789, 'cny': 0.03089, 'pending': 0}
+primary_02_1_A0 completed 24 57.2 {}
+primary_03_1_B1 completed 24 79.03 {'calls': 9, 'tokens': 39516, 'cny': 0.023279519999999998, 'pending': 0}
+primary_05_1_A0 completed 24 70.7 {}
+strict_09_1_S2 completed 12 37.36 {}
+count_18_3_B0 completed 24 81.76 {'calls': 8, 'tokens': 22143, 'cny': 0.01645096, 'pending': 0}
+primary_09_2_A2 completed 24 60.89 {}
+primary_13_1_B1 completed 24 72.48 {'calls': 7, 'tokens': 32564, 'cny': 0.02045888, 'pending': 0}
+primary_07_2_A1 completed 24 67.92 {}
+strict_06_1_S2 completed 12 37.03 {}
+twin_16_3_A2 completed 24 63.22 {}
+primary_01_2_B2 completed 24 86.87 {'calls': 10, 'tokens': 43901, 'cny': 0.0251216, 'pending': 0}
+strict_09_3_S1 completed 12 36.21 {}
+unknown_01_2_B2 completed 24 83.74 {'calls': 7, 'tokens': 37421, 'cny': 0.022552720000000002, 'pending': 0}
+fine_15_1_B2 completed 24 87.13 {'calls': 8, 'tokens': 27587, 'cny': 0.01756776, 'pending': 0}
+primary_12_2_B0 completed 24 84.17 {'calls': 7, 'tokens': 20683, 'cny': 0.01589952, 'pending': 0}
+strict_11_1_S1 completed 12 35.96 {}
+count_18_2_A1 completed 24 63.57 {}
+primary_06_1_A2 completed 24 71.48 {}
+fine_17_2_B2 completed 24 69.71 {'calls': 9, 'tokens': 35763, 'cny': 0.02036208, 'pending': 0}
+strict_03_3_S1 completed 12 34.3 {}
+primary_08_3_B0 completed 24 63.24 {'calls': 6, 'tokens': 16487, 'cny': 0.01440392, 'pending': 0}
+primary_12_3_B0 completed 24 72.34 {'calls': 7, 'tokens': 20639, 'cny': 0.01659376, 'pending': 0}
+strict_10_2_S3 completed 12 44.8 {'calls': 9, 'tokens': 23802, 'cny': 0.02576448, 'pending': 0}
+count_20_1_B0 completed 24 70.61 {'calls': 7, 'tokens': 16756, 'cny': 0.014980160000000001, 'pending': 0}
+twin_16_2_B2 completed 24 75.63 {'calls': 7, 'tokens': 31526, 'cny': 0.02228256, 'pending': 0}
+strict_14_2_S1 completed 12 31.24 {}
+primary_10_3_B2 completed 24 74.95 {'calls': 10, 'tokens': 72443, 'cny': 0.03973488, 'pending': 0}
+primary_07_2_B1 completed 24 74.49 {'calls': 7, 'tokens': 23546, 'cny': 0.01674592, 'pending': 0}
+primary_10_3_A0 completed 24 55.75 {}
+fine_16_3_B2 completed 24 59.21 {'calls': 8, 'tokens': 33668, 'cny': 0.02233536, 'pending': 0}
+strict_14_2_S3 completed 12 42.34 {'calls': 9, 'tokens': 23893, 'cny': 0.0225932, 'pending': 0}
+unknown_10_3_B2 completed 24 62.25 {'calls': 8, 'tokens': 44378, 'cny': 0.02572048, 'pending': 0}
+strict_12_1_S2 completed 12 30.47 {}
+count_18_3_B1 completed 24 74.49 {'calls': 9, 'tokens': 43947, 'cny': 0.02479848, 'pending': 0}
+count_20_2_B2 completed 24 65.4 {'calls': 8, 'tokens': 50878, 'cny': 0.02885968, 'pending': 0}
+count_21_3_A0 completed 24 58.47 {}
+strict_06_3_S3 completed 12 40.78 {'calls': 9, 'tokens': 23631, 'cny': 0.0210492, 'pending': 0}
+primary_06_1_A0 completed 24 58.56 {}
+primary_13_3_B2 completed 24 72.33 {'calls': 8, 'tokens': 43627, 'cny': 0.024532, 'pending': 0}
+strict_07_2_S1 completed 12 29.6 {}
+unknown_11_3_A2 completed 24 50.96 {}
+count_21_1_B2 completed 24 67.73 {'calls': 10, 'tokens': 41789, 'cny': 0.02322792, 'pending': 0}
+strict_05_1_S2 completed 12 27.79 {}
+count_21_1_B1 completed 24 66.55 {'calls': 12, 'tokens': 89846, 'cny': 0.0416452, 'pending': 0}
+primary_12_3_A0 completed 24 67.27 {}
+count_19_3_B0 completed 24 68.82 {'calls': 8, 'tokens': 21757, 'cny': 0.01790048, 'pending': 0}
+primary_05_3_A1 completed 24 65.52 {}
+fine_17_3_B2 completed 24 75.73 {'calls': 7, 'tokens': 41753, 'cny': 0.02672488, 'pending': 0}
+primary_06_1_B0 completed 24 74.56 {'calls': 7, 'tokens': 20965, 'cny': 0.01505424, 'pending': 0}
+primary_07_3_B2 completed 24 78.82 {'calls': 8, 'tokens': 53179, 'cny': 0.03464432, 'pending': 0}
+primary_01_1_A2 completed 24 69.55 {}
+primary_00_1_B2 completed 24 78.8 {'calls': 8, 'tokens': 57351, 'cny': 0.03316736, 'pending': 0}
+strict_04_1_S2 completed 12 35.79 {}
+primary_05_3_B2 completed 24 70.36 {'calls': 7, 'tokens': 24983, 'cny': 0.018568, 'pending': 0}
+primary_00_1_A1 completed 24 58.08 {}
+primary_08_2_B0 completed 24 64.5 {'calls': 7, 'tokens': 20439, 'cny': 0.01530464, 'pending': 0}
+primary_14_1_A2 completed 24 63.72 {}
+fine_16_3_A2 completed 24 69.42 {}
+primary_10_3_A1 completed 24 65.86 {}
+count_19_3_B2 completed 24 81.73 {'calls': 8, 'tokens': 46205, 'cny': 0.03135, 'pending': 0}
+count_18_2_B0 completed 24 69.48 {'calls': 7, 'tokens': 17857, 'cny': 0.01507312, 'pending': 0}
+fine_15_2_A2 completed 24 63.79 {}
+fine_15_3_A2 completed 24 64.02 {}
+strict_11_3_S3 completed 12 40.39 {'calls': 9, 'tokens': 23402, 'cny': 0.0199732, 'pending': 0}
+primary_10_3_B1 completed 24 80.36 {'calls': 10, 'tokens': 53913, 'cny': 0.03185376, 'pending': 0}
+strict_14_1_S2 completed 12 31.02 {}
+primary_01_3_B1 completed 24 68.78 {'calls': 9, 'tokens': 49240, 'cny': 0.02429552, 'pending': 0}
+primary_12_2_A2 completed 24 52.77 {}
+primary_10_2_B0 completed 24 63.32 {'calls': 8, 'tokens': 23846, 'cny': 0.01785328, 'pending': 0}
+strict_05_3_S2 completed 12 31.15 {}
+count_21_3_B1 completed 24 76.01 {'calls': 9, 'tokens': 35070, 'cny': 0.02564672, 'pending': 0}
+primary_13_2_B2 completed 24 80.51 {'calls': 9, 'tokens': 65708, 'cny': 0.03591528, 'pending': 0}
+unknown_05_3_A2 completed 24 66.16 {}
+unknown_05_2_A2 completed 24 65.56 {}
+primary_07_3_A2 completed 24 56.39 {}
+count_21_2_A0 completed 24 59.12 {}
+primary_00_2_B0 completed 24 65.68 {'calls': 7, 'tokens': 20528, 'cny': 0.01598664, 'pending': 0}
+twin_15_1_B2 completed 24 72.75 {'calls': 10, 'tokens': 65122, 'cny': 0.02961248, 'pending': 0}
+primary_14_3_B2 completed 24 76.31 {'calls': 8, 'tokens': 30132, 'cny': 0.01739416, 'pending': 0}
+primary_02_3_B2 completed 24 75.71 {'calls': 8, 'tokens': 27656, 'cny': 0.01760488, 'pending': 0}
+primary_06_3_A0 completed 24 65.47 {}
+strict_00_1_S3 completed 12 47.03 {'calls': 9, 'tokens': 23857, 'cny': 0.02299448, 'pending': 0}
+primary_08_1_A0 completed 24 55.72 {}
+primary_02_3_A1 completed 24 60.17 {}
+strict_08_1_S3 completed 12 48.25 {'calls': 9, 'tokens': 23588, 'cny': 0.020843200000000003, 'pending': 0}
+unknown_06_3_B2 completed 24 80.24 {'calls': 8, 'tokens': 32998, 'cny': 0.022092960000000002, 'pending': 0}
+primary_11_3_A2 completed 24 66.9 {}
+unknown_06_2_A2 completed 24 55.81 {}
+primary_05_3_B0 completed 24 76.39 {'calls': 7, 'tokens': 20929, 'cny': 0.015652, 'pending': 0}
+primary_10_2_B1 completed 22 69.34 {'calls': 9, 'tokens': 46423, 'cny': 0.02548552, 'pending': 0}
+fine_15_1_A2 completed 24 66.79 {}
+primary_08_2_B1 completed 23 75.11 {'calls': 9, 'tokens': 28504, 'cny': 0.01880136, 'pending': 0}
+strict_03_1_S3 completed 12 40.49 {'calls': 9, 'tokens': 23407, 'cny': 0.0195272, 'pending': 0}
+unknown_06_3_A2 completed 24 71.0 {}
+strict_09_2_S2 completed 12 32.6 {}
+primary_07_2_A0 completed 24 56.47 {}
+twin_15_3_B2 completed 24 66.63 {'calls': 10, 'tokens': 46444, 'cny': 0.02331272, 'pending': 0}
+count_18_2_A2 completed 24 66.34 {}
+primary_02_2_B1 failed 19 57.82 {'calls': 7, 'tokens': 33477, 'cny': 0.02121648, 'pending': 0}
+primary_09_3_B0 completed 24 78.02 {'calls': 9, 'tokens': 27320, 'cny': 0.0183984, 'pending': 0}
+primary_09_1_A0 completed 24 66.62 {}
+twin_16_1_B2 completed 24 80.97 {'calls': 11, 'tokens': 92077, 'cny': 0.04346864, 'pending': 0}
+strict_06_1_S1 completed 12 29.62 {}
+primary_05_3_A0 completed 24 66.52 {}
+primary_14_1_A1 completed 24 59.72 {}
+strict_03_1_S2 completed 12 34.36 {}
+strict_02_1_S1 completed 12 28.58 {}
+unknown_10_3_A2 completed 24 68.2 {}
+primary_04_3_B1 completed 24 66.64 {'calls': 8, 'tokens': 47436, 'cny': 0.02757904, 'pending': 0}
+primary_11_1_B0 completed 24 80.42 {'calls': 7, 'tokens': 20059, 'cny': 0.01710256, 'pending': 0}
+count_19_3_A2 completed 24 64.37 {}
+strict_04_2_S3 completed 12 47.73 {'calls': 9, 'tokens': 23971, 'cny': 0.02486048, 'pending': 0}
+primary_05_3_B1 completed 24 82.48 {'calls': 8, 'tokens': 38296, 'cny': 0.02218392, 'pending': 0}
+primary_08_2_A2 completed 24 72.9 {}
+strict_13_3_S2 completed 12 37.0 {}
+strict_13_3_S1 completed 12 30.19 {}
+unknown_05_2_B2 completed 24 83.42 {'calls': 9, 'tokens': 40614, 'cny': 0.024184, 'pending': 0}
+unknown_05_1_B2 completed 24 75.57 {'calls': 9, 'tokens': 40469, 'cny': 0.02097984, 'pending': 0}
+primary_07_3_A0 completed 24 60.17 {}
+strict_08_2_S2 completed 12 37.63 {}
+strict_00_1_S2 completed 12 38.96 {}
+primary_03_3_B0 completed 24 84.0 {'calls': 8, 'tokens': 23660, 'cny': 0.01675976, 'pending': 0}
+count_21_1_A1 completed 24 76.6 {}
+strict_09_2_S1 completed 12 31.26 {}
+fine_17_1_A2 completed 24 67.74 {}
+strict_02_2_S3 completed 12 43.98 {'calls': 9, 'tokens': 23440, 'cny': 0.0212252, 'pending': 0}
+primary_11_3_B1 completed 24 69.13 {'calls': 10, 'tokens': 47174, 'cny': 0.02554224, 'pending': 0}
+twin_15_2_B2 completed 23 73.53 {'calls': 7, 'tokens': 24335, 'cny': 0.017116, 'pending': 0}
+primary_09_1_B2 completed 24 81.87 {'calls': 10, 'tokens': 55796, 'cny': 0.0262844, 'pending': 0}
+primary_00_2_A1 completed 24 68.11 {}
+primary_09_1_B0 completed 24 62.4 {'calls': 7, 'tokens': 19995, 'cny': 0.01546816, 'pending': 0}
+strict_12_3_S3 completed 12 40.02 {'calls': 10, 'tokens': 26802, 'cny': 0.02325448, 'pending': 0}
+count_19_1_A1 completed 24 61.98 {}
+primary_05_1_A2 completed 24 62.8 {}
+primary_14_2_A0 completed 24 57.81 {}
+primary_11_2_A2 completed 24 64.96 {}
+strict_14_1_S3 completed 12 43.91 {'calls': 9, 'tokens': 24003, 'cny': 0.0219912, 'pending': 0}
+count_21_2_B2 completed 24 64.52 {'calls': 10, 'tokens': 48316, 'cny': 0.02786264, 'pending': 0}
+primary_01_2_B1 failed 19 53.21 {'calls': 10, 'tokens': 57047, 'cny': 0.02981168, 'pending': 0}
+primary_09_3_B1 completed 24 69.61 {'calls': 7, 'tokens': 23231, 'cny': 0.01563104, 'pending': 0}
+primary_00_1_A2 completed 24 64.67 {}
+primary_02_3_B0 completed 24 69.62 {'calls': 6, 'tokens': 19230, 'cny': 0.015209440000000001, 'pending': 0}
+strict_00_3_S1 completed 12 32.82 {}
+primary_00_1_B0 completed 24 64.58 {'calls': 6, 'tokens': 16379, 'cny': 0.01343416, 'pending': 0}
+primary_04_1_B0 completed 24 73.28 {'calls': 7, 'tokens': 19531, 'cny': 0.01632856, 'pending': 0}
+primary_11_1_A1 completed 24 61.19 {}
+primary_10_2_A1 completed 24 64.85 {}
+count_18_3_A1 completed 24 68.02 {}
+strict_03_2_S1 completed 12 32.9 {}
+count_20_1_A1 completed 24 53.77 {}
+primary_14_3_A1 completed 24 56.43 {}
+twin_17_3_A2 completed 24 65.52 {}
+count_20_1_B1 completed 24 73.59 {'calls': 8, 'tokens': 30309, 'cny': 0.02092896, 'pending': 0}
+primary_13_2_A2 completed 24 59.42 {}
+unknown_05_3_B2 completed 24 76.23 {'calls': 9, 'tokens': 45197, 'cny': 0.02380944, 'pending': 0}
+count_21_3_A1 completed 24 60.6 {}
+strict_09_1_S1 completed 12 32.05 {}
+count_18_1_B2 completed 24 75.83 {'calls': 8, 'tokens': 37294, 'cny': 0.02275696, 'pending': 0}
+count_19_1_B1 completed 24 72.15 {'calls': 7, 'tokens': 27087, 'cny': 0.0233584, 'pending': 0}
+primary_11_3_B2 completed 24 62.47 {'calls': 9, 'tokens': 50109, 'cny': 0.02381312, 'pending': 0}
+primary_10_1_A1 completed 24 65.97 {}
+primary_05_1_B2 completed 24 77.42 {'calls': 9, 'tokens': 41941, 'cny': 0.02179976, 'pending': 0}
+twin_17_1_B2 completed 24 66.84 {'calls': 10, 'tokens': 74151, 'cny': 0.03575496, 'pending': 0}
+count_21_1_A2 completed 24 61.92 {}
+strict_14_1_S1 completed 12 32.43 {}
+primary_08_1_B0 completed 24 65.71 {'calls': 7, 'tokens': 21019, 'cny': 0.01542512, 'pending': 0}
+count_19_3_A0 completed 24 63.69 {}
+count_18_3_B2 completed 24 69.68 {'calls': 8, 'tokens': 26591, 'cny': 0.02021456, 'pending': 0}
+primary_02_2_A1 completed 24 52.41 {}
+primary_01_1_A0 completed 24 63.17 {}
+primary_12_3_A2 completed 24 63.83 {}
+primary_07_2_B0 completed 24 74.97 {'calls': 8, 'tokens': 26151, 'cny': 0.019295200000000002, 'pending': 0}
+primary_10_1_B0 completed 24 59.88 {'calls': 6, 'tokens': 16276, 'cny': 0.01322104, 'pending': 0}
+strict_00_3_S3 completed 12 45.64 {'calls': 9, 'tokens': 24644, 'cny': 0.02566944, 'pending': 0}
+strict_08_2_S1 completed 12 28.22 {}
+strict_11_1_S2 completed 12 24.99 {}
+count_21_1_B0 completed 24 76.84 {'calls': 10, 'tokens': 30029, 'cny': 0.02002768, 'pending': 0}
+primary_13_1_B0 completed 24 68.29 {'calls': 7, 'tokens': 20176, 'cny': 0.01516416, 'pending': 0}
+count_19_1_B2 completed 24 64.65 {'calls': 8, 'tokens': 23811, 'cny': 0.01680528, 'pending': 0}
+strict_14_3_S1 completed 12 30.87 {}
+primary_10_1_B1 completed 24 72.6 {'calls': 8, 'tokens': 26750, 'cny': 0.01762104, 'pending': 0}
+strict_04_3_S3 completed 12 40.56 {'calls': 9, 'tokens': 23295, 'cny': 0.0193212, 'pending': 0}
+strict_11_3_S1 completed 12 31.89 {}
+primary_05_2_B2 completed 24 71.6 {'calls': 6, 'tokens': 20515, 'cny': 0.01610352, 'pending': 0}
+strict_13_2_S2 completed 12 33.18 {}
+primary_12_2_B1 completed 24 65.42 {'calls': 10, 'tokens': 46202, 'cny': 0.023272, 'pending': 0}
+primary_13_2_B0 completed 24 62.33 {'calls': 6, 'tokens': 18968, 'cny': 0.01505632, 'pending': 0}
+primary_02_1_B2 completed 24 74.46 {'calls': 8, 'tokens': 38253, 'cny': 0.02467984, 'pending': 0}
+count_19_1_A0 completed 24 65.31 {}
+primary_13_3_A1 completed 24 60.63 {}
+primary_01_3_A2 completed 24 72.62 {}
+strict_07_1_S2 completed 12 36.03 {}
+strict_11_2_S2 completed 12 37.69 {}
+primary_12_3_B2 completed 24 84.15 {'calls': 9, 'tokens': 46254, 'cny': 0.02524728, 'pending': 0}
+strict_13_3_S3 completed 12 50.21 {'calls': 9, 'tokens': 23711, 'cny': 0.021803200000000002, 'pending': 0}
+count_20_1_A2 completed 24 65.53 {}
+primary_06_2_A1 completed 24 59.53 {}
+strict_01_3_S1 completed 12 36.05 {}
+primary_01_1_A1 completed 24 75.98 {}
+twin_16_3_B2 completed 22 67.03 {'calls': 9, 'tokens': 58026, 'cny': 0.028821760000000002, 'pending': 0}
+strict_05_3_S3 completed 12 52.29 {'calls': 9, 'tokens': 23825, 'cny': 0.02168208, 'pending': 0}
+primary_11_2_A1 completed 24 67.87 {}
+primary_07_1_B1 completed 24 92.45 {'calls': 10, 'tokens': 35667, 'cny': 0.01997736, 'pending': 0}
+strict_00_2_S3 completed 12 50.59 {'calls': 9, 'tokens': 23741, 'cny': 0.0209452, 'pending': 0}
+strict_06_3_S1 completed 12 41.07 {}
+strict_07_1_S3 completed 12 54.31 {'calls': 9, 'tokens': 24241, 'cny': 0.024825200000000002, 'pending': 0}
+primary_11_1_A2 completed 24 62.92 {}
+count_20_2_A2 completed 24 79.07 {}
+strict_10_1_S3 completed 12 44.99 {'calls': 9, 'tokens': 23854, 'cny': 0.022053200000000002, 'pending': 0}
+primary_02_3_B1 completed 24 90.41 {'calls': 7, 'tokens': 23102, 'cny': 0.01584592, 'pending': 0}
+primary_02_1_B1 completed 24 96.56 {'calls': 12, 'tokens': 102971, 'cny': 0.043475440000000004, 'pending': 0}
+count_21_2_B0 completed 24 71.05 {'calls': 9, 'tokens': 23578, 'cny': 0.01859904, 'pending': 0}
+count_18_2_B2 completed 24 98.63 {'calls': 12, 'tokens': 65155, 'cny': 0.02999272, 'pending': 0}
+strict_01_1_S1 completed 12 41.19 {}
+strict_07_1_S1 completed 12 33.83 {}
+primary_05_1_B0 completed 24 79.72 {'calls': 7, 'tokens': 21121, 'cny': 0.01554624, 'pending': 0}
+strict_05_2_S1 completed 12 40.37 {}
+count_19_2_B0 completed 24 89.21 {'calls': 7, 'tokens': 18711, 'cny': 0.01553496, 'pending': 0}
+primary_04_2_A1 completed 24 79.61 {}
+primary_11_2_A0 completed 24 77.11 {}
+primary_11_2_B1 completed 24 72.07 {'calls': 6, 'tokens': 19274, 'cny': 0.01488944, 'pending': 0}
+primary_06_2_B0 completed 24 77.76 {'calls': 7, 'tokens': 20472, 'cny': 0.014675760000000001, 'pending': 0}
+count_19_2_B2 completed 24 90.82 {'calls': 9, 'tokens': 40295, 'cny': 0.024073999999999998, 'pending': 0}
+strict_10_3_S3 completed 12 47.9 {'calls': 9, 'tokens': 23452, 'cny': 0.019983200000000003, 'pending': 0}
+primary_05_1_B1 completed 13 41.81 {'calls': 6, 'tokens': 23739, 'cny': 0.01654992, 'pending': 0}
+primary_13_2_A0 completed 24 61.81 {}
+primary_03_1_A1 completed 24 82.86 {}
+count_18_3_A2 completed 24 76.29 {}
+twin_17_3_B2 completed 22 83.9 {'calls': 9, 'tokens': 57957, 'cny': 0.03184392, 'pending': 0}
+count_21_3_A2 completed 24 78.59 {}
+count_19_3_A1 completed 24 76.49 {}
+count_20_3_A1 completed 24 67.09 {}
+primary_06_3_B2 completed 24 88.71 {'calls': 10, 'tokens': 65286, 'cny': 0.03073136, 'pending': 0}
+strict_02_2_S1 completed 12 39.69 {}
+primary_11_3_B0 completed 24 86.39 {'calls': 8, 'tokens': 24622, 'cny': 0.01678024, 'pending': 0}
+strict_03_3_S2 completed 12 36.96 {}
+strict_05_2_S3 completed 12 46.82 {'calls': 9, 'tokens': 23542, 'cny': 0.0201152, 'pending': 0}
+strict_02_1_S2 completed 12 28.46 {}
+primary_04_2_B1 completed 24 78.84 {'calls': 9, 'tokens': 45667, 'cny': 0.02290176, 'pending': 0}
+strict_11_2_S3 completed 12 47.16 {'calls': 9, 'tokens': 24454, 'cny': 0.02213568, 'pending': 0}
+primary_12_3_B1 completed 24 72.43 {'calls': 11, 'tokens': 77759, 'cny': 0.03254688, 'pending': 0}
+primary_14_1_B1 completed 24 74.22 {'calls': 14, 'tokens': 137048, 'cny': 0.04618576, 'pending': 0}
+primary_09_2_A1 completed 24 71.62 {}
+strict_13_1_S2 completed 12 32.51 {}
+primary_01_2_B0 completed 24 77.93 {'calls': 8, 'tokens': 23954, 'cny': 0.01695552, 'pending': 0}
+unknown_00_1_A2 completed 24 67.59 {}
+count_18_2_A0 completed 24 70.61 {}
+primary_02_3_A2 completed 24 64.67 {}
+primary_00_3_A0 completed 24 77.58 {}
+twin_17_2_B2 completed 22 81.05 {'calls': 8, 'tokens': 42349, 'cny': 0.0249644, 'pending': 0}
+unknown_00_2_A2 completed 24 79.31 {}
+primary_12_1_B0 completed 24 87.79 {'calls': 6, 'tokens': 15839, 'cny': 0.01403456, 'pending': 0}
+unknown_11_1_B2 completed 24 101.72 {'calls': 13, 'tokens': 86428, 'cny': 0.0369812, 'pending': 0}
+primary_04_2_B2 completed 24 80.22 {'calls': 8, 'tokens': 28064, 'cny': 0.018668, 'pending': 0}
+primary_04_3_A1 completed 24 85.9 {}
+primary_07_1_A0 completed 24 85.61 {}
+count_21_1_A0 completed 24 73.7 {}
+primary_04_1_A2 completed 24 69.99 {}
+strict_00_3_S2 completed 12 35.39 {}
+primary_06_2_A2 completed 24 80.62 {}
+twin_15_1_A2 completed 24 84.62 {}
+primary_09_3_B2 completed 24 95.24 {'calls': 8, 'tokens': 45267, 'cny': 0.026928880000000002, 'pending': 0}
+primary_06_2_A0 completed 24 85.03 {}
+primary_03_3_B1 completed 24 91.52 {'calls': 7, 'tokens': 23253, 'cny': 0.0173828, 'pending': 0}
+strict_01_3_S2 completed 12 33.56 {}
+primary_11_2_B0 completed 24 95.76 {'calls': 9, 'tokens': 30646, 'cny': 0.01894152, 'pending': 0}
+strict_04_1_S3 completed 12 44.93 {'calls': 9, 'tokens': 23703, 'cny': 0.0226692, 'pending': 0}
+count_19_1_B0 failed 19 64.55 {'calls': 6, 'tokens': 12328, 'cny': 0.011151920000000001, 'pending': 0}
+primary_04_2_B0 completed 24 86.82 {'calls': 7, 'tokens': 19995, 'cny': 0.01587504, 'pending': 0}
+strict_05_1_S1 completed 12 38.71 {}
+primary_01_2_A2 completed 24 70.22 {}
+primary_03_3_A1 completed 24 74.94 {}
+strict_04_3_S2 completed 12 42.57 {}
+primary_07_3_A1 completed 24 78.01 {}
+primary_00_2_A0 completed 24 79.99 {}
+primary_10_2_B2 completed 24 73.61 {'calls': 7, 'tokens': 24783, 'cny': 0.01636048, 'pending': 0}
+primary_00_2_B2 completed 24 87.95 {'calls': 9, 'tokens': 47502, 'cny': 0.02483696, 'pending': 0}
+strict_00_2_S2 completed 12 35.44 {}
+primary_07_2_A2 completed 24 66.24 {}
+primary_08_1_A2 completed 24 75.78 {}
+primary_06_1_B2 completed 6 23.21 {'calls': 5, 'tokens': 9955, 'cny': 0.00719232, 'pending': 0}
+count_19_2_B1 completed 24 83.9 {'calls': 8, 'tokens': 32582, 'cny': 0.021320640000000002, 'pending': 0}
+primary_14_3_B1 completed 24 77.91 {'calls': 8, 'tokens': 37892, 'cny': 0.02140144, 'pending': 0}
+strict_07_3_S1 completed 12 28.59 {}
+primary_13_1_B2 completed 24 93.58 {'calls': 13, 'tokens': 63041, 'cny': 0.029579280000000003, 'pending': 0}
+count_18_1_A1 completed 24 56.75 {}
+primary_01_2_A1 completed 24 70.24 {}
+fine_16_2_B2 completed 24 88.73 {'calls': 11, 'tokens': 85639, 'cny': 0.037371680000000004, 'pending': 0}
+strict_12_1_S1 completed 12 33.96 {}
+primary_13_3_B0 completed 24 79.09 {'calls': 6, 'tokens': 17225, 'cny': 0.0160284, 'pending': 0}
+count_21_3_B2 completed 24 75.64 {'calls': 10, 'tokens': 67213, 'cny': 0.03673752, 'pending': 0}
+fine_17_2_A2 completed 24 66.25 {}
+primary_05_3_A2 completed 24 56.37 {}
+primary_07_3_B1 completed 24 75.39 {'calls': 7, 'tokens': 29897, 'cny': 0.02110736, 'pending': 0}
+primary_14_1_A0 completed 24 54.72 {}
+primary_12_2_B2 completed 24 73.07 {'calls': 10, 'tokens': 68549, 'cny': 0.03375328, 'pending': 0}
+strict_09_3_S3 completed 12 44.03 {'calls': 9, 'tokens': 23115, 'cny': 0.0185892, 'pending': 0}
+count_20_3_B2 completed 24 74.31 {'calls': 7, 'tokens': 21444, 'cny': 0.01593424, 'pending': 0}
+strict_03_1_S1 completed 12 26.42 {}
+strict_04_2_S1 completed 12 32.36 {}
+primary_01_3_A1 completed 24 70.07 {}
+twin_17_1_A2 completed 24 66.95 {}
+primary_10_1_A2 completed 24 54.39 {}
+strict_07_2_S2 completed 12 34.58 {}
+count_20_2_B1 completed 24 93.13 {'calls': 12, 'tokens': 41584, 'cny': 0.02666128, 'pending': 0}
+strict_12_2_S1 completed 12 35.24 {}
+primary_12_3_A1 completed 24 66.47 {}
+count_18_2_B1 failed 24 79.62 {'calls': 12, 'tokens': 61670, 'cny': 0.03778064, 'pending': 0}
+primary_05_1_A1 completed 24 58.03 {}
+strict_02_2_S2 completed 12 27.48 {}
+primary_02_1_A1 completed 24 53.18 {}
+strict_04_3_S1 completed 12 28.72 {}
+primary_02_2_A2 completed 24 63.34 {}
+strict_11_2_S1 completed 12 25.57 {}
+primary_07_1_A2 completed 24 66.83 {}
+unknown_06_1_B2 completed 24 73.75 {'calls': 8, 'tokens': 40613, 'cny': 0.02277984, 'pending': 0}
+count_21_2_A1 completed 24 56.1 {}
+count_20_3_B0 completed 24 68.91 {'calls': 8, 'tokens': 22797, 'cny': 0.01715256, 'pending': 0}
+primary_12_1_B1 completed 24 74.44 {'calls': 10, 'tokens': 61312, 'cny': 0.03177904, 'pending': 0}
+primary_09_1_B1 completed 24 70.06 {'calls': 10, 'tokens': 54325, 'cny': 0.02581184, 'pending': 0}
+primary_08_1_A1 completed 24 49.58 {}
+primary_06_1_A1 completed 24 83.01 {}
+primary_14_3_A2 completed 24 49.49 {}
+primary_13_1_A0 completed 24 57.87 {}
+strict_08_3_S1 completed 12 30.56 {}
+primary_01_1_B1 completed 24 65.56 {'calls': 10, 'tokens': 31366, 'cny': 0.01885112, 'pending': 0}
+fine_16_2_A2 completed 24 61.4 {}
+primary_00_3_A1 completed 24 58.35 {}
+unknown_06_2_B2 completed 24 64.72 {'calls': 7, 'tokens': 28285, 'cny': 0.01923416, 'pending': 0}
+strict_04_1_S1 completed 12 28.42 {}
+count_21_2_A2 completed 24 49.25 {}
+primary_13_3_A0 completed 24 59.82 {}
+strict_10_1_S2 completed 12 30.91 {}
+twin_16_1_A2 completed 24 59.25 {}
+primary_01_1_B2 completed 24 64.06 {'calls': 12, 'tokens': 83128, 'cny': 0.036132, 'pending': 0}
+primary_09_3_A1 completed 24 58.17 {}
+primary_13_3_B1 completed 24 91.14 {'calls': 12, 'tokens': 64061, 'cny': 0.03240976, 'pending': 0}
+primary_06_2_B2 completed 24 65.6 {'calls': 9, 'tokens': 49385, 'cny': 0.02511952, 'pending': 0}
+twin_17_2_A2 completed 24 59.76 {}
+primary_13_2_A1 completed 24 50.65 {}
+primary_03_3_A0 completed 24 56.32 {}
+primary_13_3_A2 completed 24 58.89 {}
+primary_03_2_A2 completed 24 59.48 {}
+primary_12_1_A2 completed 24 59.47 {}
+strict_12_3_S1 completed 12 25.3 {}
+primary_04_3_B0 completed 24 70.28 {'calls': 7, 'tokens': 25744, 'cny': 0.01744808, 'pending': 0}
+count_18_1_B1 completed 24 58.12 {'calls': 7, 'tokens': 20842, 'cny': 0.01600976, 'pending': 0}
+primary_04_3_A2 completed 24 58.99 {}
+primary_09_3_A2 completed 24 59.46 {}
+primary_04_2_A0 completed 24 57.52 {}
+primary_13_2_B1 completed 24 61.81 {'calls': 8, 'tokens': 49113, 'cny': 0.03151128, 'pending': 0}
+primary_06_3_B1 completed 24 59.32 {'calls': 10, 'tokens': 65484, 'cny': 0.031596479999999996, 'pending': 0}
+count_20_2_A0 completed 24 38.45 {}
+unknown_10_2_B2 completed 24 58.69 {'calls': 9, 'tokens': 28330, 'cny': 0.01717048, 'pending': 0}
+primary_11_1_A0 completed 24 47.22 {}
+unknown_01_3_B2 completed 24 57.31 {'calls': 8, 'tokens': 32245, 'cny': 0.01971064, 'pending': 0}
+primary_00_3_A2 completed 24 43.4 {}
+primary_04_1_B2 completed 24 41.54 {'calls': 8, 'tokens': 30098, 'cny': 0.01733216, 'pending': 0}
+locked 1797863201.394892 Counter({'completed': 544, 'failed': 5})

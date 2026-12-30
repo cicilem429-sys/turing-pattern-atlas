@@ -1,0 +1,2 @@
+{"name": "f8", "mode": "start", "sid": "75bead5bbb3a4fbc", "job": "4141a0ff0190484d", "state": "verified", "error": "", "elapsed": 137.3346605830011, "usage": {"calls": 10, "tokens": 155409, "cny": 0.06587344, "pending": 0}}
+{"name": "f8", "mode": "verify", "sid": "75bead5bbb3a4fbc", "job": "0bf4a449e1c74ee3", "state": "verified", "error": "", "elapsed": 33.29864329204429, "usage": {"calls": 4, "tokens": 47866, "cny": 0.03493528, "pending": 0}}

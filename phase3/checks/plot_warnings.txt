@@ -1,0 +1,9 @@
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+findfont: Failed to find font weight bold for PingFang HK, now using 600.
+findfont: Failed to find font weight bold for Hiragino Sans GB, now using 600.
+findfont: Failed to find font weight bold for PingFang HK, now using 600.
+findfont: Failed to find font weight bold for Hiragino Sans GB, now using 600.
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+findfont: Failed to find font weight bold for PingFang HK, now using 600.
+findfont: Failed to find font weight bold for Hiragino Sans GB, now using 600.
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.

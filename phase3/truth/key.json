@@ -1,0 +1,53 @@
+{
+  "k7": {
+    "index": 0,
+    "sha": "c9e5fb450fd4c28443c99ecb444321759b2c13d922148378f76c8039bbf94f2b",
+    "config": {
+      "a": 0.2,
+      "b": 0.78,
+      "d": 56,
+      "n": 96,
+      "dt": 0.05,
+      "T": 300.0,
+      "seed": 771131,
+      "eps": 0.01,
+      "frames": 41,
+      "initial_T": 300.0,
+      "steady_tol": 1e-05
+    }
+  },
+  "m2": {
+    "index": 4,
+    "sha": "065ec6b71b208204c8d9b01243fb180b5ffc0e8868b3d6247e1cfea655fed5dd",
+    "config": {
+      "a": 0.2,
+      "b": 0.88,
+      "d": 22,
+      "n": 96,
+      "dt": 0.05,
+      "T": 300.0,
+      "seed": 771131,
+      "eps": 0.01,
+      "frames": 41,
+      "initial_T": 300.0,
+      "steady_tol": 1e-05
+    }
+  },
+  "f8": {
+    "index": 7,
+    "sha": "c936cf474bc0ef7d81985f51c4f1e5bba1ee984290b9ef8cd788c31158bb4b85",
+    "config": {
+      "a": 0.1,
+      "b": 1.72,
+      "d": 38,
+      "n": 96,
+      "dt": 0.05,
+      "T": 300.0,
+      "seed": 771131,
+      "eps": 0.01,
+      "frames": 41,
+      "initial_T": 300.0,
+      "steady_tol": 1e-05
+    }
+  }
+}

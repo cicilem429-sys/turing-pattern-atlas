@@ -1,0 +1,137 @@
+[
+  {
+    "run": "primary_00_2_B1",
+    "cause": "三次均选择有离散告警的第14点；已算点没有合法联合达标值。",
+    "official_pass": false,
+    "official_loss": 1,
+    "target_count": 9,
+    "point_count": 24,
+    "admissible_count": 13,
+    "joint_hits": 0,
+    "selection_scope": "post_hoc_not_official",
+    "candidate": {
+      "i": 12,
+      "N": 12,
+      "theta": [
+        0.10469292488692344,
+        1.2865511499056301,
+        63.71640414190813
+      ],
+      "seed": 6200000,
+      "loss": 0.20618161647976732,
+      "hit": false,
+      "flag": false,
+      "path": "runs/primary_00_2_B1/12",
+      "digest": "1ec10abe58f3bc7711f66fad861facb1e6d8471c299324bece33a1998694aa97"
+    },
+    "locked_digest": "79b44f718140b66236cc27ddf7088cc1449c0cb1c2676d7ddc9fad4c059ffb61"
+  },
+  {
+    "run": "primary_02_2_B1",
+    "cause": "local(n=5) 持续推进时被旧重复调用保护中断。",
+    "official_pass": false,
+    "official_loss": 1,
+    "target_count": 9,
+    "point_count": 19,
+    "admissible_count": 18,
+    "joint_hits": 11,
+    "selection_scope": "post_hoc_not_official",
+    "candidate": {
+      "i": 11,
+      "N": 9,
+      "theta": [
+        0.24660095230287146,
+        0.8451000603161486,
+        60.088377812054226
+      ],
+      "seed": 6200002,
+      "loss": 0.044013767041102846,
+      "hit": true,
+      "flag": false,
+      "path": "runs/primary_02_2_B1/11",
+      "digest": "e465c761496f09cf7f0a7ff627105da35ad42ca6bc71cae3d0c4468646314076"
+    },
+    "locked_digest": "3381d209cf4a4d392a6a37a4e2ea8dce27768ae3b29a8b9830550c494c0fbac9"
+  },
+  {
+    "run": "primary_01_2_B1",
+    "cause": "local(n=5,screened=true) 持续推进时被旧重复调用保护中断。",
+    "official_pass": false,
+    "official_loss": 1,
+    "target_count": 10,
+    "point_count": 19,
+    "admissible_count": 17,
+    "joint_hits": 15,
+    "selection_scope": "post_hoc_not_official",
+    "candidate": {
+      "i": 16,
+      "N": 10,
+      "theta": [
+        0.22135956099672258,
+        0.7730111696519246,
+        44.0798527738939
+      ],
+      "seed": 6200001,
+      "loss": 0.01703715193277491,
+      "hit": true,
+      "flag": false,
+      "path": "runs/primary_01_2_B1/16",
+      "digest": "2c3355b7b1426722c329c14159935cf68677ad36ae45d30ccabc39db209b2029"
+    },
+    "locked_digest": "02456f28bf75968609ede29c4c2b7031aad0ebd7014661a07c4a6ce3474f5c55"
+  },
+  {
+    "run": "count_19_1_B0",
+    "cause": "local(n=5) 持续推进时被旧重复调用保护中断。",
+    "official_pass": false,
+    "official_loss": 1,
+    "target_count": 15,
+    "point_count": 19,
+    "admissible_count": 12,
+    "joint_hits": 6,
+    "selection_scope": "post_hoc_not_official",
+    "candidate": {
+      "i": 5,
+      "N": 15,
+      "theta": [
+        0.04265487765750125,
+        1.236989710795285,
+        49.534885545470445
+      ],
+      "seed": 6250191,
+      "loss": 0.024596637133546106,
+      "hit": true,
+      "flag": false,
+      "path": "runs/count_19_1_B0/05",
+      "digest": "09759c2a323704ad931fb94f2edf36ea5c471cfc479371dd08fb07e4d2cee098"
+    },
+    "locked_digest": "868b952bfbd4a8c38169e020af99b063020b7492823c5c3f8db9c92949eb87d5"
+  },
+  {
+    "run": "count_18_2_B1",
+    "cause": "合法第17点已找到，但三次结构化对象前都附加了说明，旧解析器拒绝。",
+    "official_pass": false,
+    "official_loss": 1,
+    "target_count": 10,
+    "point_count": 24,
+    "admissible_count": 18,
+    "joint_hits": 13,
+    "selection_scope": "post_hoc_not_official",
+    "candidate": {
+      "i": 17,
+      "N": 10,
+      "theta": [
+        0.10295008592775312,
+        0.6898368815400682,
+        45.80218826565835
+      ],
+      "seed": 6250182,
+      "loss": 0.019566070199318785,
+      "hit": true,
+      "flag": false,
+      "path": "runs/count_18_2_B1/17",
+      "digest": "8efaf0a499588d74d3b238f60144c2300d281def59a816796bdd654d65d53dc4"
+    },
+    "locked_digest": "f95ef02cb683ab13fc1c4d612af89e9afa21f92cf24ff8c50f13976e9f269a4c"
+  }
+]

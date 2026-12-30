@@ -1,0 +1,4 @@
+{"name": "map", "mode": "start", "sid": "c2ab0b02dac24f10", "job": "0a5af2944e994fe3", "state": "verified", "error": "", "elapsed": 63.87067716702586, "usage": {"calls": 17, "tokens": 206858, "cny": 0.0714128, "pending": 0}}
+{"name": "map", "mode": "follow", "sid": "c2ab0b02dac24f10", "job": "7ac53c4ec241437b", "state": "verified", "error": "", "elapsed": 75.99795912497211, "usage": {"calls": 13, "tokens": 238438, "cny": 0.08094376, "pending": 0}}
+{"name": "map", "mode": "follow", "sid": "c2ab0b02dac24f10", "job": "d1858d45aced485a", "state": "verified", "error": "", "elapsed": 67.06260079104686, "usage": {"calls": 9, "tokens": 174091, "cny": 0.08138328, "pending": 0}}
+{"name": "map", "mode": "follow", "sid": "c2ab0b02dac24f10", "job": "78b54af4747c49dc", "state": "verified", "error": "", "elapsed": 91.50054504099535, "usage": {"calls": 21, "tokens": 331270, "cny": 0.09697672, "pending": 0}}

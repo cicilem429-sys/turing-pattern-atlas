@@ -1,0 +1,339 @@
+\chapter{反应扩散模型与数学理论}\label{ch:theory}
+
+本章建立后续所有实验所使用的数学对象。第~\ref{sec:model}节给出无量纲 Schnakenberg 模型和参数范围；第~\ref{sec:equilibrium}至\ref{sec:dispersion}节依次给出正平衡、无扩散稳定性和扩散色散关系；第~\ref{sec:finite-domain}节把连续谱限制到有限 Neumann 区域；第~\ref{sec:fastest}节证明最快连续峰的解析公式和连续线性波长的严格下界。最后一节明确这些结论不能推出的内容。
+
+\section{从反应律到无量纲模型}\label{sec:model}
+
+设 \(U,V\) 为两种物质的浓度。取均匀供给 \(A_0,B_0>0\)，\(U\) 的一阶移除率 \(c>0\)，以及反应 \(2U+V\to 3U\) 的速率 \(\kappa U^2V\)。该反应净增加一个 \(U\)、净减少一个 \(V\)。设两种物质的扩散系数均为正常数，则
+\begin{equation}
+\begin{aligned}
+  U_\tau&=D_u\Delta_X U+A_0-cU+\kappa U^2V,\\
+  V_\tau&=D_v\Delta_X V+B_0-\kappa U^2V .
+\end{aligned}
+\label{eq:dimensional}
+\end{equation}
+这是与项目数值模型相容的量纲解释。令
+\[
+  C=\sqrt{c/\kappa},\qquad (u,v)=(U,V)/C,\qquad
+  t=c\tau,\qquad x=X\sqrt{c/D_u},
+\]
+并在方程两边除以 \(cC\)，得到无量纲系统
+\begin{align}
+  u_t&=\Delta u+a-u+u^2v, \label{eq:u}\\
+  v_t&=d\Delta v+b-u^2v, \label{eq:v}
+\end{align}
+其中
+\begin{equation}
+  a=\frac{A_0}{cC}>0,\qquad b=\frac{B_0}{cC}>0,\qquad d=\frac{D_v}{D_u}>0.
+  \label{eq:params}
+\end{equation}
+本文只研究参数盒
+\begin{equation}
+  \Theta=[0.02,0.4]\times[0.6,1.8]\times[8,65],
+  \label{eq:box}
+\end{equation}
+中的 \((a,b,d)\)。主实验取正方形区域 \(\Omega=(0,L)^2\)、\(L=40\)、零通量边界
+\(\partial_\nu u=\partial_\nu v=0\) 于 \(\partial\Omega\)，终时 \(T=300\)，初态
+\[
+  (u,v)(x,0)=(s,b/s^2)+0.01(\xi_1(x),\xi_2(x)),
+\]
+其中 \(\xi_1,\xi_2\) 是带限、归一化的随机余弦函数，具体构造见第~\ref{ch:numerics}章。式~\eqref{eq:u}--\eqref{eq:v}中的 \(u\) 是活化变量，\(v\) 是抑制变量，\(d\) 是抑制物质相对活化物质的扩散比。参数 \(a,b\) 分别控制 \(U\) 的供给与 \(V\) 的供给；它们不直接对应“斑点数”或“斑图大小”。
+
+\section{正齐次平衡态}\label{sec:equilibrium}
+
+\begin{theorem}[正平衡态]\label{thm:equilibrium}
+对任意 \(a,b,d>0\)，系统~\eqref{eq:u}--\eqref{eq:v}在齐次情形下存在唯一的正平衡态
+\begin{equation}
+  (u_*,v_*)=\left(s,\frac{b}{s^2}\right),\qquad s:=a+b.
+  \label{eq:eq}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+令~\eqref{eq:u}--\eqref{eq:v}的右端为 \(0\)。两式相加得 \(a+b-u=0\)，故 \(u=s=a+b\)。第二式给 \(u^2v=b\)，即 \(v=b/s^2\)，代回第一式成立。由于 \(b>0\)，\(v>0\)，且 \(s>0\)。唯一性由上述逐项代数关系直接得到。
+\end{proof}
+
+\begin{remark}
+对任意稳态（不要求齐次），把两个方程相加并在 \(\Omega\) 上积分，利用零通量边界和散度定理，
+\begin{equation}
+  \frac{\dd}{\dd t}\int_\Omega (u+v)\dd x
+  =|\Omega|(a+b)-\int_\Omega u\dd x .
+  \label{eq:massbalance}
+\end{equation}
+故任一稳态必有 \(u\) 的均值等于 \(a+b\)。这给出一个必要条件；有限时间的均值接近 \(a+b\) 并不足以证明已经到达稳态。
+\end{remark}
+
+\section{无扩散系统的稳定性}\label{sec:ode}
+
+在 \((u_*,v_*)\) 处对反应项求导。记
+\begin{equation}
+  s=a+b,\qquad q=\frac{b-a}{s}.
+  \label{eq:sq}
+\end{equation}
+因为 \(a,b>0\)，有 \(-1<q<1\)；由 \(a=s(1-q)/2\) 可知 \(q<1\)。平衡处
+\(2u_*v_*=2b/s=1+q\)，因此
+\begin{equation}
+  J_*=
+  \begin{pmatrix}
+    -1+2u_*v_*&u_*^2\\
+    -2u_*v_*&-u_*^2
+  \end{pmatrix}
+  =
+  \begin{pmatrix}
+    q&s^2\\
+    -(1+q)&-s^2
+  \end{pmatrix}.
+  \label{eq:jac}
+\end{equation}
+于是
+\begin{equation}
+  \tr J_*=q-s^2,\qquad \det J_*=q(-s^2)-s^2(-(1+q))=s^2>0.
+  \label{eq:trace-det}
+\end{equation}
+
+\begin{theorem}[无扩散稳定判据]\label{thm:ode}
+对 \(a,b>0\)，系统~\eqref{eq:u}--\eqref{eq:v}的齐次平衡态局部渐近稳定当且仅当
+\begin{equation}
+  q<s^2.
+  \label{eq:ode-stable}
+\end{equation}
+在 \(q<s^2\) 时，\(J_*\) 的两个特征值实部严格为负；\(q>s^2\) 时并非线性渐近稳定；\(q=s^2\) 为非双曲情形，需另行分析。
+\end{theorem}
+
+\begin{proof}
+\(J_*\) 的非零行列式为 \(s^2>0\)，特征值满足
+\[
+  \lambda^2-(q-s^2)\lambda+s^2=0.
+\]
+两个特征值之和为 \(q-s^2\)。若判别式非负，两个实根同号，且和等于 \(q-s^2\)；因此实部均负当且仅当 \(q<s^2\)。若判别式为负，特征值为一对共轭复数，实部均为 \((q-s^2)/2\)，结论相同。在严格负实部时，Hartman--Grobman 定理或线性化稳定性定理给出非线性常微分方程的局部渐近稳定性；\(q=s^2\) 时线性化有纯虚根，不能由本次线性分析判定。
+\end{proof}
+
+\begin{remark}
+若 \(q>s^2\)，齐次态是“无扩散已经不稳定”。这并不等于所有解都会无界增长：非线性项可能使解饱和到非齐次结构。但对于“扩散驱动”的定义，这个条件已经失败。第~\ref{sec:trace19}节将逐场检查 19 个联合达标推荐，它们恰好满足 \(q>s^2\)。
+\end{remark}
+
+\section{扩散、色散关系与连续图灵带}\label{sec:dispersion}
+
+设 \(Y=(u,v)^T\)，\(D=\diag(1,d)\)。在平衡处线性化，得到
+\begin{equation}
+  w_t=D\Delta w+J_*w.
+  \label{eq:linearized}
+\end{equation}
+在 \(\Omega=(0,L)^2\) 上分离变量。对 \(i,j\in\N_0\)，令
+\(\phi_{ij}(x,y)=\cos(i\pi x/L)\cos(j\pi y/L)\)。则
+\(-\Delta\phi_{ij}=\mu_{ij}\phi_{ij}\)，其中
+\begin{equation}
+  \mu_{ij}=\frac{\pi^2(i^2+j^2)}{L^2}.
+  \label{eq:muij}
+\end{equation}
+对单模态 \(w=e^{\rho t}z\phi_{ij}\)，有
+\[
+  \rho z=(J_*-\mu_{ij}D)z .
+\]
+本章先允许连续 \(\mu\ge0\)，再在下一节限制到 \(\{\mu_{ij}\}\)。记
+\begin{equation}
+  T(\mu)=q-s^2-(1+d)\mu,\qquad
+  H(\mu)=s^2-B\mu+d\mu^2,\qquad B:=dq-s^2 .
+  \label{eq:TH}
+\end{equation}
+则 \(J_*-\mu D\) 的迹、行列式分别为 \(T(\mu)\)、\(H(\mu)\)，特征值为
+\begin{equation}
+  \rho_\pm(\mu)=\frac{T(\mu)\pm\sqrt{\Delta(\mu)}}{2},
+  \qquad
+  \Delta(\mu)=T(\mu)^2-4H(\mu).
+  \label{eq:rho}
+\end{equation}
+记最大实部
+\begin{equation}
+  \sigma(\mu)=\frac{T(\mu)+\sqrt{\max\{0,\Delta(\mu)\}}}{2}.
+  \label{eq:sigma}
+\end{equation}
+
+\begin{theorem}[连续图灵带]\label{thm:turing-band}
+设 \(a,b,d>0\) 且无扩散稳定条件 \(q<s^2\) 成立。则存在 \(\mu>0\) 使 \(\sigma(\mu)>0\)，当且仅当
+\begin{equation}
+  B=dq-s^2>2s\sqrt d.
+  \label{eq:turing-main}
+\end{equation}
+在条件成立时，存在唯一的正区间 \((\mu_-,\mu_+)\)，使 \(H(\mu)<0\)，即
+\begin{equation}
+  \mu_\pm=\frac{B\pm\sqrt{B^2-4ds^2}}{2d},
+  \qquad
+  \mu_-<\mu<\mu_+,
+  \label{eq:band}
+\end{equation}
+且 \(\sigma(\mu)>0\) 恰在该区间内。端点 \(\mu_\pm\) 为中性；区间外无正线性增长率。
+\end{theorem}
+
+\begin{proof}
+在 \(q<s^2\) 时，\(T(\mu)<0\) 对所有 \(\mu\ge0\) 成立。判别式 \(\Delta=T^2-4H\)。当 \(H<0\) 时，\(\Delta>T^2\ge0\)，故两个实根异号，较大者 \(>0\)。当 \(H\ge0\) 时，由 \(T<0\) 且 \(H\ge0\)，要么两个负实根，要么一对共轭复根且实部 \(T/2<0\)。所以 \(\sigma(\mu)>0\) 当且仅当 \(H(\mu)<0\)。
+
+函数 \(H(\mu)=d\mu^2-B\mu+s^2\) 开口向上，\(H(0)=s^2>0\)。存在 \(\mu>0\) 使 \(H<0\)，当且仅当其顶点值小于零：
+\[
+  H\!\left(\frac{B}{2d}\right)=s^2-\frac{B^2}{4d}<0
+\quad\Longleftrightarrow\quad B>2s\sqrt d .
+\]
+（若 \(B\le0\)，顶点在非正半轴，\(H\) 在 \(\mu>0\) 上递增，不可能为负。）此时两个正根即式~\eqref{eq:band}。结论得证。
+\end{proof}
+
+\begin{corollary}\label{cor:d>1}
+在 \(q<s^2\) 和 \(B>2s\sqrt d\) 下，必有 \(0<q<1\)、\(d>1\)。
+\end{corollary}
+
+\begin{proof}
+\(q<1\) 由 \(a>0\) 得。\(B>0\) 给 \(dq>s^2>0\)，从而 \(q>0\)。若 \(d\le1\)，则 \(dq\le q<s^2\)，与 \(B=dq-s^2>0\) 矛盾，故 \(d>1\)。
+\end{proof}
+
+图~\ref{fig:dispersion}是经典参数 \(a=0.1,b=0.9\) 的色散关系示意：\(d=1\) 时无正增长带，\(d=10\) 时出现 \((\mu_-,\mu_+)\approx(0.2,0.5)\)。图中的点是有限区域的允许 \(\mu_{ij}\)，不是连续变量。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{fig_dispersion.pdf}
+\caption{经典图灵带与有限区域允许模态。固定 \(a=0.1,b=0.9\)，比较 \(d=1\) 与 \(d=10\)。色散关系是连续线性结论；点表示 \(L=40\) 时 Neumann 允许谱上的模态，同一 \(\mu\) 若有多个有序指标则简并。来源：项目理论计算，另见附录~\ref{app:proofs}。}
+\label{fig:dispersion}
+\end{figure}
+
+\section{有限 Neumann 区域的允许谱}\label{sec:finite-domain}
+
+在有限正方形区域上，线性演化只能分解到式~\eqref{eq:muij}的离散 \(\mu_{ij}\)。因此“连续图灵带存在”与“有限区域上存在失稳模态”是两个条件。定义
+\begin{equation}
+  M=\#\left\{(i,j)\in\N_0^2\setminus\{(0,0)\}:\mu_-<\mu_{ij}<\mu_+\right\},
+  \qquad
+  g=\max_{0\le i,j\le 15}\sigma(\mu_{ij}),
+  \label{eq:M-g}
+\end{equation}
+其中本项目的离散枚举取 \(0\le i,j\le15\)，并按有序对计重数（例如 \((i,j)\) 与 \((j,i)\) 不同时计两次）。\(M\) 是开带内的有序模态数；\(g\) 是有限允许谱上的最大线性增长率。显然 \(g\lesssim\sigma(\mu_*)\)，等号只有在某个允许 \(\mu_{ij}\) 恰等于 \(\mu_*\) 时才可能；一般有限域只能取最近的允许模态。
+
+\begin{proposition}[离散谱]\label{prop:discrete}
+把外导数零条件用在单元中心网格 \(h=L/n\)、索引 \(\ell=0,\dots,n-1\) 上，记离散余弦模态
+\(c_\ell=\cos((\ell+1/2)i\pi/n)\)。则离散负拉普拉斯特征值为
+\begin{equation}
+  \mu^h_{ij}=\frac{4}{h^2}\left[\sin^2\frac{i\pi}{2n}+\sin^2\frac{j\pi}{2n}\right],
+  \label{eq:discrete-mu}
+\end{equation}
+且 \(0\le\mu^h_{ij}\le\mu_{ij}\)，固定指标差为 \(O(h^2)\)。
+\end{proposition}
+
+\begin{proof}
+利用恒等式 \(c_{\ell+1}+c_{\ell-1}=2c_\ell\cos(i\pi/n)\)，二阶中心差分在内部单元上的作用为
+\(-h^{-2}(c_{\ell+1}-2c_\ell+c_{\ell-1})=4h^{-2}\sin^2(i\pi/(2n))c_\ell\)，在镜像边界上同样成立；两个方向的相加给出式~\eqref{eq:discrete-mu}。由 \(|\sin x|\le x\) 得 \(\le\mu_{ij}\)，Taylor 展开得固定指标下的 \(O(h^2)\) 误差。
+\end{proof}
+
+离散化不仅改变允许 \(\mu\) 的数值，也可能把连续带内的低端模态移出、把高端模态移入。项目在每一个正式推荐处比较连续和时间的线性失稳集合（见第~\ref{ch:numerics}章）；一旦离散化改变了线性失稳的模态集合，就将该场记为告警，不能用该场作正式推荐。需要注意，无告警并不等于对非线性误差或终场残差的证明。
+
+\section{最快连续增长模态}\label{sec:fastest}
+
+下面的结果只在定理~\ref{thm:turing-band}的严格图灵带条件下成立。
+
+\begin{theorem}[最快连续模态与波长下界]\label{thm:mu-bound}
+设 \(a,b,d>0\)，\(q<s^2\)，\(B=dq-s^2>2s\sqrt d\)，记 \(r=\sqrt{1+q}\)。则以下结论成立：
+\begin{enumerate}[label=(\roman*),leftmargin=1.8em]
+  \item \(\sigma(\mu)\) 在开带 \((\mu_-,\mu_+)\) 内有唯一最大点 \(\mu_*\)，且
+  \begin{equation}
+    \mu_*=\frac{(d+1)s\,r/\sqrt d-q-s^2}{d-1};
+    \label{eq:mustar}
+  \end{equation}
+  \item \(0<\mu_*<r-1<\sqrt2-1\)；
+  \item 最快连续线性波长
+  \begin{equation}
+    \lambda_*:=\frac{2\pi}{\sqrt{\mu_*}}
+    >\frac{2\pi}{\sqrt{\sqrt2-1}}
+    \approx 9.76265 .
+    \label{eq:bound}
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+由推论~\ref{cor:d>1}，\(d>1\)，\(0<q<1\)，故 \(1<r<\sqrt2\)。在开带内 \(H<0\)，因此 \(\Delta>0\)，有
+\[
+  \sigma(\mu)=\frac{T(\mu)+\sqrt{\Delta(\mu)}}2 .
+\]
+令 \(z=q+s^2+(d-1)\mu\)。直接展开
+\[
+  \Delta(\mu)=z^2-4s^2r^2>0 .
+\]
+对 \(\mu\) 求导得
+\[
+  2\sigma'(\mu)=-(1+d)+\frac{(d-1)z}{\sqrt{\Delta(\mu)}},
+  \qquad
+  2\sigma''(\mu)=-\frac{4s^2r^2(d-1)^2}{\Delta(\mu)^{3/2}}<0 .
+\]
+\(\sigma\) 在开带内严格凹，且在两端点为零（端点处 \(H=0\)、\(T<0\)，最大根为 \(0\)）；带内为正，带外非正，因此存在唯一全局正峰。令 \(\sigma'=0\)，因 \(z>0,d>1\)，平方不改变符号，得到
+\[
+  4d z^2=4(d+1)^2s^2r^2 .
+\]
+取正根 \(z=(d+1)sr/\sqrt d\)，解出 \(\mu\) 即式~\eqref{eq:mustar}。
+
+下面证明 \(0<\mu_*<r-1\)。置 \(x=s/\sqrt d\)。由 \(B>2s\sqrt d\) 得
+\[
+  dq-s^2>2s\sqrt d
+  \quad\Longrightarrow\quad q>x^2+2x
+  \quad\Longrightarrow\quad x<r-1.
+\]
+由 \(q<s^2=d x^2\) 得 \(x>\sqrt{q/d}\); 特别地 \(x<r-1\) 给 \(\sqrt{q/d}<r-1\)。定义
+\[
+  F(x):=(d+1)rx-q-dx^2 .
+\]
+则 \((d-1)\mu_*=F(x)\)。函数 \(F\) 严格凹，且
+\[
+  F(\sqrt{q/d})=(d+1)r\sqrt{q/d}-2q>0
+  \quad\bigl(r>\sqrt q,\ (d+1)/\sqrt d\ge2\bigr),
+\]
+\[
+  F(r-1)=(d-1)(r-1)>0.
+\]
+因 \(F\) 严格凹，\(F\) 在 \(x_0\) 与 \(r-1\) 之间为正；而 \(x_0<x<r-1\)，故 \(F(x)>0\)。
+故 \(\mu_*>0\)。另一方面，直接展开得恒等式
+\begin{equation}
+  (d-1)(r-1-\mu_*)=(r-1-x)\left[d(1-x)+r\right]>0 .
+  \label{eq:factor-identity}
+\end{equation}
+因 \(d>1\)，得到 \(\mu_*<r-1<\sqrt2-1\)。由 \(t\mapsto2\pi/\sqrt t\) 严格递减，即得式~\eqref{eq:bound}。
+\end{proof}
+
+\begin{remark}\label{rem:sharp}
+该界是严格下界且不可取等。它又是锐的：取 \(d=16\)、\(q=1-\eta\)、\(x=r-1-\eta\)、\(s=4x\) 并由 \(a=s(1-q)/2\)、\(b=s(1+q)/2\) 反推 \(a,b\)，当 \(\eta\to0^+\) 时所有参数保持正，且条件 \(q<s^2\)、\(B>2s\sqrt d\) 成立，而 \(\mu_*\to\sqrt2-1\)。故 \(2\pi/\sqrt{\sqrt2-1}\) 在全体正参数类上是下确界，而不是只对实验参数盒成立的一个数值。
+\end{remark}
+
+图~\ref{fig:boundcheck}给出随机可行参数上的数值旁证：在所有满足 \(q<s^2\) 和 \(B>2s\sqrt d\) 的抽样点上，\(\mu_*\) 都严格位于直线 \(\mu=r-1\) 下方，且恒等式~\eqref{eq:factor-identity}的残差在双精度下为 \(10^{-15}\) 量级。该图是检验，不代替证明。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.62\linewidth]{fig_bound_check.pdf}
+\caption{最快连续平方波数的上界检验。随机抽取满足定理~\ref{thm:mu-bound}条件的参数；横轴为 \(r-1=\sqrt{1+q}-1\)，纵轴为式~\eqref{eq:mustar}的 \(\mu_*\)。所有点都在对角线下方，虚线和水平线给出 \(\sqrt2-1\approx0.41421\)。}
+\label{fig:boundcheck}
+\end{figure}
+
+\section{允许谱上的离散峰与经验宽度}\label{sec:discrete-peak}
+
+连续峰 \(\mu_*\) 用于理解尺度，但有限实验真正能增长的是离散 \(\mu_{ij}\)。对 \(L=40\)，\(\mu_{ij}=\pi^2(i^2+j^2)/1600\)，相邻允许值之间一般有间隔，所以有限域的最快允许模态可以明显偏离 \(\mu_*\)。例如在图~\ref{fig:dispersion}的参数下，连续峰附近的允许模态需逐个枚举，而不能把 \(\sqrt{\mu_*}\) 当作实验中最快模态的精确波数。
+
+后文使用以下三个由理论直接计算的量。第一个是
+\begin{equation}
+  W:=\sqrt{\mu_+}-\sqrt{\mu_-}
+  =\sqrt{\frac{B}{d}-\frac{2s}{\sqrt d}},
+  \label{eq:width}
+\end{equation}
+它衡量开带在波数空间中的宽度。第二个是式~\eqref{eq:M-g}的离散最大增长率 \(g\)。第三个是 \(M\)。第四阶段的经验预测还使用 \(\sqrt X\)、\(q\)、\(s\)；其中
+\begin{equation}
+  X=\frac{L^2}{\lambda_{\rm lin}^2}
+  =\frac{L^2\mu_{\rm lin}}{4\pi^2}
+  =\frac{i_{\rm lin}^2+j_{\rm lin}^2}{4},
+  \label{eq:X}
+\end{equation}
+\(\mu_{\rm lin}\) 是有限域允许谱上的最快模态，\((i_{\rm lin},j_{\rm lin})\) 是其指标。\(X\) 的本质是“以最快允许线性波长计的区域面积单位数”。它并不等于实际斑点计数；有效面积、边界半斑、初始模态投影与非线性格点竞争都会改变计数。
+
+\section{这些理论结论不推出什么}\label{sec:theory-limit}
+
+为避免后续误读，这里集中列出五条边界。
+
+\begin{enumerate}[label=(\arabic*),leftmargin=1.8em]
+  \item 定理~\ref{thm:turing-band}是围绕齐次平衡的局部线性判据。它只说明足够小的扰动在某个波数上初始增长，不保证有限时间的非线性终场接近某个稳态，也不保证所有初值都收敛到同一斑图。
+  \item 定理~\ref{thm:mu-bound}约束的是连续线性色散关系的最大点。它不约束离散允许谱的最快允许波长（离散允许值可落在峰的两侧），更不约束非线性斑点的直径、平均间距或最大斑数。
+  \item 图灵带存在不代表最终计数可由 \(\mu_*\) 直接算出。有限域允许谱、模态简并、初始扰动投影、边界和饱和非线性都会改变最终图案。
+  \item “推荐参数联合达标”是一个由数量、杂质、损失和告警共同定义的数值终点，不是“该参数满足经典图灵条件”的同义词。第~\ref{sec:trace19}节给出 19 个反例：它们在数值上达标，却没有无扩散稳定性。
+  \item 上述判据均使用确定性连续/离散线性化。实验初值是带限随机扰动，参数、网格、步长和停时是有限协议的一部分；结论不自动适用于无限时间、不同边界条件或其他反应扩散模型。
+\end{enumerate}
+
+这五条边界将在第~\ref{ch:experiments}章的统计结论和第~\ref{ch:discussion}章的机制讨论中反复使用。

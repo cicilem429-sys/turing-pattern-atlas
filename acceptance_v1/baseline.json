@@ -1,0 +1,934 @@
+{
+  "git": "80cb25c20a896c85d73e26e2f8812755a0209b9c",
+  "python": "3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-14.4-arm64-arm-64bit-Mach-O",
+  "settings": {
+    "configured": true,
+    "base": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "prices": {
+      "deepseek-flash": [
+        0.04,
+        2,
+        8
+      ],
+      "deepseek-v4-pro": [
+        0.3,
+        9,
+        27
+      ]
+    }
+  },
+  "usage": {
+    "calls": 50,
+    "tokens": 443157,
+    "cny": 0.28482152,
+    "pending": 0
+  },
+  "jobs": [
+    {
+      "id": "6e7fbb6fd24d4079",
+      "sid": "d81fbb355b2e48ae",
+      "state": "done"
+    },
+    {
+      "id": "851ae66d3bf849a6",
+      "sid": "d81fbb355b2e48ae",
+      "state": "done"
+    },
+    {
+      "id": "71170ce1c1b649c3",
+      "sid": "f0075be4f9a945d1",
+      "state": "done"
+    },
+    {
+      "id": "f05e6463116149da",
+      "sid": "f0075be4f9a945d1",
+      "state": "done"
+    },
+    {
+      "id": "4658f02dfd764119",
+      "sid": "3c3119d45998404b",
+      "state": "done"
+    },
+    {
+      "id": "ff9183976ae14d58",
+      "sid": "3c3119d45998404b",
+      "state": "done"
+    },
+    {
+      "id": "c3c4daaf94444e95",
+      "sid": "3783f85776cb4eb6",
+      "state": "done"
+    },
+    {
+      "id": "14b429864d6f4251",
+      "sid": "3783f85776cb4eb6",
+      "state": "done"
+    },
+    {
+      "id": "ae8b333e09544e86",
+      "sid": "3783f85776cb4eb6",
+      "state": "done"
+    }
+  ],
+  "schemas": [
+    {
+      "type": "function",
+      "function": {
+        "name": "compute_equilibrium",
+        "description": "计算均匀平衡态。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "a": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "A",
+              "type": "number"
+            },
+            "b": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "B",
+              "type": "number"
+            }
+          },
+          "required": [
+            "reason",
+            "a",
+            "b"
+          ],
+          "title": "compute_equilibrium",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "compute_jacobian",
+        "description": "求反应项雅可比矩阵。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "a": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "A",
+              "type": "number"
+            },
+            "b": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "B",
+              "type": "number"
+            }
+          },
+          "required": [
+            "reason",
+            "a",
+            "b"
+          ],
+          "title": "compute_jacobian",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "check_turing_conditions",
+        "description": "判断 ODE 稳定、失稳区间与有限域模态。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "a": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "A",
+              "type": "number"
+            },
+            "b": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "B",
+              "type": "number"
+            },
+            "d": {
+              "exclusiveMinimum": 0,
+              "maximum": 200,
+              "title": "D",
+              "type": "number"
+            }
+          },
+          "required": [
+            "reason",
+            "a",
+            "b",
+            "d"
+          ],
+          "title": "check_turing_conditions",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "predict_wavelength",
+        "description": "连续及有限域最快增长波长。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "a": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "A",
+              "type": "number"
+            },
+            "b": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "B",
+              "type": "number"
+            },
+            "d": {
+              "exclusiveMinimum": 0,
+              "maximum": 200,
+              "title": "D",
+              "type": "number"
+            }
+          },
+          "required": [
+            "reason",
+            "a",
+            "b",
+            "d"
+          ],
+          "title": "predict_wavelength",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "compute_dispersion_relation",
+        "description": "返回指定非负波数 k 的增长率。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "a": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "A",
+              "type": "number"
+            },
+            "b": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "B",
+              "type": "number"
+            },
+            "d": {
+              "exclusiveMinimum": 0,
+              "maximum": 200,
+              "title": "D",
+              "type": "number"
+            },
+            "k": {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 100,
+              "minItems": 1,
+              "title": "K",
+              "type": "array"
+            }
+          },
+          "required": [
+            "reason",
+            "a",
+            "b",
+            "d",
+            "k"
+          ],
+          "title": "compute_dispersion_relation",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "solve_pde",
+        "description": "模拟一组自选参数并评价。n=64 初筛，96 或 128 复核。T 为 dt 整数倍，dt≤0.1。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "a": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "A",
+              "type": "number"
+            },
+            "b": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "B",
+              "type": "number"
+            },
+            "d": {
+              "exclusiveMinimum": 0,
+              "maximum": 200,
+              "title": "D",
+              "type": "number"
+            },
+            "n": {
+              "default": 64,
+              "maximum": 256,
+              "minimum": 24,
+              "title": "N",
+              "type": "integer"
+            },
+            "dt": {
+              "default": 0.05,
+              "title": "Dt",
+              "type": "number"
+            },
+            "T": {
+              "default": 300,
+              "title": "T",
+              "type": "number"
+            },
+            "eps": {
+              "default": 0.01,
+              "title": "Eps",
+              "type": "number"
+            },
+            "kind": {
+              "default": "spots",
+              "enum": [
+                "spots",
+                "stripes",
+                "maze"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "goal": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "description": "未指定时留空。可用 count,area,area_cv,circularity,nn,nn_cv,fraction,components,wavelength,direction",
+              "title": "Goal",
+              "type": "object"
+            },
+            "weights": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "default": {},
+              "title": "Weights",
+              "type": "object"
+            },
+            "use_image": {
+              "default": false,
+              "title": "Use Image",
+              "type": "boolean"
+            },
+            "polarity": {
+              "default": "auto",
+              "enum": [
+                "auto",
+                "bright",
+                "dark"
+              ],
+              "title": "Polarity",
+              "type": "string"
+            },
+            "seed": {
+              "default": 42,
+              "title": "Seed",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "reason",
+            "a",
+            "b",
+            "d"
+          ],
+          "title": "solve_pde",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "analyze_target_image",
+        "description": "提取本轮或最近上传图像特征。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "polarity": {
+              "default": "auto",
+              "enum": [
+                "auto",
+                "bright",
+                "dark"
+              ],
+              "title": "Polarity",
+              "type": "string"
+            }
+          },
+          "required": [
+            "reason"
+          ],
+          "title": "analyze_target_image",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "extract_pattern_features",
+        "description": "读取指定实验的斑图特征。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "experiment_id": {
+              "title": "Experiment Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "reason",
+            "experiment_id"
+          ],
+          "title": "extract_pattern_features",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "compare_patterns",
+        "description": "用目标图或特征对比指定实验，图片需 use_image=true。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "experiment_id": {
+              "title": "Experiment Id",
+              "type": "string"
+            },
+            "kind": {
+              "default": "spots",
+              "enum": [
+                "spots",
+                "stripes",
+                "maze"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "goal": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "description": "未指定时留空。可用 count,area,area_cv,circularity,nn,nn_cv,fraction,components,wavelength,direction",
+              "title": "Goal",
+              "type": "object"
+            },
+            "weights": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "default": {},
+              "title": "Weights",
+              "type": "object"
+            },
+            "use_image": {
+              "default": false,
+              "title": "Use Image",
+              "type": "boolean"
+            },
+            "polarity": {
+              "default": "auto",
+              "enum": [
+                "auto",
+                "bright",
+                "dark"
+              ],
+              "title": "Polarity",
+              "type": "string"
+            }
+          },
+          "required": [
+            "reason",
+            "experiment_id"
+          ],
+          "title": "compare_patterns",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "evaluate_loss",
+        "description": "重算归一化损失与各项误差。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "experiment_id": {
+              "title": "Experiment Id",
+              "type": "string"
+            },
+            "kind": {
+              "default": "spots",
+              "enum": [
+                "spots",
+                "stripes",
+                "maze"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "goal": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "description": "未指定时留空。可用 count,area,area_cv,circularity,nn,nn_cv,fraction,components,wavelength,direction",
+              "title": "Goal",
+              "type": "object"
+            },
+            "weights": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "default": {},
+              "title": "Weights",
+              "type": "object"
+            },
+            "use_image": {
+              "default": false,
+              "title": "Use Image",
+              "type": "boolean"
+            },
+            "polarity": {
+              "default": "auto",
+              "enum": [
+                "auto",
+                "bright",
+                "dark"
+              ],
+              "title": "Polarity",
+              "type": "string"
+            }
+          },
+          "required": [
+            "reason",
+            "experiment_id"
+          ],
+          "title": "evaluate_loss",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "run_parameter_search",
+        "description": "由算法在 bounds=[[a下,a上],[b下,b上],[d下,d上]] 中生成候选。prior 过滤图灵区并偏好目标波长。每次独立搜索。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "n": {
+              "default": 64,
+              "maximum": 256,
+              "minimum": 24,
+              "title": "N",
+              "type": "integer"
+            },
+            "dt": {
+              "default": 0.05,
+              "title": "Dt",
+              "type": "number"
+            },
+            "T": {
+              "default": 300,
+              "title": "T",
+              "type": "number"
+            },
+            "eps": {
+              "default": 0.01,
+              "title": "Eps",
+              "type": "number"
+            },
+            "kind": {
+              "default": "spots",
+              "enum": [
+                "spots",
+                "stripes",
+                "maze"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "goal": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "description": "未指定时留空。可用 count,area,area_cv,circularity,nn,nn_cv,fraction,components,wavelength,direction",
+              "title": "Goal",
+              "type": "object"
+            },
+            "weights": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "default": {},
+              "title": "Weights",
+              "type": "object"
+            },
+            "use_image": {
+              "default": false,
+              "title": "Use Image",
+              "type": "boolean"
+            },
+            "polarity": {
+              "default": "auto",
+              "enum": [
+                "auto",
+                "bright",
+                "dark"
+              ],
+              "title": "Polarity",
+              "type": "string"
+            },
+            "method": {
+              "enum": [
+                "random",
+                "grid",
+                "local",
+                "bayes"
+              ],
+              "title": "Method",
+              "type": "string"
+            },
+            "bounds": {
+              "items": {
+                "items": {
+                  "type": "number"
+                },
+                "type": "array"
+              },
+              "title": "Bounds",
+              "type": "array"
+            },
+            "trials": {
+              "default": 4,
+              "maximum": 24,
+              "minimum": 1,
+              "title": "Trials",
+              "type": "integer"
+            },
+            "prior": {
+              "default": false,
+              "title": "Prior",
+              "type": "boolean"
+            },
+            "seed": {
+              "default": 42,
+              "title": "Seed",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "reason",
+            "method",
+            "bounds"
+          ],
+          "title": "run_parameter_search",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "test_robustness",
+        "description": "用不同种子复验同一参数，计算均值+beta×标准差。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "a": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "A",
+              "type": "number"
+            },
+            "b": {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "title": "B",
+              "type": "number"
+            },
+            "d": {
+              "exclusiveMinimum": 0,
+              "maximum": 200,
+              "title": "D",
+              "type": "number"
+            },
+            "n": {
+              "default": 64,
+              "maximum": 256,
+              "minimum": 24,
+              "title": "N",
+              "type": "integer"
+            },
+            "dt": {
+              "default": 0.05,
+              "title": "Dt",
+              "type": "number"
+            },
+            "T": {
+              "default": 300,
+              "title": "T",
+              "type": "number"
+            },
+            "eps": {
+              "default": 0.01,
+              "title": "Eps",
+              "type": "number"
+            },
+            "kind": {
+              "default": "spots",
+              "enum": [
+                "spots",
+                "stripes",
+                "maze"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "goal": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "description": "未指定时留空。可用 count,area,area_cv,circularity,nn,nn_cv,fraction,components,wavelength,direction",
+              "title": "Goal",
+              "type": "object"
+            },
+            "weights": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "default": {},
+              "title": "Weights",
+              "type": "object"
+            },
+            "use_image": {
+              "default": false,
+              "title": "Use Image",
+              "type": "boolean"
+            },
+            "polarity": {
+              "default": "auto",
+              "enum": [
+                "auto",
+                "bright",
+                "dark"
+              ],
+              "title": "Polarity",
+              "type": "string"
+            },
+            "seeds": {
+              "items": {
+                "type": "integer"
+              },
+              "maxItems": 20,
+              "minItems": 2,
+              "title": "Seeds",
+              "type": "array"
+            },
+            "beta": {
+              "default": 0.5,
+              "maximum": 10,
+              "minimum": 0,
+              "title": "Beta",
+              "type": "number"
+            }
+          },
+          "required": [
+            "reason",
+            "a",
+            "b",
+            "d",
+            "seeds"
+          ],
+          "title": "test_robustness",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "query_experiment_history",
+        "description": "按时间读取本会话最近实验。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "limit": {
+              "default": 8,
+              "maximum": 30,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "reason"
+          ],
+          "title": "query_experiment_history",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "visualize_results",
+        "description": "查看实际场、动画与数据文件。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            },
+            "experiment_id": {
+              "title": "Experiment Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "reason",
+            "experiment_id"
+          ],
+          "title": "visualize_results",
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "export_report",
+        "description": "根据已登记实验生成本轮报告。reason 填一句公开的决策依据或待验证假设。",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "reason": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            }
+          },
+          "required": [
+            "reason"
+          ],
+          "title": "export_report",
+          "type": "object"
+        }
+      }
+    }
+  ]
+}

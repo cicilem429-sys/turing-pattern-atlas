@@ -1,0 +1,2 @@
+{"name": "k7", "mode": "start", "sid": "b3d1101e361d4c66", "job": "2579c8b4538b4f1e", "state": "verified", "error": "", "elapsed": 137.0917572079925, "usage": {"calls": 8, "tokens": 119885, "cny": 0.05869448, "pending": 0}}
+{"name": "k7", "mode": "verify", "sid": "b3d1101e361d4c66", "job": "cd5cf778af594067", "state": "verified", "error": "", "elapsed": 26.05432675004704, "usage": {"calls": 2, "tokens": 19794, "cny": 0.0254472, "pending": 0}}

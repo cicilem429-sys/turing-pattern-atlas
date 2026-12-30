@@ -107,4 +107,4 @@ python -m scripts.audit
 - [真实实验和勘误](EXPERIMENT_LOG.md) · [测试证据](TEST_REPORT.md) · [开发记录](DEVELOPMENT_LOG.md)
 - [核算数据](results/verified_v2.csv) · [基础实验](results/validation/validation.json)
 
-公式由本地 KaTeX 0.16.22 渲染，许可证见 `patternagent/web/katex/LICENSE`。本项目面向 macOS，任务互斥使用 POSIX 文件锁。没有配置远程仓库。
+公式由本地 KaTeX 0.16.22 渲染，许可证见 `patternagent/web/katex/LICENSE`。本项目面向 macOS，任务互斥使用 POSIX 文件锁。

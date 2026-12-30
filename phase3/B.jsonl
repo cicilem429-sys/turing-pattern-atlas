@@ -1,0 +1,2 @@
+{"name": "B", "mode": "start", "sid": "2ddc8ca6e353488a", "job": "44d393a1e86a4a56", "state": "verified", "error": "", "elapsed": 114.67142533301376, "usage": {"calls": 5, "tokens": 72615, "cny": 0.04918184, "pending": 0}}
+{"name": "B", "mode": "verify", "sid": "2ddc8ca6e353488a", "job": "bc242b2603214f0e", "state": "verified", "error": "", "elapsed": 43.165485958976205, "usage": {"calls": 2, "tokens": 18161, "cny": 0.023764479999999998, "pending": 0}}

@@ -1,0 +1,16 @@
+ACCEPTANCE_REPORT_V1.md 22097 08ec32b55c21f65b001034c5c25524e8dc5a4777dcb7925f4b94518d8445395d
+ACCEPTANCE_REPORT_V2.md 9812 77443e429c86483ef2e593a3f5132a9530ff77995879103dcd15f129b3daf373
+PHASE3_RESEARCH_REPORT.md 17156 c5de354bce3d891f17bafffd1a6a80a766dc51e2d23b862270549626766b4bd7
+MATH_MODEL.md 4225 607f4d955bb0ab5bb9781464d5d9809a5a5ddc2c45c89874b5f7b957593b13c8
+phase3/PROTOCOL.md 1324 212447c2d2c62701d7b3bf166098fc0c0a6dc32bbc64968fc69a7b87bd684165
+EXPERIMENT_LOG.md 2819 6c9347d050cfa93631b136d98068123fb81cf5d8e70b4eefe239a3b267f8f665
+phase3/TRANSCRIPT.md 117619 696e20265846101f48eb6df45001194961878888e6e005460c1f2a0e685f8e98
+acceptance_v1/TRANSCRIPT.md 32073 59b0770bd36ad5fbe152fe09ae8284c6f52466583e46b0506bafb94f3cf7c842
+acceptance_v2/TRANSCRIPT.md 99346 50535dd153e738a722d80d9dbc32b27075968c16e803fba5db8cd796f31eacbf
+acceptance_v1/experiments.csv 33 Counter({None: 33})
+acceptance_v2/experiments.csv 236 Counter({'search': 107, 'refine': 51, 'validation': 39, 'holdout': 19, 'grid': 10, 'time': 10})
+phase3/all.csv 413 Counter({'search': 285, 'refine': 58, 'holdout': 35, 'validation': 21, 'grid': 7, 'time': 7})
+phase3/decisions.csv 176 Counter({'predict_wavelength': 60, 'solve_pde': 41, 'run_parameter_search': 33, 'check_turing_conditions': 10, 'test_robustness': 7, 'query_experiment_history': 6, 'extract_pattern_features': 4, 'analyze_target_image': 3, 'compare_patterns': 3, 'compute_dispersion_relation': 2, 'visualize_results': 2, 'export_report': 2, 'evaluate_loss': 2, 'compute_equilibrium': 1})
+phase3/extra.csv 38 Counter({'refine': 28, 'holdout': 5, 'validation': 3, 'grid': 1, 'time': 1})
+phase3/calls.csv 144 Counter({None: 144})
+phase3/summary.csv 8 Counter({'search': 8})

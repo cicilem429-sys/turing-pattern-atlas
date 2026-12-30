@@ -1,0 +1,103 @@
+\chapter{实验参数、复现方法与文件说明}\label{app:reproduce}
+
+\section{交付目录}
+
+本论文的独立工作目录为项目根目录下的 \texttt{phase7B\_GPTWork/}。其结构如下：
+\begin{verbatim}
+phase7B_GPTWork/
+  main.tex
+  references.bib
+  chapters/          第 1--10 章与中英文摘要、封面
+  appendices/        A--E 附录
+  figures/           论文使用的 PDF/PNG 图（真实数据重绘或 7A 原图）
+  checks/            verify_numbers.py, make_figures.py, derived_numbers.json
+  独立学术审查报告.md
+  数学及实验结论核验表.md
+  研究创新点与答辩注意事项.md
+  论文编译说明.md
+  phase7B_GPTWork_LaTeX.zip
+\end{verbatim}
+外部依赖只有：项目根的 \texttt{phase6/}、\texttt{phase4/}、\texttt{phase7A\_codex/} 原始只读记录，以及编译 LaTeX 所需字体。论文不修改这些路径中的任何文件。
+
+\section{编译方法}
+
+在装有 TeX Live 2025、XeLaTeX、biber 与 \texttt{biblatex-gb7714-2015} 的系统中：
+\begin{verbatim}
+cd phase7B_GPTWork
+xelatex main.tex
+biber main
+xelatex main.tex
+xelatex main.tex
+\end{verbatim}
+第一次 XeLaTeX 生成辅助文件；biber 生成参考文献；后两次解决交叉引用。也可用
+\texttt{latexmk -xelatex main.tex}。本机 TeX 的 \texttt{ctex} 使用 \texttt{fontset=mac}，中文字体为 Songti SC/Heiti SC，英文为 Times New Roman；在 Linux 上可把
+把文档类选项中的 \texttt{fontset=mac} 改为 \texttt{fontset=fandol} 或安装 Fandol 字体后使用 \texttt{fontset=fandol}/\texttt{ubuntu}，但需检查字体度量造成的分页变化。图均为 PDF 或 PNG，不依赖网络。
+参考文献使用 biber + \texttt{gb7714-2015} 数字样式；若删去该样式，可改用 \texttt{style=numeric}。
+
+\section{数字复算}
+
+主要独立检查脚本在 \texttt{checks/verify\_numbers.py}。它只读 7A 的 \texttt{tables} 和 Phase 6 的 \texttt{runs}：
+\begin{verbatim}
+python checks/verify_numbers.py \
+  --p7a /path/to/phase7A_codex \
+  --phase6 /path/to/phase6 \
+  --out checks/derived_numbers.json
+\end{verbatim}
+本次运行实际得到：549 场、544 推荐、5 失败、521 联合达标、0 近稳态；544 行的雅可比/谱重算与 7A \texttt{classification.csv} 无差异；521 中有 502 classic 和 19 trace positive；第四阶段 120 行 = 60 个 theta \(\times\) 2 个 seed，56 行 = 28 个 theta；B2\(-\)B1 的三种口径和符号翻转 \(p\) 与 \texttt{contrasts.csv} 一致。完整 JSON 在 \texttt{checks/derived\_numbers.json}，阅读时优先看 \texttt{formal\_counts}、\texttt{classification\_recomputed}、\texttt{trace\_positive\_cases}、\texttt{phase4\_test120} 和 \texttt{B2\_minus\_B1\_primary} 四个键。
+
+新图由 \texttt{checks/make\_figures.py} 重绘：
+\begin{verbatim}
+python checks/make_figures.py \
+  --p7a /path/to/phase7A_codex \
+  --phase6 /path/to/phase6 \
+  --derived checks/derived_numbers.json \
+  --out figures
+\end{verbatim}
+它只读取 \texttt{jobs.csv}、\texttt{classification.csv}、\texttt{derived\_numbers.json} 和三个代表例的 \texttt{end.npz}；不会改写原数据。主图 \texttt{fig\_trace19\_dispersion.pdf}、\texttt{fig\_trace19\_patterns.pdf}、\texttt{fig\_bound\_check.pdf} 均来自该脚本；其余图从 7A 的 \texttt{figures/} 原样复制（图号、路径和说明在 7A \texttt{figures/README.md} 中）。
+
+\section{7A 审计原件的定位}
+
+\begin{table}[htbp]
+\centering
+\caption{本文关键数字与 7A/Phase 6 原件的对应（路径以项目根为起点）}
+\label{tab:source-map}
+\small
+\begin{tabular}{p{0.31\linewidth}p{0.59\linewidth}}
+\toprule
+数字或结论 & 原件/复算入口\\
+\midrule
+549 / 544 / 5 场 & \texttt{phase7A\_codex/tables/jobs.csv}；\texttt{jobs.csv} 的 \texttt{fail}、\texttt{theta} 列\\
+521 联合达标 & \texttt{jobs.csv} 的 \texttt{hit=1}；7A \texttt{14\_FINAL\_TECHNICAL\_REPORT.md}\\
+525 / 19 线性分类 & \texttt{classification.csv}；\texttt{checks/verify\_numbers.py} 重算 \texttt{trace}/\texttt{g}/classic\\
+19 例的 parameter/谱/终场 & \texttt{checks/derived\_numbers.json} 的 \texttt{trace\_positive\_cases}；\texttt{phase6/runs/<name>/<index>/end.npz}\\
+B2\(-\)B1 三口径 & \texttt{contrasts.csv} 的 \texttt{suite=primary,contrast=B2-B1}；\texttt{target\_pairs.csv} 的 15 个逐图差\\
+S3\(-\)S2 主检验 & \texttt{contrasts.csv} 的 \texttt{suite=strict,contrast=S3-S2}；45 对、15 图\\
+第四阶段 120 场 & \texttt{test120.csv} 的 \texttt{theta}/\texttt{seed}/\texttt{include}；\texttt{phase4/frozen\_test.json}；\texttt{P4} 报告\\
+56 场 / 28 组 & \texttt{test120.csv} 中 \texttt{include=True}；\texttt{theta} 去重数为 28\\
+六变量系数 & \texttt{phase4/model.json}；7A \texttt{03\_EMPIRICAL\_FORMULA.md}\\
+开发 183 / 分块 MAE & \texttt{development.csv}；7A \texttt{03\_EMPIRICAL\_FORMULA.md}\\
+高密度 H1--H5 & \texttt{tables/high.json}、\texttt{tables/density.csv}、\texttt{tables/sensitivity.csv}、\texttt{tables/evolution.csv}\\
+主图 15 幅 / 90 场 & \texttt{jobs.csv} 的 \texttt{suite=primary}；\texttt{tables/groups.csv}\\
+544 场皆非近稳态 & \texttt{jobs.csv} 的 \texttt{steady} 列（全部为 0）；\texttt{tables/audit.json}\\
+费用与请求 & \texttt{references/ledger.json}、\texttt{tables/api.csv}、\texttt{tables/audit.json}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{数据与实验参数清单}
+
+\begin{itemize}[leftmargin=2.2em,itemsep=0.15em]
+  \item 参数盒：\([0.02,0.4]\times[0.6,1.8]\times[8,65]\)；主实验 \(L=40,T=300,n=96,\Delta t=0.05,\eps=0.01\)。
+  \item 初始扰动：两分量各取 DCT 左上 \(b_w^2\) 个独立标准高斯系数，乘 \(n/b_w\)，加平衡；\(b_w=\operatorname{round}(16L/40)\)，种子固定；改变 \(L\) 时带宽取整变化。
+  \item 图像观测：256 正方形、双三次插值、Otsu 高值侧、8 连通、<12 像素过滤、触边镜像、圆度 0.55、偏心率 0.92；圆形度用 Crofton 周长；谱为去均值 2D FFT 径向归一化。
+  \item 损失：式~\eqref{eq:loss}，权重 \(3,1,1,1,1,1,1,2,1\) 除以 12，逐项截断至 1；平坦或 <2 斑记 1；告警不作推荐。
+  \item 主图联合条件：无告警、\(e_N\le.15\)、杂质 \(\le.10\)、损失 \(\le.15\)。数量任务：\(e_N\le.10\)、圆度 \(\ge.82\)、面积 CV \(\le.30\)、间距 CV \(\le.22\)、杂质 \(\le.10\)、损失 \(\le.15\)。
+  \item 留出：每个合法推荐 5 个新种子；风险 \(R=\bar L+.5 s_L\)（分母 5），失败记 1。留出不是重新选参。
+  \item 近稳态：终场半离散残差 \(<10^{-5}\) 且末五次每约 1 时间单位的单步变化率 \(<10^{-5}\)。全部 544 正式推荐在 \(T=300\) 不满足。
+\end{itemize}
+
+\section{已知限制与未交付内容}
+
+完整的多 GiB 浓度数组、全部工作台数据库和 API 凭据不在压缩包中；本次交付只包含论文源、图、核验 JSON 和派生表。如果需要逐场重算全历史，需要原项目中 \texttt{phase6/runs}、\texttt{phase4} 等目录以及原始 Python 环境（NumPy/SciPy/scikit-image 版本见上）。7A 的 \texttt{full\_check.py} 能在原项目根重放并只写 7A 目录；7B 的 \texttt{verify\_numbers.py} 是独立精简版，只检查本文用到的关键数字，不替代 7A 的全量检查。
+
+论文和审计报告的版本时间为 2026 年 12 月；本项目所有实验记录是 2026 年 12 月 22 日前的冻结材料。任何后续重跑、修改阈值或用不同种子重新选择都会产生新的样本，不能与本论文的 \(p\) 值和样本量混用。

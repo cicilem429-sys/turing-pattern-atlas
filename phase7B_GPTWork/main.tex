@@ -1,0 +1,142 @@
+% !TEX program = xelatex
+\documentclass[11pt,a4paper,UTF8,fontset=mac]{ctexrep}
+
+\usepackage{geometry}
+\geometry{left=2.35cm,right=2.35cm,top=2.45cm,bottom=2.45cm,headheight=15pt}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{graphicx}
+\usepackage{booktabs,longtable,array,multirow,threeparttable}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{siunitx}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{listings}
+\usepackage{algorithm,algpseudocode}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{footmisc}
+\usepackage[backend=biber,style=gb7714-2015,sorting=none]{biblatex}
+
+\addbibresource{references.bib}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=blue!55!black,urlcolor=blue!55!black,bookmarksnumbered=true,pdftitle={基于智能体的反应扩散斑图逆向设计研究——数学先验、参数反演与自主决策},pdfauthor={张语格},pdfsubject={《人工智能与数学》课程研究报告}}
+\definecolor{rulegray}{gray}{0.35}
+
+\graphicspath{{figures/}}
+\setmainfont{Times New Roman}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\linespread{1.32}
+\raggedbottom
+\setlength{\emergencystretch}{3.2em}
+\tolerance=1200
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+\ctexset{
+  chapter/name={第,章},
+  chapter/number=\arabic{chapter},
+  chapter/format=\centering\LARGE\bfseries,
+  chapter/beforeskip=0pt,
+  chapter/afterskip=24pt,
+  section/format=\large\bfseries\raggedright,
+  subsection/format=\normalsize\bfseries\raggedright,
+  subsubsection/format=\normalsize\bfseries\raggedright
+}
+\captionsetup{font=small,labelfont=bf,labelsep=quad}
+\captionsetup[table]{position=top}
+\captionsetup[figure]{position=bottom}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\heavyrulewidth}{0.9pt}
+\setlength{\lightrulewidth}{0.5pt}
+\setlength{\cmidrulewidth}{0.4pt}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{proposition}[theorem]{命题}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{assumption}[theorem]{假设}
+\newtheorem{remark}[theorem]{注}
+\newtheorem{example}[theorem]{例}
+\renewcommand{\proofname}{证明}
+\renewcommand{\qedsymbol}{$\square$}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\thetavec}{\bm{\theta}}
+\newcommand{\Phivec}{\bm{\Phi}}
+\newcommand{\bx}{\bm{x}}
+\newcommand{\by}{\bm{y}}
+
+\floatname{algorithm}{算法}
+\renewcommand{\algorithmicrequire}{\textbf{输入：}}
+\renewcommand{\algorithmicensure}{\textbf{输出：}}
+\algrenewcommand\algorithmicindent{1.2em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\small 基于智能体的反应扩散斑图逆向设计研究}
+\fancyfoot[C]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\small \thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+\newcommand{\coverinfo}[2]{\makebox[5.2cm][s]{#1}\quad #2}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+\input{chapters/cover}
+\hypersetup{pageanchor=true}
+
+\pagenumbering{Roman}
+\input{chapters/abstract}
+\input{chapters/abstract_en}
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{目录}
+\tableofcontents
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\input{chapters/ch01_intro}
+\input{chapters/ch02_theory}
+\input{chapters/ch03_inverse}
+\input{chapters/ch04_numerics}
+\input{chapters/ch05_agent}
+\input{chapters/ch06_prior}
+\input{chapters/ch07_iterations}
+\input{chapters/ch08_experiments}
+\input{chapters/ch09_discussion}
+\input{chapters/ch10_conclusion}
+
+\printbibliography[heading=bibintoc,title={参考文献}]
+
+\appendix
+\ctexset{chapter/name={附录,},chapter/number=\Alph{chapter}}
+\input{appendices/a_proofs}
+\input{appendices/b_algorithms}
+\input{appendices/c_reproduce}
+\input{appendices/d_dialogue}
+\input{appendices/e_supplementary}
+
+\end{document}

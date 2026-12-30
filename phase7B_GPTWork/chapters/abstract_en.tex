@@ -1,0 +1,22 @@
+\chapter*{Abstract}
+\phantomsection
+\addcontentsline{toc}{chapter}{Abstract}
+\markboth{Abstract}{Abstract}
+
+This report studies a finite-budget inverse problem for reaction--diffusion patterns: given a synthetic target of bright spots, can one find parameters of the two-dimensional Schnakenberg equation with Neumann boundary conditions such that the finite-time concentration field matches the target in spot count, geometry and radial spectrum? Using frozen records from six experimental stages, the report examines the value of classical Turing screening, a continuous-wavelength lower bound, an empirical count predictor, prior-guided search, language-model decision making, parameter identifiability and high-density numerical sensitivity. No formal experiment is rerun; all new calculations are independent recomputations, derivations or statistical reaggregations of existing records.
+
+Of the 549 completed formal fields, 544 contain a valid recommendation and 5 fail. A total of 521 recommendations pass the pre-registered joint criterion. Recomputing the Jacobian and the allowed spectrum of all 544 recommendations shows that 525 have a diffusion-free stable homogeneous equilibrium together with a positive eigenvalue on the allowed spectrum (502 of them joint-pass and 23 do not), whereas 19 joint-passing recommendations have a positive trace of the diffusion-free Jacobian and are therefore already linearly unstable without diffusion. These cases cannot be classified as classical diffusion-driven Turing instabilities. The report separates the two notions through the Jacobian, the dispersion relation and the finite-domain spectrum, and presents three representative cases with traces 0.0275, 0.1657 and 0.3847. The comparison is descriptive and does not infer a specific nonlinear formation mechanism.
+
+For the classical regime we prove that the unique continuous fastest-growing squared wavenumber is
+\[
+\mu_*=\frac{(d+1)s\sqrt{1+q}/\sqrt d-q-s^2}{d-1},
+\]
+and that the corresponding wavelength satisfies the strict lower bound
+\(\lambda_*>2\pi/\sqrt{\sqrt2-1}\approx9.763\). The bound concerns the linear dispersion relation only; it does not bound nonlinear spot diameters or the number of spots.
+
+Empirically, a 183-parameter development set yields a six-variable predictor for the spot count. On an independent fourth-stage test set of 120 fields generated from 60 parameter vectors and two fixed seeds, the 56 fields that satisfy the applicability conditions (28 parameter vectors) have mean absolute error 0.60912, compared with 1.13964 for the area baseline. This 120-field set is a fourth-stage test, not a new independent test generated in stage six. On the 15 independent main images, A2 and B2 each pass 45 of 45 fields, but the 90 fields use only 15 images and only 3 fields recover all three parameters within 10\%. The formal B2--B1 loss difference with failure penalties is \(-0.07277\) (Holm \(p=0.04919\)); after retaining only the 42 pairs where both methods submitted a recommendation it is \(-0.00980\), and after a post-hoc common re-selection of existing candidates it is \(-0.01097\). The strict same-resource S3--S2 difference is \(-0.00155\) (\(p=0.59070\)); no clear additional benefit of model scheduling is established.
+
+A fourth-stage example produces the same spot count and SSIM about 0.984 at two clearly different parameter vectors, supporting a numerical notion of weak identifiability but not a rigorous non-uniqueness theorem. In the high-density checks, an original 22-spot field becomes 20 spots after simultaneous refinement and time extension. Two 20-spot fields persist in seven discretisations but produce exactly 20 spots in none of 20 new initial conditions. We therefore distinguish finite-time count, discretisation sensitivity and robustness to initial conditions. Overall, the project delivers an executable agent, a set of checkable mathematical results and an auditable evidence chain, but it does not establish literature-level novelty, uniqueness of the inverse solution, a global optimum, a steady state, or a universal upper bound on the number of spots.
+
+\vspace{0.8em}
+\noindent\textbf{Keywords:} reaction--diffusion equations; Schnakenberg system; Turing instability; pattern inverse design; parameter identifiability; Bayesian optimisation; large language model agents

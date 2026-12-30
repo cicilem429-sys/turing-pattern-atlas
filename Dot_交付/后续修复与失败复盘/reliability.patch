@@ -1,0 +1,523 @@
+--- a/patternagent/agent.py
++++ b/patternagent/agent.py
+@@ -12,6 +12,12 @@
+ from .goals import Criteria, make_contract
+ from .media import dump
+ from .provider import APIError, DeepSeek, settings
++from .reliability import (
++    MAX_RECENT_DUPLICATES,
++    MAX_STAGNANT_ERRORS,
++    duplicate_feedback,
++    fingerprint,
++)
+ from .report import report
+ from .storage import BudgetError, Store, uid
+ from .tools import TOOLS, Toolkit
+@@ -273,13 +279,18 @@
+                         )
+                         >= 3
+                     ):
++                        fallback = None
++                        if panel is not None and hasattr(panel, "fallback"):
++                            fallback = panel.fallback(db, job)
++                            if fallback is not None:
++                                db.log(j, "program_fallback", fallback)
+                         try:
+                             rows = [] if panel is not None else audited(db, job)
+                         except (ValueError, OSError, KeyError):
+                             rows = []
+                         db.update(
+                             j,
+-                            state="partial" if rows else "insufficient",
++                            state="partial" if rows or fallback else "insufficient",
+                             answer="任务未完成，证据不足。"
+                             + (
+                                 "请查看核验记录。"
+@@ -290,6 +301,12 @@
+                                 "\n\n以下仅为已核对的单次计算，不支持正式结论。\n"
+                                 + table(rows)
+                                 if rows
++                                else ""
++                            )
++                            + (
++                                "\n\n程序保底，仅供参考（不是模型结论或正式达标）："
++                                + dump(fallback)
++                                if fallback
+                                 else ""
+                             ),
+                         )
+@@ -324,32 +341,86 @@
+                     f = c["function"]
+                     name = f["name"]
+                     db.update(j, progress=name)
++                    key = None
++                    duplicate = False
+                     try:
+                         args = json.loads(f["arguments"])
+                         if name not in allowed or not isinstance(args, dict):
+                             raise ValueError("工具或参数格式错误")
+                         if opts["variant"] == "plain" and args.get("prior"):
+                             raise ValueError("当前组禁用先验")
+-                        signature = dump(
+-                            [name, {k: v for k, v in args.items() if k != "reason"}]
+-                        )
+-                        recent.append(signature)
+-                        if recent[-8:].count(signature) > 3:
+-                            raise APIError("重复相同工具调用，已中断")
+-                        result = tools.run(name, args, c["id"])
+-                        if opts["variant"] == "plain":
+-                            result = without_prior(result)
+-                        errors = 0
++                        if panel is not None and getattr(panel, "strict", False):
++                            # Do not change the strict panel's one-action semantics.
++                            signature = dump(
++                                [name, {k: v for k, v in args.items() if k != "reason"}]
++                            )
++                            recent.append(signature)
++                            if recent[-8:].count(signature) > 3:
++                                raise APIError("重复相同工具调用，已中断")
++                        else:
++                            progress = None
++                            if panel is not None and hasattr(panel, "repeat_context"):
++                                progress = panel.repeat_context(name, args)
++                            elif name == "query_experiment_history":
++                                progress = len(db.experiments(job["sid"]))
++                            key = fingerprint(name, args, progress)
++                            previous = db.rows(
++                                "SELECT id FROM events WHERE job=? AND kind='feedback' "
++                                "AND json_extract(data,'$.guard_key')=? "
++                                "AND json_extract(data,'$.call')<>? LIMIT 1",
++                                j,
++                                key,
++                                c["id"],
++                            )
++                            duplicate = bool(previous)
++                        if duplicate:
++                            result = duplicate_feedback()
++                            errors += 1
++                        else:
++                            result = tools.run(name, args, c["id"])
++                            if opts["variant"] == "plain":
++                                result = without_prior(result)
++                            errors = 0
+                     except (ValueError, ArithmeticError, ValidationError) as e:
+                         result = {"error": str(e)[:600]}
+                         errors += 1
+-                    db.log(j, "feedback", dict(call=c["id"], tool=name, result=result))
++                    feedback = dict(call=c["id"], tool=name, result=result)
++                    if key is not None:
++                        feedback.update(guard_key=key, duplicate=duplicate)
++                    db.log(j, "feedback", feedback)
+                     msgs.append(
+                         dict(role="tool", tool_call_id=c["id"], content=dump(result))
+                     )
+                     db.update(j, messages=dump(msgs))
+-                    if errors >= 4:
+-                        raise APIError("连续四次工具失败，暂停检查")
++                    live_duplicates = (
++                        db.rows(
++                            "SELECT data FROM events WHERE job=? AND kind='feedback' "
++                            "ORDER BY id DESC LIMIT 8",
++                            j,
++                        )
++                        if duplicate
++                        else []
++                    )
++                    if errors >= MAX_STAGNANT_ERRORS or sum(
++                        x["data"].get("duplicate", False) for x in live_duplicates
++                    ) >= MAX_RECENT_DUPLICATES:
++                        msg = "工具重复或连续失败，已停止进一步计算。请检查已保存回执。"
++                        fallback = (
++                            panel.fallback(db, job)
++                            if panel is not None and hasattr(panel, "fallback")
++                            else None
++                        )
++                        if fallback is not None:
++                            db.log(j, "program_fallback", fallback)
++                            db.update(
++                                j,
++                                state="partial",
++                                answer=msg
++                                + "程序保底，仅供参考（不是正式达标）："
++                                + dump(fallback),
++                            )
++                            return
++                        raise APIError(msg)
+                 continue
+             if len(dump(msgs).encode()) > 1500000:
+                 raise APIError("会话过长，请分段研究")
+--- a/patternagent/tools.py
++++ b/patternagent/tools.py
+@@ -273,6 +273,35 @@
+                     all(lo <= cfg[k] <= h for k, (lo, h) in zip(P, g["bounds"])),
+                     "请在冻结的范围内选参",
+                 )
++            duplicate = next(
++                (
++                    e["data"]
++                    for e in self.db.rows(
++                        "SELECT data FROM events WHERE job=? AND kind='attempt'", self.j
++                    )
++                    if e["data"]["config"] == cfg
++                    and e["data"]["role"] == role
++                    and e["data"].get("parent") == parent
++                    and (e["data"]["call"], e["data"]["idx"]) != (call, idx)
++                ),
++                None,
++            )
++            if duplicate is not None:
++                match = next(
++                    (
++                        item["id"]
++                        for item in self.db.experiments(self.sid)
++                        if item["job"] == self.j
++                        and item["call_id"] == duplicate["call"]
++                        and item["idx"] == duplicate["idx"]
++                    ),
++                    None,
++                )
++                raise ValueError(
++                    "这组参数、种子和网格已经尝试，未重新求解。"
++                    + (f"请引用已有实验 {match}。" if match else "请查看原尝试记录。")
++                    + "如需独立试验，请给出新的实际条件。"
++                )
+             self.check()
+             if (
+                 self.limit
+@@ -306,6 +335,7 @@
+                     config=cfg,
+                     replay=repeats,
+                     role=role,
++                    parent=parent,
+                 ),
+             )
+             try:
+--- a/patternagent/verdict.py
++++ b/patternagent/verdict.py
+@@ -8,6 +8,7 @@
+ from .evidence import check, memory, review, stats, verify
+ from .formulas import check_theory_call, theory_text
+ from .goals import theta
++from .reliability import submission
+ 
+ 
+ class Strict(BaseModel):
+@@ -59,11 +60,9 @@
+ 
+ 
+ def decode(raw):
+-    raw = (raw or "").strip()
+-    if raw.startswith("\x60\x60\x60json") and raw.endswith("\x60\x60\x60"):
+-        raw = raw[7:-3]
++    obj = submission(raw)
+     try:
+-        return Conclusion.model_validate_json(raw)
++        return Conclusion.model_validate(obj)
+     except ValidationError as exc:
+         raise ValueError(
+             "仅允许规定的 JSON 字段，公式、自由结论、数值表和路径由程序生成。无候选时用 {}。错误字段 "
+--- /dev/null
++++ b/patternagent/reliability.py
+@@ -0,0 +1,69 @@
++"""Bounded tool retries and single-object public submissions for new sessions."""
++
++import json
++import re
++from collections.abc import Mapping
++
++MAX_SUBMISSION = 32_768
++MAX_STAGNANT_ERRORS = 4
++MAX_RECENT_DUPLICATES = 4
++
++
++def _keys(pairs):
++    result = {}
++    for key, value in pairs:
++        if key in result:
++            raise ValueError(f"JSON 有重复字段：{key}")
++        result[key] = value
++    return result
++
++
++def _constant(value):
++    raise ValueError(f"JSON 数值不能是 {value}")
++
++
++def submission(raw):
++    """Accept one unambiguous standalone or wrapped JSON object, not prose claims."""
++    if not isinstance(raw, str) or not raw.strip() or len(raw) > MAX_SUBMISSION:
++        raise ValueError("终答必须含一个简短 JSON 对象")
++    text = raw.strip()
++    decoder = json.JSONDecoder(object_pairs_hook=_keys, parse_constant=_constant)
++
++    # If the output starts with JSON, decode it directly. For wrapped output
++    # only accept an object at the start of a line (including a fenced block).
++    match = re.search(r"(?m)^[ \t]*\{", text)
++    if match is None:
++        raise ValueError("未找到唯一 JSON 对象。请单独提交该对象，不要另起候选")
++    start = text.index("{", match.start(), match.end())
++    try:
++        result, end = decoder.raw_decode(text, start)
++    except json.JSONDecodeError:
++        raise ValueError("JSON 语法错误，请提交键名加双引号的单个对象") from None
++    surrounding = text[:start] + text[end:]
++    if "{" in surrounding or "}" in surrounding:
++        raise ValueError("存在多个或歧义 JSON 对象；每轮只能提交一个")
++    if not isinstance(result, dict):  # defensive
++        raise ValueError("终答必须是 JSON 对象")
++    return result
++
++
++def fingerprint(name, args, progress=None):
++    return json.dumps(
++        [name, {key: value for key, value in args.items() if key != "reason"}, progress],
++        sort_keys=True,
++        separators=(",", ":"),
++        ensure_ascii=False,
++        allow_nan=False,
++    )
++
++
++def is_tool_error(result):
++    return isinstance(result, Mapping) and "error" in result
++
++
++def duplicate_feedback():
++    return {
++        "error": "相同工具和参数在当前数据进度已处理，此次没有重新求解。",
++        "action": "请使用已有回执，或改变真实参数、种子、范围或搜索方法；不要只改 reason。",
++        "code": "duplicate_no_progress",
++    }
+--- /dev/null
++++ b/tests/test_reliability.py
+@@ -0,0 +1,230 @@
++"""Offline protocol regressions for the five phase-six workflow failures."""
++
++import json
++import time
++
++import pytest
++from fastapi.testclient import TestClient
++
++from patternagent import Agent
++from patternagent.api import create_app
++from patternagent.reliability import submission
++from phase6 import trial as experiment
++
++
++class Offline:
++    def __init__(self, replies):
++        self.replies = iter(replies)
++        self.requests = []
++
++    def request(self, payload):
++        self.requests.append(json.loads(json.dumps(payload)))
++        item = next(self.replies)
++        response = dict(role="assistant", content=item if isinstance(item, str) else "")
++        if not isinstance(item, str):
++            name, args = item
++            response["tool_calls"] = [
++                dict(
++                    id=f"mock_{len(self.requests)}",
++                    type="function",
++                    function=dict(name=name, arguments=json.dumps(args)),
++                )
++            ]
++        return dict(
++            usage=dict(total_tokens=30, prompt_tokens=20, completion_tokens=10),
++            choices=[
++                dict(
++                    message=response,
++                    finish_reason="tool_calls" if response.get("tool_calls") else "stop",
++                )
++            ],
++        )
++
++
++def search(n, reason, method="local", **kw):
++    return "search", {"n": n, "method": method, "reason": reason, **kw}
++
++
++@pytest.fixture
++def panel_setup(tmp_path, monkeypatch):
++    calls = []
++    work = tmp_path / "trial"
++    work.mkdir()
++    monkeypatch.setattr(experiment, "R", work)
++
++    def mock_run(req):
++        path, theta, _, _, target_count = req
++        index = len(calls) + 1
++        calls.append(req)
++        return dict(
++            path=path, theta=list(theta), N=target_count, loss=index / 1000,
++            flag=index == 1, hit=index == 3, digest=f"offline:{index}",
++        )
++
++    def new(replies, cap=24):
++        a = Agent(tmp_path / "agent", Offline(replies))
++        t = experiment.Trial(
++            dict(name="test_B1", method="B1", img=None, k=10, cap=cap, rng=12, seed=42)
++        )
++        monkeypatch.setattr(t, "candidates", lambda *_: ([], None))
++        monkeypatch.setattr(
++            experiment,
++            "propose",
++            lambda _p, rows, method, *_: (
++                [0.1 + len(rows) * 0.001, 0.9, 10.0], {"method": method}
++            ),
++        )
++        monkeypatch.setattr(experiment, "run", mock_run)
++        t.db = a.db
++        t.sid = a.create_session()
++        t.j = a.db.start(
++            t.sid,
++            "10斑",
++            None,
++            dict(model="deepseek-flash", variant="math", cny=1, tokens=0, calls=0),
++            [dict(role="system", content=experiment.SYS), dict(role="user", content="10斑")],
++        )
++        return a, t, calls
++
++    return new
++
++
++@pytest.mark.parametrize(
++    "wrapped",
++    [
++        '核对后提交。\n{"index":3,"analysis":"数值已核对。"}',
++        '计算已经结束。\n' + "\x60\x60\x60json" + '\n{"index":3,"analysis":"数值已核对。"}\n' + "\x60\x60\x60",
++    ],
++)
++def test_local_batches_are_different_when_state_advances(panel_setup, wrapped):
++    replies = [search(4, "start", "space")]
++    replies.extend(search(5, f"adapt on feedback {i}") for i in range(4))
++    replies.append(wrapped)
++    a, t, calls = panel_setup(replies)
++    a.loop(a.db.job(t.j), panel=t)
++    assert a.db.job(t.j)["state"] == "verified"
++    assert t.lock == 3
++    assert len(calls) == 24
++    assert len({tuple(req[1]) for req in calls}) == 24
++    assert not [e for e in a.db.events(t.j) if e["kind"] == "program_fallback"]
++
++
++def test_flagged_index_gets_specific_hint_then_allows_correction(panel_setup):
++    a, t, calls = panel_setup(
++        [
++            search(5, "first"),
++            '{"index":1,"analysis":"wrong"}',
++            '{"index":3,"analysis":"corrected after tool feedback"}',
++        ]
++    )
++    a.loop(a.db.job(t.j), panel=t)
++    assert a.db.job(t.j)["state"] == "verified" and t.lock == 3
++    assert len(calls) == 5
++    hint = a.provider.requests[-1]["messages"][-1]["content"]
++    assert "第 1 点有离散告警" in hint and '"index": 3' in hint
++
++
++def test_flagged_pick_never_becomes_verified_fallback(panel_setup):
++    a, t, calls = panel_setup(
++        [search(5, "first"), *['{"index":1,"analysis":"wrong"}'] * 3]
++    )
++    a.loop(a.db.job(t.j), panel=t)
++    assert a.db.job(t.j)["state"] == "partial" and t.lock is None
++    assert len(calls) == 5
++    rec = next(e["data"] for e in a.db.events(t.j) if e["kind"] == "program_fallback")
++    assert rec["index"] == 3 and rec["joint_hit"] is True and rec["formal"] is False
++
++
++def test_no_joint_hit_is_labeled_not_a_pass(panel_setup):
++    a, t, calls = panel_setup(
++        [search(2, "first"), *['{"index":1,"analysis":"wrong"}'] * 3], cap=2
++    )
++    a.loop(a.db.job(t.j), panel=t)
++    assert a.db.job(t.j)["state"] == "partial" and t.lock is None
++    rec = next(e["data"] for e in a.db.events(t.j) if e["kind"] == "program_fallback")
++    assert rec["index"] == 2 and rec["joint_hit"] is False and rec["formal"] is False
++    assert len(calls) == 2
++
++
++def test_direct_duplicates_stop_without_extra_pde(panel_setup):
++    args = {"points": [[0.14, 0.92, 21.0], [0.14, 0.92, 21.0]]}
++    a, t, calls = panel_setup([search(2, str(i), **args) for i in range(5)])
++    with pytest.raises(experiment.APIError, match="重复"):
++        a.loop(a.db.job(t.j), panel=t)
++    assert len(calls) == 1
++    # #1 deliberately has a flag in mock_run, so no fallback is admissible.
++    assert not [e for e in a.db.events(t.j) if e["kind"] == "program_fallback"]
++
++
++def test_workbench_chat_no_network_or_duplicate_solve(tmp_path):
++    args = dict(a=0.1, b=0.9, d=10, n=32, T=2, seed=22, reason="first")
++    p = Offline(
++        [
++            ("solve_pde", args),
++            ("solve_pde", dict(args, reason="same computation")),
++            '只提交下面的对象。\n{}',
++        ]
++    )
++    a = Agent(tmp_path, p)
++    c = TestClient(create_app(a))
++    assert c.get("/").status_code == 200
++    job = c.post(
++        "/api/chat", data={"message": "数值模拟 Schnakenberg 方程"}
++    ).json()["id"]
++    for _ in range(300):
++        result = c.get(f"/api/tasks/{job}").json()
++        if result["state"] not in ("running", "pausing", "stopping"):
++            break
++        time.sleep(0.01)
++    assert result["state"] == "verified", result
++    events = c.get(f"/api/tasks/{job}/events").json()
++    assert sum(e["kind"] == "attempt" and e["data"]["role"] == "search" for e in events) == 1
++    assert any(e["kind"] == "feedback" and e["data"].get("duplicate") for e in events)
++    assert len(p.requests) == 3
++
++
++def test_independent_seed_remains_allowed_and_changed_args_do_not_hide_duplicate(tmp_path):
++    args = dict(a=0.1, b=0.9, d=10, n=32, T=2, seed=22, reason="first")
++    p = Offline(
++        [
++            ("solve_pde", args),
++            ("solve_pde", dict(args, seed=23)),
++            ("solve_pde", dict(args, use_image=False, reason="normalized duplicate")),
++            "{}",
++        ]
++    )
++    a = Agent(tmp_path, p)
++    j = a.send("请做数值模拟")
++    events = a.db.events(j["id"])
++    assert sum(e["kind"] == "attempt" and e["data"]["role"] == "search" for e in events) == 2
++    assert any(e["kind"] == "feedback" and "已经尝试" in str(e["data"]["result"]) for e in events)
++
++
++@pytest.mark.parametrize(
++    "bad",
++    [
++        '{"index":1,"index":3,"analysis":"conflict"}',
++        '{"index":1,"analysis":"A"}\n{"index":3,"analysis":"B"}',
++        '{"index":NaN,"analysis":"fake"}',
++        '模型说推荐第3点，但没有提交对象。',
++    ],
++)
++def test_json_rejects_ambiguous_or_nonfinite(bad):
++    with pytest.raises(ValueError):
++        submission(bad)
++
++
++def test_strict_schedule_does_not_allow_early_summary_or_fallback(tmp_path, monkeypatch):
++    monkeypatch.setattr(experiment, "R", tmp_path)
++    t = experiment.Trial(
++        dict(name="test_S3", method="S3", img=None, k=10, cap=12, rng=12, seed=42)
++    )
++    assert set(t.registry) == {"act"}
++    with pytest.raises(ValueError, match="尚有预算"):
++        t.judge(None, None, "{}", {})
++    assert t.fallback(None, None) is None
++    t.rows = [
++        dict(i=i, flag=i == 1, hit=i == 2, loss=0.01 * i)
++        for i in range(1, 13)
++    ]
++    assert t.judge(None, None, "summary", {})[2]["index"] == 2

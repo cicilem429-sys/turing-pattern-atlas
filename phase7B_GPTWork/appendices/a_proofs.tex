@@ -1,0 +1,195 @@
+\chapter{关键证明与代数补充}\label{app:proofs}
+
+本附录补充第~\ref{ch:theory}章中省略的代数步骤。正文中的定理、命题与证明已经自洽；这里只把“直接展开”“类似可得”一类句子写开，便于逐式核对。各结论的假设、数值旁证和适用边界均以正文为准。
+
+\section{平衡态与雅可比矩阵}
+
+由两个方程右端为零，相加得 \(a+b-u=0\)，故 \(u_*=a+b=:s\)。由第二式得 \(v_*=b/s^2\)，代回第一式：
+\[
+  a-s+s^2\frac b{s^2}=a-s+b=a+b-s=0.
+\]
+唯一性是因为两个方程都是 \(u,v\) 的代数关系：\(u\) 被唯一确定为 \(s\)，\(v\) 被唯一确定为 \(b/s^2\)。平衡处 \(2u_*v_*=2b/s=1+q\)，故
+\[
+  J_*=
+  \begin{pmatrix}
+    -1+2u_*v_* & u_*^2\\
+    -2u_*v_* & -u_*^2
+  \end{pmatrix}
+  =
+  \begin{pmatrix}
+    q & s^2\\
+    -(1+q) & -s^2
+  \end{pmatrix}.
+\]
+迹为 \(q-s^2\)，行列式为 \((-(1+q))s^2-q(-s^2)=s^2\)。特征多项式为
+\[
+  \lambda^2-(q-s^2)\lambda+s^2=0.
+\]
+若判别式非负，根同号（积为 \(s^2>0\)），和为 \(q-s^2\)，因此都为负当且仅当 \(q<s^2\)；若判别式为负，共轭复根的实部都是 \((q-s^2)/2\)。这给出定理~\ref{thm:ode}。
+
+\section{连续色散关系与带的等价条件}
+
+对模态 \(e^{\rho t}\phi_{ij}\)，方程~\eqref{eq:linearized}给
+\[
+  \rho z=(J_*-\mu D)z.
+\]
+因此 \(J_*-\mu D\) 的特征多项式为
+\[
+  \rho^2-T(\mu)\rho+H(\mu)=0,
+\]
+其中 \(T(\mu)=q-s^2-(1+d)\mu\)、\(H(\mu)=s^2-B\mu+d\mu^2\)、\(B=dq-s^2\)。在 \(q<s^2\) 时 \(T(\mu)<0\) 对所有 \(\mu\ge0\) 成立。若 \(H<0\)，两个根异号，较大者正；若 \(H\ge0\)，根和为负、积非负，若为实根则两者非正，若为复根则实部为 \(T/2<0\)。因此
+\[
+  \max\Re\rho_\pm(\mu)>0 \quad\Longleftrightarrow\quad H(\mu)<0.
+\]
+二次函数 \(H(\mu)=d\mu^2-B\mu+s^2\) 的顶点在 \(\mu=B/(2d)\)。\(H(0)=s^2>0\)，故存在正 \(\mu\) 使 \(H<0\) 当且仅当 \(B>0\) 且
+\[
+  H\!\left(\frac{B}{2d}\right)
+  =s^2-\frac{B^2}{4d}<0
+  \quad\Longleftrightarrow\quad
+  B>2s\sqrt d .
+\]
+此时两根
+\[
+  \mu_\pm=\frac{B\pm\sqrt{B^2-4ds^2}}{2d}
+\]
+满足 \(0<\mu_-<\mu_+\)，且 \(H<0\) 恰在开区间。证明完结。
+
+\section{最快峰的微分}
+
+在带内 \(H<0\)，判别式 \(\Delta=T^2-4H>0\)。令 \(z=q+s^2+(d-1)\mu\)。直接展开
+\[
+\begin{aligned}
+\Delta
+  &=\bigl[q-s^2-(1+d)\mu\bigr]^2
+    -4\bigl[s^2-(dq-s^2)\mu+d\mu^2\bigr]\\
+  &=\bigl[q+s^2+(d-1)\mu\bigr]^2-4s^2(1+q)\\
+  &=z^2-4s^2r^2,
+\end{aligned}
+\]
+其中 \(r=\sqrt{1+q}\)。因此
+\[
+  \sigma(\mu)=\frac12\left[T(\mu)+\sqrt{\Delta(\mu)}\right],
+\]
+\[
+  2\sigma'(\mu)=-(1+d)+\frac{z(d-1)}{\sqrt{\Delta(\mu)}},
+  \qquad
+  2\sigma''(\mu)=
+  (d-1)\left[\frac{z'}{\sqrt\Delta}-\frac{z\Delta'}{2\Delta^{3/2}}\right].
+\]
+由 \(z'=d-1\)、\(\Delta'=2z(d-1)\)，
+\[
+  2\sigma''(\mu)
+  =(d-1)^2\left[\frac1{\sqrt\Delta}-\frac{z^2}{\Delta^{3/2}}\right]
+  =(d-1)^2\frac{\Delta-z^2}{\Delta^{3/2}}
+  =-\frac{4s^2r^2(d-1)^2}{\Delta^{3/2}}<0.
+\]
+于是 \(\sigma\) 在开带内严格凹。带内 \(\sigma>0\)，带两端点处 \(\sigma=0\)（在 \(H=0\) 时根为 \(0\) 和 \(T<0\)），所以存在唯一正峰。令 \(\sigma'=0\)：
+\[
+  (d-1)z=(1+d)\sqrt{\Delta}.
+\]
+两边均正，平方：
+\[
+  (d-1)^2z^2=(1+d)^2(z^2-4s^2r^2).
+\]
+整理得
+\[
+  \left[(1+d)^2-(d-1)^2\right]z^2=4(1+d)^2s^2r^2,
+  \qquad 4d z^2=4(1+d)^2s^2r^2,
+\]
+所以 \(z=(1+d)sr/\sqrt d\)（取正根）。解出
+\[
+  \mu_*=\frac{(1+d)sr/\sqrt d-q-s^2}{d-1}.
+\]
+这与正文式~\eqref{eq:mustar}一致。
+
+\section{\(0<\mu_*<r-1\) 的完整论证}
+
+设 \(x=s/\sqrt d\)。由 \(B>2s\sqrt d\)：
+\[
+  dq-s^2>2s\sqrt d
+  \Longleftrightarrow q>x^2+2x
+  \Longleftrightarrow (x+1)^2<1+q=r^2,
+\]
+故 \(x<r-1\)。由 \(q<s^2=dx^2\) 得 \(x>\sqrt{q/d}\)。记 \(x_0=\sqrt{q/d}\)，则 \(0<x_0<x<r-1\)。
+
+定义
+\[
+  F(x)=(d+1)rx-q-dx^2.
+\]
+代入式~\eqref{eq:mustar}的 \((d-1)\mu_*=(d+1)rx-q-dx^2=F(x)\)。函数 \(F\) 严格凹（\(F''=-2d<0\)），并且
+\[
+  F(x_0)=(d+1)r\frac{\sqrt q}{\sqrt d}-q-d\frac qd
+  =\frac{d+1}{\sqrt d}r\sqrt q-2q.
+\]
+令 \(y=\sqrt q>0\)。则 \(r=\sqrt{1+y^2}>y\)，且 \((d+1)/\sqrt d\ge2\)，所以
+\[
+  F(x_0)>2y\cdot y-2y^2=0.
+\]
+另外
+\[
+\begin{aligned}
+  F(r-1)
+  &=(d+1)r(r-1)-q-d(r-1)^2\\
+  &=(d+1)(r^2-r)-(r^2-1)-d(r^2-2r+1)\\
+  &=d r^2+r^2-(d+1)r-r^2+1-d r^2+2dr-d\\
+  &=(d-1)r-(d-1)=(d-1)(r-1)>0.
+\end{aligned}
+\]
+\(F\) 在 \(x_0\) 和 \(r-1\) 两个端点均为正，且严格凹，因此在两点之间的 \(x\) 有 \(F(x)>0\)，即 \(\mu_*>0\)。
+
+对于上界，直接展开
+\[
+\begin{aligned}
+  (d-1)(r-1-\mu_*)
+  &=(d-1)(r-1)-F(x)\\
+  &=d(r-1)-(r-1)-(d+1)rx+q+dx^2\\
+  &=d(r-1)+r(r-1)-(d+1)rx+dx^2\\
+  &=(r-1-x)\bigl[d(1-x)+r\bigr].
+\end{aligned}
+\]
+两边除以 \(d-1>0\)；因 \(x<r-1<1\)（\(r<1+\sqrt2-1=\sqrt2\) 且 \(r-1<\sqrt2-1<1\)），两个因子
+\(r-1-x>0\)、\(d(1-x)+r>0\)，所以 \(\mu_*<r-1\)。由 \(q<1\) 得 \(r<\sqrt2\)，故
+\[
+  \mu_*<r-1<\sqrt2-1,
+\]
+从而
+\[
+  \lambda_*=\frac{2\pi}{\sqrt{\mu_*}}
+  >\frac{2\pi}{\sqrt{\sqrt2-1}}\approx 9.762649804.
+\]
+
+\section{界的锐性与不可取等}
+
+上面的不等式是严格的：\(q<1\Rightarrow r<\sqrt2\)，且 \(x<r-1\Rightarrow \mu_*<r-1\)，所以等号不可能在所有参数均为正时达到。
+
+为说明它在全正参数类上的下确界正好是 \(2\pi/\sqrt{\sqrt2-1}\)，取 \(d=16\)，令 \(\eta\to0^+\)，设
+\[
+  q=1-\eta,\qquad r=\sqrt{1+q},\qquad
+  x=r-1-\eta,\qquad s=\sqrt d\,x=4x,
+\]
+并按
+\[
+  a=\frac{s(1-q)}2=\frac{s\eta}{2},\qquad
+  b=\frac{s(1+q)}2
+\]
+取参数。对充分小的 \(\eta>0\)：\(a,b>0\)；\(q<s^2=16x^2\to16(\sqrt2-1)^2\approx2.745>1\)；\(x<r-1\) 保证 \(B>2s\sqrt d\)；\(x>\sqrt{q/d}\) 也成立（因为 \(x\to\sqrt2-1\approx0.414>\sqrt{1/16}=0.25\)）。此时
+\[
+  \mu_*\to r-1\to\sqrt2-1,
+  \qquad
+  \lambda_*\to\frac{2\pi}{\sqrt{\sqrt2-1}}.
+\]
+故下界是锐的，但由于 \(q<1\) 不能取等號。
+
+\section{数值核对}
+
+除了解析证明，本文做了两组数值核对（代码见交付目录 \texttt{checks/verify\_numbers.py} 与 \texttt{checks/make\_figures.py}）：
+\begin{itemize}[leftmargin=2.2em,itemsep=0.15em]
+  \item 对 544 份正式推荐逐一用 \(\theta\) 重算 \(J_*\)、\(\tr J_*\)、\(\det J_*\) 和 \(i,j=0,\ldots,15\) 的允许谱，与 Phase 7A 的 \texttt{classification.csv} 比对，544 行无差异。
+  \item 在 \(s\in[0.05,4]\)、\(q\in(0,1)\)、\(d\in[1.01,80]\) 的随机参数中，筛选出 13,777 个满足 \(q<s^2\) 与 \(B>2s\sqrt d\) 的点；全部满足 \(0<\mu_*<r-1<\sqrt2-1\)。对因子恒等式~\eqref{eq:factor-identity}的最大绝对残差为 \(3.55\times10^{-15}\)。Phase 7A 另外报告了 1,549 个失稳样本的数值旁证；两组检查一致。
+\end{itemize}
+这些是数值旁证，不是证明。它们的价值在于检查“代数符号的方向、分母 \(d-1\) 和条件 \(q<s^2\)”是否在实现中被写对。
+
+\section{为什么不能把该界用于离散允许波长和非线性斑数}
+
+对固定 \(L=40\)，允许谱的相邻值间隔数量级为 \(O(L^{-2})\)；\(\mu_*\) 通常不等于某个
+\(\pi^2(i^2+j^2)/1600\)。第~\ref{sec:fastest}节的三例 \(\mu_*=0.19955,0.18901,0.25599\) 都不是允许值；终场 DCT 主模分别在 \(\mu=0.25291,0.32076,0.32693\)。若把“连续最快波长的下界”换成“离散允许谱上的最大增长率对应的波长”，就需要枚举 \(\mu_{ij}\)；若换成“终场斑点的平均直径或间距”，还需要非线性演化的信息。本文没有证明任何“斑数上界”或“斑径下界”；\(2\pi/\sqrt{\sqrt2-1}\) 只能作为线性色散尺度的一个严格下界。

@@ -1,0 +1,81 @@
+\chapter{真实交互记录摘录}\label{app:dialogue}
+
+本附录只摘录与论文结论直接相关的原始记录；完整 JSON、请求/响应和工具回执见 7A 的 \texttt{verified\_dialogues/} 与 Phase 6 的 \texttt{runs/}。原话保留，包括错误；纠正写在原话之后，不修改原文件。
+
+\section{主图 im04 的一次反演（\texttt{primary\_04\_1\_B2}）}
+
+目标特征为 11 斑、平均面积 48.461914、最近邻 14.834544、面积 CV 0.053865、间距 CV 0.030182、圆度 0.997562、前景比例 0.205063。模型的首批 5 点使用预测池，实际计数为 12、9、12、12、13；随后它请求 GP-EI，再围绕已有的 11 斑点局部搜索。关键原始表如下（只列决策与计数，完整损失见 JSON）：
+
+\begin{center}
+\small
+\begin{tabular}{clrrr}
+\toprule
+序号 & 调用 & 斑数 & 损失 & 联合\\
+\midrule
+1--5 & 首批 \texttt{pred} & 12,9,12,12,13 & .06411, .08156, .07138, .07941, .08663 & 3/5\\
+6 & \texttt{bayes} & 11 & .0096505 & 是\\
+10 & \texttt{bayes} & 11 & .0093789 & 是\\
+16 & \texttt{local} & 11 & .0058771 & 是\\
+18 & \texttt{local} & 11 & .0028599 & 否（告警）\\
+22 & \texttt{local} & 11 & .0028775 & 是\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+模型最后的提交原文（节录）：
+\begin{quote}\small
+``i22 实测数量 11（误差 0\%）、杂质 0、损失 0.002878，满足全部联合要求；……i18 损失更低但 flag=true 不可选。……局限是损失未为零，且结果依赖固定扰动编号 6200004 与当前网格分辨率。''
+\end{quote}
+独立复核（原种子 6200004）重测 11 斑，终场残差 \(0.0002389\)；五个留出种子 6700410--6700414 的计数为 \(10,10,9,9,10\)，联合通过 \(3/5\)。与真实参数相比（详见 7A 原表），最大相对偏差为 \(13.68\%\)，超过 \(10\%\) 门限。此例说明“模型确实根据反馈选了局部动作并提交了合格点”，也说明“合格点不等于参数恢复、布局复原或换初值稳定”。
+
+\section{严格调度场 \texttt{strict\_04\_1\_S3} 的 12 步}
+
+该场的目标为 11 斑，后八步由语言模型选择动作。表~\ref{tab:strictseries}列出每一步的实际动作、计数、损失、告警和联合结果。
+
+\begin{table}[htbp]
+\centering
+\caption{\texttt{strict\_04\_1\_S3} 的实际 12 步（数据来自 \texttt{final.json} 的 rows）}
+\label{tab:strictseries}
+\begin{tabular}{clrrcc}
+\toprule
+步 & 动作 & 斑数 & 损失 & 告警 & 联合\\
+\midrule
+1 & pred & 12 & .06411 & 否 & 是\\
+2 & space & 13 & .08917 & 否 & 否\\
+3 & space & 13 & .13051 & 否 & 否\\
+4 & space & 9 & .07795 & 否 & 否\\
+5 & pred & 13 & .08663 & 否 & 否\\
+6 & local & 13 & .08886 & 否 & 否\\
+7 & pred & 12 & .07527 & 否 & 是\\
+8 & local & 13 & .08523 & 否 & 否\\
+9 & bayes & 13 & .09083 & 否 & 否\\
+10 & pred & 10 & .06290 & 否 & 是\\
+11 & local & 10 & .06145 & 是 & 否\\
+12 & space & 12 & .08851 & 否 & 是\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+模型在第 5 点得到 13 斑后，将 \texttt{pred} 改为 \texttt{local}；第 6 点仍为 13 斑后，又转回 \texttt{pred}；第 10 点由公共规则终选（10 斑、损失 .06290）并成为最终推荐。独立留出计数为 \(12,11,11,9,11\)，联合 \(4/5\)，风险 .07070。这与第~\ref{ch:agent}章的叙述一致。同一段 \texttt{reason} 中有把目标误写成 12 的文字，但正式评价始终使用冻结目标 11；这说明“动作与回执”和“自然语言理由”要分开核对。
+
+\section{高密度机制的原话、错误与纠正}
+
+在机制追问的第一次提交中，模型把第 10 点描述为“达成 20 斑”。原文（节录）为：
+\begin{quote}\small
+``……历史小 a、中 b、低 d 内空间填充点得到 15、16、17、19 斑，i10(0.0366,1.477,25.17) 达成 20 斑且 flag=false、loss=0.0473，成为当前最优候选；……''
+\end{quote}
+独立读回的 \texttt{inspect} 回执显示第 10 点实际 \(N=19\)，损失 \(0.047307\)，\texttt{hit=true}。模型在随后的追问中改为：
+\begin{quote}\small
+``必须修正：上轮将 i10 写成‘达成 20 斑’有误，inspect 回执显示 i10 的 N=19（nn≈10.09、area≈34.05、loss≈0.0473）：它只是近似达标的最优候选，不是精确 20 斑；hit=true 不能覆盖 N=19 的事实。……''
+\end{quote}
+但同一次纠正仍然把五组旧点概括成“均未在 1200 近稳态”；独立复核显示 H1 在 \(T=1200\) 为 18 斑且已经过近稳态判据。这个“第二次概括仍然错”的事实同样保留在记录中。它说明追问可以发现第一次错误，却不能保证模型的下一次总结正确；最后仍要以 \texttt{inspect} 和 \texttt{high.json} 的原始数据为准。
+
+\section{三个可复核的原始文件}
+
+\begin{itemize}[leftmargin=2.2em,itemsep=0.2em]
+  \item \texttt{phase7A\_codex/verified\_dialogues/primary\_04\_1\_B2.md}：主图 im04 的公开决策、实测反馈与模型提交原文。
+  \item \texttt{phase7A\_codex/verified\_dialogues/hypothesis.md}、\texttt{review.json}：高密度机制的原话、追问及纠正。
+  \item \texttt{phase6/runs/strict\_04\_1\_S3/final.json}：严格调度的 12 步实际动作和数值。
+\end{itemize}
+
+本附录中的数值均由对应 JSON 读取；删节不改变数字和动作，完整请求/响应可用 7A 的 \texttt{SHA256SUMS} 对照。

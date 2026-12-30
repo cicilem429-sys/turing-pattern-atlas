@@ -1,0 +1,15 @@
+.mpl/
+**/.preview.png
+db/
+**/*.npz
+**/*.gif
+private/*/
+runs/*/[0-9]*/
+pilot/runs/*/[0-9]*/
+replay/
+gridcheck/
+half/
+hold/
+STOP
+!formal.log
+!targets.log

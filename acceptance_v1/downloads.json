@@ -1,0 +1,32 @@
+{
+  "1cb927bb5d10430e/report.md": {
+    "code": 200,
+    "bytes": 20157,
+    "identical": true
+  },
+  "1cb927bb5d10430e/audit.json": {
+    "code": 200,
+    "bytes": 140608,
+    "identical": true
+  },
+  "c69dc0708e1a44b9/fields.npz": {
+    "code": 200,
+    "bytes": 2534075,
+    "identical": true
+  },
+  "c69dc0708e1a44b9/pattern.png": {
+    "code": 200,
+    "bytes": 108121,
+    "identical": true
+  },
+  "c69dc0708e1a44b9/result.json": {
+    "code": 200,
+    "bytes": 3534,
+    "identical": true
+  },
+  "c69dc0708e1a44b9/evolution.gif": {
+    "code": 200,
+    "bytes": 3848537,
+    "identical": true
+  }
+}

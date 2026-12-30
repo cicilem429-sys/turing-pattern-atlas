@@ -1,0 +1,43 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+results/*
+!results/.gitkeep
+*.sqlite*
+*.log
+# V2 large solver artifacts remain in the local evidence directory.
+acceptance_v2/**/*.npz
+acceptance_v2/paired/**/evolution.gif
+
+# Phase 3. Keep raw fields, per-run media and database locally.
+phase3/.mpl/
+phase3/**/*.npz
+phase3/**/*.gif
+phase3/**/pattern.png
+phase3/data/*.png
+phase3/data/*/result.json
+phase3/data/*/report.md
+phase3/repairs/*/result.json
+phase3/contrast/*/*/result.json
+phase3/supplement/*/result.json
+phase3/checks/install.txt
+phase3/checks/initial_failure.txt
+# Phase 4 original arrays, images and pointwise sidecars are retained locally.
+phase4/.mpl/
+phase4/**/*.npz
+phase4/**/*.gif
+phase4/**/*.png
+!phase4/figures/*.png
+!phase4/blind/*.png
+phase4/**/m.json
+phase4/**/meta.json
+phase4/**/result.json
+phase4/db/
+phase4/archive/patternagent/web/

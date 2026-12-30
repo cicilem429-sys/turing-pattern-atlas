@@ -1,0 +1,17 @@
+{
+  "i": 13,
+  "N": 9,
+  "loss": 0.02289437073268234,
+  "ssim": 0.7319594471446991,
+  "theta": [
+    0.31614997075690965,
+    0.7191474130691988,
+    42.2888759519759
+  ],
+  "seed": 6200000,
+  "path": "runs/primary_00_2_A1/13",
+  "digest": "fe314882bd7ab0a973a7dcc58408ac1ae153ccd088bc3e88e1264a794b978f20",
+  "source": "primary_00_2_A1",
+  "scope": "separate_archived_method_not_a_B1_recovery",
+  "original_B1_state": "failed"
+}

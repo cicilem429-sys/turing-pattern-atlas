@@ -1,0 +1,10 @@
+14 1.120618665998336
+pilotS3 completed 4 9.32 {'calls': 3, 'tokens': 5744, 'cny': 0.00855312, 'pending': 0}
+pilotS2 completed 8 10.86 {}
+pilotA0 completed 8 13.2 {}
+pilotS1 completed 8 13.16 {}
+pilotA1 completed 8 13.32 {}
+pilotA2 completed 8 13.34 {}
+pilotB2 completed 8 15.36 {'calls': 5, 'tokens': 18642, 'cny': 0.01595088, 'pending': 0}
+pilotB0 completed 8 17.02 {'calls': 4, 'tokens': 6677, 'cny': 0.00822272, 'pending': 0}
+pilotB1 completed 8 17.45 {'calls': 5, 'tokens': 10875, 'cny': 0.01065496, 'pending': 0}

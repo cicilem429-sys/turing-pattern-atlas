@@ -1,0 +1,21 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______________________ test_replay_v1_without_execution _______________________
+
+tmp_path = PosixPath('/private/var/folders/hc/mm_5xjks2zsf87ssbxd3wj5m0000gn/T/pytest-of-zhangyuge/pytest-28/test_replay_v1_without_executi0')
+
+    def test_replay_v1_without_execution(tmp_path):
+        case=json.loads((Path(__file__).parent/'fixtures/v1_false.json').read_text())
+        p=Replay(case['answer'])
+        a=Agent(tmp_path,p)
+        j=a.send(case['question'])
+>       assert j['state']=='insufficient'
+E       AssertionError: assert 'done' == 'insufficient'
+E         
+E         - insufficient
+E         + done
+
+tests/test_trust.py:20: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_trust.py::test_replay_v1_without_execution - AssertionError...
+1 failed in 0.40s

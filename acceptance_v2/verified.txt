@@ -1,0 +1,5 @@
+{'calls': 52, 'tokens': 838809, 'cny': 0.5546176, 'tools': 55, 'pde': 226, 'flagged': 64, 'steady': 5}
+{'calls': 7, 'tokens': 62514, 'cny': 0.05921776000000001, 'tools': 8, 'pde': 10, 'flagged': 0, 'steady': 0}
+{'calls': 59, 'tokens': 901323, 'cny': 0.61383536, 'tools': 63, 'pde': 236, 'flagged': 64, 'steady': 5}
+Counter({'deepseek-flash': 59})
+Counter({'search': 107, 'refine': 51, 'validation': 39, 'holdout': 19, 'grid': 10, 'time': 10})

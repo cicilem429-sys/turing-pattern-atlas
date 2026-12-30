@@ -1,0 +1,122 @@
+ACCEPTANCE_REPORT_V1.md 22097 08ec32b55c21f65b001034c5c25524e8dc5a4777dcb7925f4b94518d8445395d
+ACCEPTANCE_REPORT_V2.md 9812 77443e429c86483ef2e593a3f5132a9530ff77995879103dcd15f129b3daf373
+PHASE3_RESEARCH_REPORT.md 17156 c5de354bce3d891f17bafffd1a6a80a766dc51e2d23b862270549626766b4bd7
+PHASE4_RESEARCH_REPORT.md 17268 ec657a045ba57f2d7aef3a994e86c615c912c3d5134789f35c6167cf5e0138a2
+phase5/PHASE5_RESEARCH_REPORT.md 18565 b1210d79a3174079a832c2236de05ac73548df5d4850c112ace3a7322258622f
+phase5/PHASE5_PROTOCOL.md 3653 54fdcae8d06dae878c1d3cd8f01de7258f6e89d256c13c9879d9968942cf48d7
+phase4/model.json 648 112ab548b91894f93016f80ac3e0a7be6d40ae7bf9429a034c105fee42b27803
+MATH_MODEL.md 4225 607f4d955bb0ab5bb9781464d5d9809a5a5ddc2c45c89874b5f7b957593b13c8
+patternagent/formulas.py 2831 af42039fab9d23da5d917f5d1a99c55781a8c949149ee80bcc551183330d4e20
+patternagent/media.py 1419 cfd1fdca3f1e8dfc1d281d91289f358a7a200dea3b39b08ac2583e2ff682f47f
+patternagent/solver.py 4839 0e70e58cec073339afb5b51e8b135a4c5d8fe868818034a2063060b786ee4820
+patternagent/provider.py 2374 b97c3dd0a4372eab7308f83c7d864793a234cf2d1c4c2aece9f53410598d1265
+patternagent/goals.py 10160 699cc1cd4c7429644efa1e1b4ec461c50de00501cc4d2538c148634ee1acc03b
+patternagent/tools.py 17758 8851dd966eb38bfabda9ea0b9830b107c72c9b976f4804fcbea0106de18568cc
+patternagent/__init__.py 84 ad2cf94127491c9a26e28442c41a5457433c210778f0dd87e1291409343bf252
+patternagent/features.py 5124 e17500e2734747506c48aca008b4b54ad21d2018ef0ebf115dcc9a325b96102d
+patternagent/api.py 4038 82de3cb8a83bc8d76d221bc06b2c591fe4ec7ac42b0ce56c6e82a2987b853c52
+patternagent/theory.py 3233 db1610eb0023130d28260aef53b5846781c25dbacf7f7bc72a968db35767f219
+patternagent/storage.py 6225 75c0bb603a854f58238bec50689b732e8a8581d6412fcfe9607b3eddd7a40b7b
+patternagent/agent.py 16362 47755650b4859362668c4bbc3480f57f890f2b1d97f2862eb2a723653021189b
+patternagent/search.py 2214 55999794ef3bd181efcd1e0b7ee519a0495e962c55dae1eaa69ab1bcd41b1c3f
+patternagent/spot_protocol.py 5503 a6b9038aeb31ecb836030dc35574b49aa0802d08511b88a10aee7c17765db08a
+patternagent/evidence.py 9266 6969dd19914b85bcc48e6783639cbf56e011ae0fa1a34334d40036b7630a49c0
+patternagent/__main__.py 3137 de61c78325637272f86a8dbca70f561b6d83ce46a0f0f497936c58dbcc4b6a62
+patternagent/report.py 2476 6b7ea6e09d22da581a3e05139d00f312773a4bbf854466b0990cb861aceb3273
+patternagent/verdict.py 15397 5b2d9214a141974cf0985efb2aff34b9f3024f6f175c1855f89ec3898ddc9284
+phase3/repair.py 1807 386364fc941fba1ba7c58d5a7c5ad37e9dee3808e540070b85355dd3d50856ff
+phase3/blind.py 714 d9695ae7275af26afad54357fdee7e9eed571de9b09f3164dd860c0191fa7bb4
+phase3/rescore.py 1640 b5b8e2ab1091cc68c435329c7990c5d272dfbd2ab6b888322e6bf8b75392a855
+phase3/targets.py 1916 284542fe187e79ae9a26bff024521c00fa582eb0e6b2e5341c5ccab31dee394a
+phase3/check.py 5748 7f61c6a047bddedc834eddb59b3128455df841d455779a93fe79d739c53b46b6
+phase3/analyse.py 11325 23d0d3b2656a7723ee1d8e5a389a752680129861f9bd08f047f40219f22954f8
+phase3/evolution.py 3224 238e2d400563666c4aacce20bca5069dfe65d6a8b2ddc1fb582cd17f6384e1d3
+phase3/longrun.py 2722 7493c9ac1e2fcde729be8e12e1c89b736a63bc68f10cdddcc3a3b76c6cb7e842
+phase3/transfer.py 1979 64af2ffd65010ce2d87995e1856e8b15f1fd1835ca0f4bfd05fc9b9e44acfa64
+phase3/plots.py 12397 2eaddc44977e9f2b64a3be2733d7667a6439b9801a6224e119de8a4f486e84db
+phase3/replay.py 1345 9bd3bc0d1187fdc5ec675737bb0f1ac822e527493d787e44a0ee88782e9d9474
+phase3/live.py 2260 efa3dfe5c716e2d756197bb9ba9fa24168ac878bea11a2ec3cb8abf685c38e8d
+phase3/group.py 418 9c1632ac7d3cf0d649461c6e30d48a0e80eb24d3e3501dbf1b21d29aba112285
+phase3/tables.py 5269 0c340a25b5658c0f43d95cb0fae0e23749ec2ba8f31ca0a9f509d469b4beb42e
+phase3/supplement.py 1713 095781cadbaf6149d9f9caf929088b84d4a77d6d18e625040f588a9d7eaa8ab1
+phase3/rectify.py 1428 262d1ab5500aa0c93cf049c3f2a6c7448449606b3c6c2859b04c563947ff14b9
+phase3/contrast.py 1738 2bf152da61a4c2017d54de0021ff817396668fa62b965c3a1abc450d2a822587
+phase4/hold.py 2194 f3e4321645f455d1e112c5630b2bd4623b131298e3290f6eb7c4a225356b32d1
+phase4/audit.py 5740 4dba949b25dbd0471ec34b0bf5452be07e878c4e490cf3bf6e808840f282ad24
+phase4/correct.py 541 ae516a7228a6767572cb77f865daee8cb7659c6e8b5ceffbd2b36ae8c8809540
+phase4/domain.py 2451 359ce8550ee3c403211a62aff08b456d7f283544b1dce68e42a1cbba9f249807
+phase4/dense.py 3402 84487f6999d337ef018c7620c5c24a411c415f26a466a0517c8017fe577d3f9f
+phase4/testmodel.py 1982 84c93fa3ad3cb6c17a51f8b540cdd92985b3726e58947381ff20e050322769ee
+phase4/timecheck.py 434 7a1599671a657748616abc5e3b46bff7d89025398a3523f7df81235d14f7174a
+phase4/fig.py 8005 52fed070ae1df5f322042acdd1b3237e30c6a02b70f770a406dab05f1b7be67e
+phase4/predict.py 4024 6b0d8516bd84e8b83af065962bbccb1f55ff0c9a4a60b5f2156f988759b1ae2b
+phase4/core.py 4596 2d334110025ca33a0eba117fea7388848fb8b64f537ebd6f9ad4148e660ee2fe
+phase4/modes.py 1361 c1eb05e32651cbee106463ddae11d6fe7da19b6dd6f7ed7f4819cd5333aeabe4
+phase4/diagnose.py 1170 002eb8d4ce4b05356c9999b0f8e817099dcd1bb1e2121a1636a95d4845ccf07f
+phase4/replay.py 802 9c4f7a3cba427c6ecc9d1af5c894d0a4182fa2a59110c14f36a111554a2a9eba
+phase4/live.py 10386 5a179749c035e4012c5ae4a2a8d4eaf13ea8a5629422cf2809dee45ee1ce7bdf
+phase4/target.py 876 d8832277bddbcf32d7e2ffa00440fb6d70eabcbb68e646825da8e45850587c8f
+phase4/tables.py 7218 74e5e101d387367fc93e6d247bb1529dc70d5703428c43cdb672f5fa083f4acf
+phase4/robust.py 2174 7919d980ce1340d2a6254553fdef180c07386068960ac74e13e5010521e73ebb
+phase4/discuss.py 895 0f3a811b2f731bcaa66c6898e61685309e9c61278244d443cbc1fa292d2f801d
+phase4/paired.py 1681 1c08a528f8bb5086b83f6c78218c39732fa2c1a36e3b4cd86d0b32d9e24ddcb3
+phase4/confirm.py 1297 0c88bceb684564e913ae9887af49ed0d95851b83c1703330132c8fd7acaa0b34
+phase5/pilot.py 538 7848d70f80dd3ebf0f0e1aa509c4c33abec01d52c086890d6a7fe883f5b882fe
+phase5/trial.py 13237 e15d8ac57a5892ba4caa3faa05b284baa7ded9a1c5378b010369712c97ae5192
+phase5/targets.py 3088 eb8553bd2ad04c189e52c4059ec1a3ec3aa520fb1b73f71c2fe5da8dc971c1ff
+phase5/check.py 7413 78c5b6496788a476a2e66b5bad02f84a938bedbbd0bd1ffceaa9b2c7e95b1350
+phase5/results.py 19694 273fc894b91e7de0bd1a4a79651e5a889e15d1bd16e9b7799ce7773efaad64e0
+phase5/fig.py 16623 ca14dc8bda39e418a1b424366d42cb58899d7637c1a1a04fb62992b118041ba0
+phase5/formal.py 3080 18025578da3e3d3368eb6cabc574b3e5b7724e28bf76be6b474d0f25032565ce
+phase5/design.py 4231 218ba40df2d956a0360bad8f3bf7aeee207feb28ceb4fa27c33dffb9ca293ab8
+phase5/core.py 3366 9b51b75b3bed67ccfc2bc59ebe92a0f6411f06a84eab9c389d84a4e63c39ab15
+phase5/mechanism.py 7029 b17f0c3560deca2b0d3d65ff60b13c49a57c9bf8cce14941efffd481d89e9de6
+phase5/incidental.py 1943 1df59cd6b299ffba04a24e02234c5b9d492b3d1712cc93b445103df290e182ce
+phase5/preserve.py 1347 7678d9ca9230ebe37d1699d8dbe0fefa21f4ecd4759e286de536167ba8d94e76
+acceptance_v1/summary.csv 9 ['turn', 'job', 'session', 'state', 'calls', 'tokens', 'cny', 'pending', 'requested_tools', 'decisions', 'feedback', 'pde_attempts', 'experiments']
+acceptance_v1/experiments.csv 33 ['turn', 'job', 'id', 'source', 'a', 'b', 'd', 'n', 'dt', 'T', 'seed', 'eps', 'frames', 'count', 'components', 'circularity', 'nn_cv', 'area_cv', 'steady', 'mode', 'space_only', 'loss', 'similarity', 'seconds', 'objective']
+acceptance_v1/calls.csv 22 ['turn', 'job', 'request', 'requested', 'returned', 'reply_id', 'finish', 'tools', 'prompt', 'hit', 'completion', 'tokens', 'cny']
+acceptance_v2/summary.csv 13 ['turn', 'job', 'state', 'goal', 'tools', 'pde', 'flagged', 'steady', 'calls', 'tokens', 'cny', 'pending']
+acceptance_v2/experiments.csv 236 ['turn', 'job', 'id', 'role', 'source', 'parent', 'goal', 'a', 'b', 'd', 'n', 'dt', 'T', 'seed', 'eps', 'frames', 'initial_T', 'steady_tol', 'count', 'circularity', 'area_cv', 'nn_cv', 'fraction', 'residual', 'steady', 'flagged', 'loss', 'folder']
+acceptance_v2/calls.csv 59 ['turn', 'job', 'request', 'model', 'response', 'tokens', 'finish']
+phase3/summary.csv 8 ['name', 'job', 'id', 'role', 'source', 'parent', 'idx', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'metric', 'theory', 'growth', 'dct', 'fft', 'cells', 'flat', 'count', 'components', 'boundary', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'loss', 'qualified', 'steady', 'residual', 'flagged', 'seconds', 'path', 'target', 'abs_error', 'rel_error', 'best_id', 'best_loss', 'best_count', 'max_clean', 'trials', 'flagged_search', 'registered', 'extra', 'state', 'calls', 'tokens', 'cny', 'elapsed', 'solver_s', 'extra_s', 'grid_delta', 'dt_delta', 'sensitivity_ok', 'counts_check', 'hold_counts', 'mean', 'sd', 'risk', 'hits', 'hold_steady', 'robust']
+phase3/refinements.csv 58 ['parent', 'original', 'refine', 'still_flagged', 'corrected']
+phase3/time_series.csv 363 ['name', 't', 'count', 'circularity', 'area', 'loss', 'residual', 'dct', 'steady', 'merge', 'split']
+phase3/jobs.csv 19 ['name', 'job', 'sid', 'state', 'mode', 'elapsed', 'calls', 'tokens', 'cny', 'pending', 'attempts', 'failures', 'decisions', 'rejections']
+phase3/decisions.csv 176 ['name', 'job', 'tool', 'reason', 'args']
+phase3/extra.csv 38 ['name', 'job', 'id', 'role', 'source', 'parent', 'idx', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'metric', 'theory', 'growth', 'dct', 'fft', 'cells', 'flat', 'count', 'components', 'boundary', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'loss', 'qualified', 'steady', 'residual', 'flagged', 'seconds', 'path']
+phase3/all.csv 413 ['name', 'job', 'id', 'role', 'source', 'parent', 'idx', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'metric', 'theory', 'growth', 'dct', 'fft', 'cells', 'flat', 'count', 'components', 'boundary', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'loss', 'qualified', 'steady', 'residual', 'flagged', 'seconds', 'path', 'best_clean', 'exclude']
+phase3/transfer.csv 165 ['name', 'job', 'id', 'role', 'source', 'parent', 'idx', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'metric', 'theory', 'growth', 'dct', 'fft', 'cells', 'flat', 'count', 'components', 'boundary', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'loss', 'qualified', 'steady', 'residual', 'flagged', 'seconds', 'path', 'best_clean', 'pred', 'error']
+phase3/calls.csv 144 ['name', 'job', 'request', 'response', 'model', 'finish', 'prompt_tokens', 'completion_tokens', 'total_tokens', 'prompt_cache_hit_tokens', 'prompt_cache_miss_tokens']
+phase3/threshold.csv 285 ['name', 'id', 'count', 'minus', 'plus', 'boundary', 'flagged', 'loss', 'loss_minus', 'loss_plus']
+phase3/rescore.csv 236 ['id', 'prior_loss', 'v3_shape', 'prior_count', 'count', 'boundary', 'components', 'old_circ', 'new_circ', 'prior_fraction', 'prior_area', 'new_area']
+phase3/map_clean.csv 29 ['name', 'job', 'id', 'role', 'source', 'parent', 'idx', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'metric', 'theory', 'growth', 'dct', 'fft', 'cells', 'flat', 'count', 'components', 'boundary', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'loss', 'qualified', 'steady', 'residual', 'flagged', 'seconds', 'path', 'best_clean']
+phase4/robust.csv 18 ['image', 'group', 'mean', 'sd', 'risk', 'hits', 'N', 'fail']
+phase4/jobs.csv 40 ['name', 'id', 'session', 'state', 'elapsed', 'calls', 'tokens', 'cny', 'pending']
+phase4/decisions.csv 180 ['name', 'job', 'tool', 'args']
+phase4/all.csv 1077 ['path', 'a', 'b', 'd', 'n', 'T', 'dt', 'seed', 'L', 'image', 'K', 'loss', 'hit', 'flag', 'steady', 'res', 'sec', 'ssim', 'count', 'area', 'nn', 'area_cv', 'nn_cv', 'fraction', 'impurity', 'circularity', 'boundary', 'spectrumTV', 'digest']
+phase4/calls.csv 211 ['name', 'job', 'request', 'id', 'model', 'prompt_tokens', 'completion_tokens', 'total_tokens', 'prompt_tokens_details', 'prompt_cache_hit_tokens', 'prompt_cache_miss_tokens']
+phase4/sensitivity.csv 24 ['n', 'group', 'condition', 'base', 'delta', 'N0', 'N', 'flag', 'ssim']
+phase5/tables/summary.csv 110 ['group', 'm', 'runs', 'loss', 'hit', 'risk', 'exact', 'best', 'ever', 'wait', 'auc', 'early4', 'late_gain', 'late_gain8', 'choice_gap', 'missed', 'matched_best', 'valid_share', 'clean_share', 'n', 'early', 'elapsed', 'solver_s', 'pool_s', 'cny', 'calls', 'tokens', 'ssim', 'spatial', 'recover', 'maxrel', 'hold_mean', 'hold_sd', 'hold_hit', 'hold_exact', 'hold_flag', 'prior', 'switch', 'direct', 'focused', 'tool_errors', 'rejected', 'area_abs', 'nn_abs', 'absN', 'circularity', 'TV']
+phase5/tables/incidental.csv 18 ['source', 'path', 'seed', 'a', 'b', 'd', 'N', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'flag', 'hit', 'loss', 'hypothetical_L20', 'hypothetical_gate']
+phase5/tables/paired.csv 2677 ['group', 'left', 'right', 'key', 'delta', 'lower', 'upper', 'tasks', 'lt', 'gt', 'tie']
+phase5/tables/controls.csv 260 ['name', 't', 'rep', 'm', 'kind', 'path', 'seed', 'a', 'b', 'd', 'K', 'N', 'deltaN', 'absN', 'loss', 'hit', 'exact', 'flag', 'valid', 'clean', 'error', 'steady', 'res', 'sec', 'ssim', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'boundary', 'origN', 'dN', 'loss_change', 'origHit', 'flip', 'rel_a', 'rel_b', 'rel_d', 'maxrel', 'recover', 'spatial', 'area_abs', 'nn_abs', 'circularity_abs', 'area_cv_abs', 'nn_cv_abs', 'impurity_abs', 'fraction_abs', 'boundary_abs', 'TV']
+phase5/tables/runs.csv 210 ['name', 't', 'rep', 'm', 'state', 'error', 'job', 'n', 'rng', 'elapsed', 'paused', 'solver_s', 'pool_s', 'index', 'best_i', 'gate_i', 'gate_loss', 'first', 'censored', 'wait', 'early', 'joint_points', 'valid_share', 'clean_share', 'calls', 'tokens', 'cny', 'path', 'seed', 'a', 'b', 'd', 'K', 'N', 'deltaN', 'absN', 'loss', 'hit', 'exact', 'flag', 'valid', 'clean', 'steady', 'res', 'sec', 'ssim', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'boundary', 'best', 'ever', 'auc', 'early4', 'late_gain', 'late_gain8', 'choice_gap', 'missed', 'matched_best', 'random', 'direct', 'local', 'bayes', 'space', 'pred', 'grid', 'focused', 'risk', 'hold_mean', 'hold_sd', 'hold_hit', 'hold_flag', 'hold_exact', 'hold_N', 'prior', 'math_max', 'tool_errors', 'rejected', 'switch', 'batches', 'rel_a', 'rel_b', 'rel_d', 'maxrel', 'recover', 'spatial', 'area_abs', 'nn_abs', 'circularity_abs', 'area_cv_abs', 'nn_cv_abs', 'impurity_abs', 'fraction_abs', 'boundary_abs', 'TV']
+phase5/tables/stages.csv 21 ['m', 'stage', 'n', 'near', 'gain', 'improved', 'clean', 'hit', 'flag']
+phase5/tables/cost.csv 7 ['m', 'n', 'online', 'clean', 'flags', 'errors', 'near', 'duplicates', 'elapsed', 'solver_s', 'pool_s', 'calls', 'cny', 'tokens', 'early', 'missed', 'prior', 'math_max', 'switch', 'batches', 'rejected', 'tool_errors', 'direct', 'random', 'grid', 'local', 'bayes', 'space', 'pred', 'focused']
+phase5/tables/budget.csv 2640 ['group', 'm', 'i', 'active', 'best', 'ever', 'ever_exact']
+phase5/tables/screen.csv 20 ['group', 'stage', 'n', 'clean', 'hit', 'flag', 'exact', 'mae', 'bias']
+phase5/tables/paired_runs.csv 142 ['t', 'rep', 'left', 'right', 'loss', 'hit', 'risk', 'exact', 'best', 'ever', 'wait', 'auc', 'early4', 'late_gain', 'late_gain8', 'choice_gap', 'missed', 'matched_best', 'valid_share', 'clean_share', 'n', 'early', 'elapsed', 'solver_s', 'pool_s', 'cny', 'calls', 'tokens', 'hold_mean', 'hold_sd', 'hold_hit', 'hold_exact', 'hold_flag', 'prior', 'switch', 'direct', 'focused', 'tool_errors', 'rejected', 'absN', 'circularity', 'ssim', 'spatial', 'recover', 'maxrel', 'area_abs', 'nn_abs', 'TV']
+phase5/tables/pools.csv 210 ['name', 't', 'm', 'rep', 'filtered_pools', 'plain_pools', 'cheap_screen', 'theory_queries']
+phase5/tables/regimes.csv 84 ['m', 'group', 'tag', 'n', 'clean', 'maxdensity', 'hit', 'recommended', 'flag']
+phase5/tables/decisions.csv 491 ['name', 't', 'rep', 'm', 'tool', 'call', 'action', 'reason', 'args', 'ids']
+phase5/tables/api_time.csv 542 ['name', 't', 'm', 'rep', 'request', 'delay', 'cny']
+phase5/tables/mechanisms.csv 4972 ['name', 't', 'm', 'rep', 'i', 'regime', 'N', 'maxdensity', 'flag', 'clean', 'hit', 'loss', 'action', 'recommended', 'near', 'gain', 'improved']
+phase5/tables/hold.csv 1050 ['name', 't', 'rep', 'm', 'path', 'seed', 'a', 'b', 'd', 'K', 'N', 'deltaN', 'absN', 'loss', 'hit', 'exact', 'flag', 'valid', 'clean', 'error', 'steady', 'res', 'sec', 'ssim', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'boundary', 'rel_a', 'rel_b', 'rel_d', 'maxrel', 'recover', 'spatial', 'area_abs', 'nn_abs', 'circularity_abs', 'area_cv_abs', 'nn_cv_abs', 'impurity_abs', 'fraction_abs', 'boundary_abs', 'TV']
+phase5/tables/prediction.csv 42 ['algorithm', 'var', 'lo', 'hi', 'n', 'clean', 'predicted_clean', 'mae', 'bias', 'share']
+phase5/tables/search.csv 4972 ['name', 't', 'rep', 'm', 'path', 'seed', 'a', 'b', 'd', 'K', 'N', 'deltaN', 'absN', 'loss', 'hit', 'exact', 'flag', 'valid', 'clean', 'error', 'steady', 'res', 'sec', 'ssim', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'boundary', 'pred', 'bias', 'ae', 'growth', 'modes', 'wave', 'i', 'call', 'action', 'focused', 'pool_seed', 'choice', 'EI', 'mu', 'sd', 'box', 'submitted', 'loss_running', 'rel_a', 'rel_b', 'rel_d', 'maxrel', 'recover', 'spatial', 'area_abs', 'nn_abs', 'circularity_abs', 'area_cv_abs', 'nn_cv_abs', 'impurity_abs', 'fraction_abs', 'boundary_abs', 'TV']
+phase5/tables/hold_features.csv 1050 ['m', 't', 'key', 'count', 'mean', 'sd', 'lo', 'hi', 'p25', 'median', 'p75']
+phase5/tables/calls.csv 542 ['name', 't', 'rep', 'm', 'id', 'request', 'model', 'finish', 'prompt_tokens', 'completion_tokens', 'total_tokens', 'prompt_tokens_details', 'prompt_cache_hit_tokens', 'prompt_cache_miss_tokens']
+phase5/tables/errors.csv 45 ['name', 't', 'rep', 'm', 'kind', 'detail']
+phase5/tables/targets.csv 6 ['t', 'path', 'seed', 'a', 'b', 'd', 'K', 'area', 'nn', 'circularity', 'area_cv', 'nn_cv', 'impurity', 'fraction', 'boundary']
+phase5/tables/curves.csv 5040 ['name', 't', 'rep', 'm', 'i', 'active', 'best', 'ever', 'ever_exact']

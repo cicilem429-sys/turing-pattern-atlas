@@ -1,0 +1,703 @@
+{
+  "compute_equilibrium": {
+    "type": "function",
+    "function": {
+      "name": "compute_equilibrium",
+      "description": "计算均匀平衡态。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "a": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "A",
+            "type": "number"
+          },
+          "b": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "B",
+            "type": "number"
+          }
+        },
+        "required": [
+          "reason",
+          "a",
+          "b"
+        ],
+        "title": "compute_equilibrium",
+        "type": "object"
+      }
+    }
+  },
+  "compute_jacobian": {
+    "type": "function",
+    "function": {
+      "name": "compute_jacobian",
+      "description": "求反应项雅可比矩阵。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "a": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "A",
+            "type": "number"
+          },
+          "b": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "B",
+            "type": "number"
+          }
+        },
+        "required": [
+          "reason",
+          "a",
+          "b"
+        ],
+        "title": "compute_jacobian",
+        "type": "object"
+      }
+    }
+  },
+  "check_turing_conditions": {
+    "type": "function",
+    "function": {
+      "name": "check_turing_conditions",
+      "description": "判断 ODE 稳定、失稳区间与有限域模态。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "a": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "A",
+            "type": "number"
+          },
+          "b": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "B",
+            "type": "number"
+          },
+          "d": {
+            "exclusiveMinimum": 0,
+            "maximum": 200,
+            "title": "D",
+            "type": "number"
+          }
+        },
+        "required": [
+          "reason",
+          "a",
+          "b",
+          "d"
+        ],
+        "title": "check_turing_conditions",
+        "type": "object"
+      }
+    }
+  },
+  "predict_wavelength": {
+    "type": "function",
+    "function": {
+      "name": "predict_wavelength",
+      "description": "连续及有限域最快增长波长。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "a": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "A",
+            "type": "number"
+          },
+          "b": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "B",
+            "type": "number"
+          },
+          "d": {
+            "exclusiveMinimum": 0,
+            "maximum": 200,
+            "title": "D",
+            "type": "number"
+          }
+        },
+        "required": [
+          "reason",
+          "a",
+          "b",
+          "d"
+        ],
+        "title": "predict_wavelength",
+        "type": "object"
+      }
+    }
+  },
+  "compute_dispersion_relation": {
+    "type": "function",
+    "function": {
+      "name": "compute_dispersion_relation",
+      "description": "返回指定非负波数 k 的增长率。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "a": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "A",
+            "type": "number"
+          },
+          "b": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "B",
+            "type": "number"
+          },
+          "d": {
+            "exclusiveMinimum": 0,
+            "maximum": 200,
+            "title": "D",
+            "type": "number"
+          },
+          "k": {
+            "items": {
+              "type": "number"
+            },
+            "maxItems": 100,
+            "minItems": 1,
+            "title": "K",
+            "type": "array"
+          }
+        },
+        "required": [
+          "reason",
+          "a",
+          "b",
+          "d",
+          "k"
+        ],
+        "title": "compute_dispersion_relation",
+        "type": "object"
+      }
+    }
+  },
+  "solve_pde": {
+    "type": "function",
+    "function": {
+      "name": "solve_pde",
+      "description": "模拟一组自选参数并评价。n=64 初筛，96 或 128 复核。T 为 dt 整数倍，dt≤0.1。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "a": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "A",
+            "type": "number"
+          },
+          "b": {
+            "exclusiveMinimum": 0,
+            "maximum": 3,
+            "title": "B",
+            "type": "number"
+          },
+          "d": {
+            "exclusiveMinimum": 0,
+            "maximum": 200,
+            "title": "D",
+            "type": "number"
+          },
+          "n": {
+            "default": 64,
+            "maximum": 256,
+            "minimum": 24,
+            "title": "N",
+            "type": "integer"
+          },
+          "dt": {
+            "default": 0.05,
+            "title": "Dt",
+            "type": "number"
+          },
+          "T": {
+            "default": 300,
+            "title": "T",
+            "type": "number"
+          },
+          "eps": {
+            "default": 0.01,
+            "title": "Eps",
+            "type": "number"
+          },
+          "use_image": {
+            "default": false,
+            "title": "Use Image",
+            "type": "boolean"
+          },
+          "extend_to": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Extend To"
+          },
+          "seed": {
+            "default": 42,
+            "maximum": 999999,
+            "minimum": 0,
+            "title": "Seed",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "reason",
+          "a",
+          "b",
+          "d"
+        ],
+        "title": "solve_pde",
+        "type": "object"
+      }
+    }
+  },
+  "analyze_target_image": {
+    "type": "function",
+    "function": {
+      "name": "analyze_target_image",
+      "description": "提取本轮或最近上传图像特征。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "polarity": {
+            "default": "auto",
+            "enum": [
+              "auto",
+              "bright",
+              "dark"
+            ],
+            "title": "Polarity",
+            "type": "string"
+          }
+        },
+        "required": [
+          "reason"
+        ],
+        "title": "analyze_target_image",
+        "type": "object"
+      }
+    }
+  },
+  "extract_pattern_features": {
+    "type": "function",
+    "function": {
+      "name": "extract_pattern_features",
+      "description": "读取指定实验的斑图特征。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "experiment_id": {
+            "title": "Experiment Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "reason",
+          "experiment_id"
+        ],
+        "title": "extract_pattern_features",
+        "type": "object"
+      }
+    }
+  },
+  "compare_patterns": {
+    "type": "function",
+    "function": {
+      "name": "compare_patterns",
+      "description": "用目标图或特征对比指定实验，图片需 use_image=true。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "experiment_id": {
+            "title": "Experiment Id",
+            "type": "string"
+          },
+          "use_image": {
+            "default": false,
+            "title": "Use Image",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "reason",
+          "experiment_id"
+        ],
+        "title": "compare_patterns",
+        "type": "object"
+      }
+    }
+  },
+  "evaluate_loss": {
+    "type": "function",
+    "function": {
+      "name": "evaluate_loss",
+      "description": "重算归一化损失与各项误差。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "experiment_id": {
+            "title": "Experiment Id",
+            "type": "string"
+          },
+          "use_image": {
+            "default": false,
+            "title": "Use Image",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "reason",
+          "experiment_id"
+        ],
+        "title": "evaluate_loss",
+        "type": "object"
+      }
+    }
+  },
+  "run_parameter_search": {
+    "type": "function",
+    "function": {
+      "name": "run_parameter_search",
+      "description": "由算法在 bounds=[[a下,a上],[b下,b上],[d下,d上]] 中生成候选。prior 过滤图灵区并偏好目标波长。每次独立搜索。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "n": {
+            "default": 64,
+            "maximum": 256,
+            "minimum": 24,
+            "title": "N",
+            "type": "integer"
+          },
+          "dt": {
+            "default": 0.05,
+            "title": "Dt",
+            "type": "number"
+          },
+          "T": {
+            "default": 300,
+            "title": "T",
+            "type": "number"
+          },
+          "eps": {
+            "default": 0.01,
+            "title": "Eps",
+            "type": "number"
+          },
+          "use_image": {
+            "default": false,
+            "title": "Use Image",
+            "type": "boolean"
+          },
+          "method": {
+            "enum": [
+              "random",
+              "grid",
+              "local",
+              "bayes"
+            ],
+            "title": "Method",
+            "type": "string"
+          },
+          "bounds": {
+            "items": {
+              "items": {
+                "type": "number"
+              },
+              "type": "array"
+            },
+            "title": "Bounds",
+            "type": "array"
+          },
+          "trials": {
+            "default": 4,
+            "maximum": 24,
+            "minimum": 1,
+            "title": "Trials",
+            "type": "integer"
+          },
+          "prior": {
+            "default": false,
+            "title": "Prior",
+            "type": "boolean"
+          },
+          "seed": {
+            "default": 42,
+            "maximum": 999999,
+            "minimum": 0,
+            "title": "Seed",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "reason",
+          "method",
+          "bounds"
+        ],
+        "title": "run_parameter_search",
+        "type": "object"
+      }
+    }
+  },
+  "test_robustness": {
+    "type": "function",
+    "function": {
+      "name": "test_robustness",
+      "description": "指定当前搜索实验ID或上轮候选ID。自动分配全新留出种子，按冻结终评条件执行，count 是种子数。review=true 同时复核固定验证种子、细网格及半步长。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "experiment_id": {
+            "title": "Experiment Id",
+            "type": "string"
+          },
+          "count": {
+            "default": 3,
+            "maximum": 20,
+            "minimum": 2,
+            "title": "Count",
+            "type": "integer"
+          },
+          "review": {
+            "default": true,
+            "title": "Review",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "reason",
+          "experiment_id"
+        ],
+        "title": "test_robustness",
+        "type": "object"
+      }
+    }
+  },
+  "review_candidate": {
+    "type": "function",
+    "function": {
+      "name": "review_candidate",
+      "description": "在统一条件对指定候选做验证种子、细网格及半步长复核，不使用留出种子。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "experiment_id": {
+            "title": "Experiment Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "reason",
+          "experiment_id"
+        ],
+        "title": "review_candidate",
+        "type": "object"
+      }
+    }
+  },
+  "compare_candidates": {
+    "type": "function",
+    "function": {
+      "name": "compare_candidates",
+      "description": "指定本轮新搜索实验ID，自动与合同 baseline 在相同验证种子和终评条件配对重算。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "experiment_id": {
+            "title": "Experiment Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "reason",
+          "experiment_id"
+        ],
+        "title": "compare_candidates",
+        "type": "object"
+      }
+    }
+  },
+  "query_experiment_history": {
+    "type": "function",
+    "function": {
+      "name": "query_experiment_history",
+      "description": "查本会话的目标版本、已核验记录、同条件最低风险、失败和未验证任务、历史假设。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "limit": {
+            "default": 8,
+            "maximum": 30,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "reason"
+        ],
+        "title": "query_experiment_history",
+        "type": "object"
+      }
+    }
+  },
+  "visualize_results": {
+    "type": "function",
+    "function": {
+      "name": "visualize_results",
+      "description": "查看实际场、动画与数据文件。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          },
+          "experiment_id": {
+            "title": "Experiment Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "reason",
+          "experiment_id"
+        ],
+        "title": "visualize_results",
+        "type": "object"
+      }
+    }
+  },
+  "export_report": {
+    "type": "function",
+    "function": {
+      "name": "export_report",
+      "description": "根据已登记实验生成本轮报告。reason 填一句公开的决策依据或待验证假设。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "reason"
+        ],
+        "title": "export_report",
+        "type": "object"
+      }
+    }
+  }
+}
