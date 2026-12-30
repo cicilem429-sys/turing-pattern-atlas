@@ -1,0 +1,60 @@
+name: Restore project folders
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/restore-project-folders.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore reviewed project files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          from shutil import copyfileobj
+          from zipfile import ZipFile
+
+          archives = [Path(f'turing-atlas-{i:02}.zip') for i in range(1, 10)]
+          skipped = {
+              'phase5/archive/snapshot.zip',
+              'phase6/source.zip',
+              'phase7B_GPTWork/研究创新点与答辩注意事项.md',
+              'phase7B_GPTWork/答辩PPT_基于智能体的反应扩散斑图逆向设计研究.pdf',
+              'phase7B_GPTWork/答辩PPT_讲稿与计时.md',
+          }
+          seen = set()
+          for archive in archives:
+              with ZipFile(archive) as source:
+                  for entry in source.infolist():
+                      path = PurePosixPath(entry.filename)
+                      if path.is_absolute() or set(path.parts) & {'..', '.git', '.github', '.env'}:
+                          raise ValueError(f'Unexpected archive path: {path}')
+                      if entry.filename in seen or entry.is_dir():
+                          raise ValueError(f'Unexpected archive entry: {path}')
+                      seen.add(entry.filename)
+                      if entry.filename in skipped:
+                          continue
+                      target = Path(*path.parts)
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      with source.open(entry) as data, target.open('wb') as output:
+                          copyfileobj(data, output)
+          assert len(seen) == 3347 and skipped <= seen
+          for archive in archives:
+              archive.unlink()
+          launcher = Path('启动工作台.command')
+          launcher.chmod(0o755)
+          readme = Path('README.md')
+          text = readme.read_text(encoding='utf-8')
+          text = text.replace('没有配置远程仓库。', '')
+          readme.write_text(text, encoding='utf-8')
+          print(f'Restored {len(seen) - len(skipped)} project files')
+          PY
+          git add -A -f
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '按原目录结构归档图灵图谱项目'
+          git push origin HEAD:main
